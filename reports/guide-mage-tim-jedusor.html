@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide mage Tim Jedusor</title>
+<meta name="claude:search" content="Guide de mage pour WoW Forever : passage du Givre à l'Arcanes-Feu 32/16/3, fiche d'équipement façon panneau de personnage avec verdict par emplacement, suivi des Réals de Terremine, plan d'amélioration à cocher, rotation, comparaison des spés par les logs, BiS, enchantements, farm d'or et vidéos. Fond nuit, couleurs des écoles de magie arcane, feu et givre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday guide for a player, confident and dense, with game flavour
+   IDEA the in-game character panel: slots around the hero, each judged
+   PICTURE an arcane sigil whose rings are the talent split, new build outside, old inside, framed by the 17 gear slots
+   COLOUR night indigo ground, arcane violet leads, fire orange and frost blue as the other schools, red/amber/green verdicts
+   TYPE Marcellus for titles (carved, Friz-like), Source Sans 3 for text
+   LAYOUT laptop: slots left and right of the sigil, weapons beneath, detail under; phone: sigil, then slots in two columns */
+:root{color-scheme:dark;--bg:#0d0f20;--pan:#161935;--pan2:#1d2144;--line:#2c3160;--ink:#eceaf8;--mut:#aeadcc;--arc:#b48cff;--fire:#ff8a3d;--frost:#7fd0ff;--gold:#e9c46a;--red:#ff6b6b;--amb:#f2b84b;--grn:#5fd39a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--frost)}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,50px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px}
+h3{font-size:21px;margin:18px 0 8px}
+p{margin:0 0 12px;max-width:72ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--pan)}
+.mut{color:var(--mut)}
+.sm{font-size:14px}
+.top{background:radial-gradient(ellipse at 50% 0,#1c1f4a,var(--bg) 70%)}
+.lede{font-size:18px;max-width:64ch;margin-top:14px}
+.lede b{color:var(--arc)}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:15px;background:var(--pan)}
+.nav a:hover,.nav a:focus-visible{background:var(--pan2);outline:2px solid var(--arc)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.doll{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px) minmax(0,1fr);gap:14px;margin-top:26px;align-items:start}
+.col{display:grid;gap:8px}
+.mid{display:grid;gap:12px}
+.slot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;width:100%;text-align:left;background:var(--pan);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:8px 10px;color:var(--ink);font:inherit;cursor:pointer;min-height:56px}
+.slot:hover{background:var(--pan2)}
+.slot:focus-visible{outline:2px solid var(--arc);outline-offset:2px}
+.slot[aria-pressed=true]{background:var(--pan2);box-shadow:0 0 0 1px var(--c)}
+.ilv{font-family:Marcellus,serif;font-size:20px;width:2.2em;text-align:center;color:var(--c)}
+.sn{font-size:13px;color:var(--mut);line-height:1.2}
+.si{font-size:15px;line-height:1.25;font-weight:600}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:4px;vertical-align:1px;background:var(--pan2);color:var(--arc);border:1px solid var(--line)}
+.weap{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sig{aspect-ratio:1;width:100%;max-width:320px;margin:0 auto}
+.sig svg{width:100%;height:100%;display:block}
+.arcp{transition:stroke-dashoffset 1.4s ease-out}
+@media(prefers-reduced-motion:reduce){.arcp{transition:none}}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;justify-content:center}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:14px}
+.stats div{background:var(--pan);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.stats b{display:block;font-family:Marcellus,serif;font-size:19px;font-weight:400;white-space:nowrap}
+.legend{background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px}
+.legend div{margin:4px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.det{margin-top:14px;background:var(--pan2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px 22px}
+.det h3{grid-column:1/-1;margin:0}
+.det .lab{font-size:13px;color:var(--mut)}
+.det .v{font-size:16px}
+.verd{display:inline-block;padding:2px 10px;border-radius:99px;font-size:14px;font-weight:700;color:#10121f;background:var(--c)}
+@media(max-width:860px){.doll{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mid{grid-column:1/-1;order:-1}.weap{grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}}
+@media(max-width:600px){.doll{grid-template-columns:minmax(0,1fr)}.sig{max-width:260px}}
+.meter{position:relative;height:18px;background:var(--pan2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.meter span{position:absolute;inset:0 auto 0 0;background:var(--arc);border-radius:99px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:22px 40px;align-items:start}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.alt .card{background:var(--bg)}
+.reals{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:760px){.reals{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:Marcellus,serif;font-size:clamp(48px,8vw,84px);line-height:1;color:var(--gold)}
+.track{position:relative;height:30px;margin:44px 0 52px;background:var(--pan2);border-radius:8px;border:1px solid var(--line)}
+.track .fill{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#8a63ff,var(--arc));border-radius:8px;transition:width .5s}
+.mk{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--ink)}
+.mk .t{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px}
+.mk .t.up{bottom:calc(100% + 4px)}
+.mk .t.dn{top:calc(100% + 4px)}
+.mk.got{background:var(--grn)}
+.mk.got .t{color:var(--grn)}
+label.inp{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:600}
+input[type=number]{font:inherit;font-size:16px;width:7em;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=number]:focus-visible{outline:2px solid var(--arc)}
+button.b{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--pan2);color:var(--ink);cursor:pointer}
+button.b:hover{border-color:var(--arc)}
+button.b:focus-visible{outline:2px solid var(--arc)}
+.buy{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.buy li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.buy .n{font-family:Marcellus,serif;font-size:22px;color:var(--gold);white-space:nowrap}
+.buy .ok{color:var(--grn);font-weight:700;white-space:nowrap}
+.buy .no{color:var(--mut);white-space:nowrap;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:16px}
+.step h3{margin-top:0;font-size:20px}
+.step ul{list-style:none;margin:0;padding:0}
+.step li{margin:6px 0}
+.step label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:start;cursor:pointer;min-height:28px}
+.step input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--arc)}
+.step input:checked+span{color:var(--mut);text-decoration:line-through}
+.prog{font-size:14px;color:var(--mut);margin-top:8px}
+.prio{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;gap:8px}
+.prio li{counter-increment:p;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:center;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.prio li::before{content:counter(p);font-family:Marcellus,serif;font-size:26px;color:var(--c);text-align:center}
+.prio b{color:var(--c)}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:15px}
+.bar{height:22px;background:var(--pan2);border-radius:5px;position:relative}
+.bar span{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--c)}
+.bar span.med{background:transparent;border-right:3px solid var(--ink);height:100%}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:14px}
+td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{font-size:12px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--pan2);white-space:nowrap}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:10px}
+.tier div{background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.tier b{display:block;font-size:13px;color:var(--mut);font-weight:600}
+.warn{border-left:4px solid var(--amb)}
+footer{padding:28px max(5vw,16px);color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}.stack td:empty{display:none}.row{grid-template-columns:6.5em minmax(0,1fr) 4.8em}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+<div class="wrap">
+<h1>Tim Jedusor passe Arcanes-Feu</h1>
+<p class="lede">Dans WoW Forever au 10 décembre 2026, la meilleure spé unique pour le raid <i>et</i> le donjon est <b>Arcanes-Feu 32/16/3</b>. Ton Givre 12/0/39 reste en deuxième spé pour farmer. Ton équipement est pré-raid (niveau d'objet moyen ≈ 54). Le plus urgent : remplacer le bijou Talisman de gardien, poser les enchantements et monter le toucher vers 17 %. Clique un emplacement pour voir quoi mettre à la place et où le trouver.</p>
+
+<div class="doll" id="doll">
+  <div class="col" id="cL"></div>
+  <div class="mid">
+    <div class="sig" aria-label="Répartition des talents : Arcanes-Feu 32/16/3 à l'extérieur, Givre actuel 12/0/39 à l'intérieur"><svg id="sig" viewBox="0 0 300 300"></svg></div>
+    <div class="key"><span><i style="background:var(--arc)"></i>Arcanes</span><span><i style="background:var(--fire)"></i>Feu</span><span><i style="background:var(--frost)"></i>Givre</span></div>
+    <p class="sm mut" style="text-align:center;margin:0">Anneau extérieur : build cible 32/16/3. Anneau intérieur : ton build actuel 12/0/39.</p>
+    <div class="stats">
+      <div>Puissance<b>266</b></div><div>Intelligence<b>243</b></div><div>Critique<b>6,28 %</b></div>
+      <div>Toucher<b>7,7 %</b></div><div>Mana<b>4 578</b></div><div>Ilvl moyen<b id="avg">54</b></div>
+    </div>
+    <div>
+      <div class="sm" style="display:flex;justify-content:space-between"><span>Toucher affiché</span><span>cap ≈ 17 %</span></div>
+      <div class="meter" role="img" aria-label="7,7 % de toucher sur 17 %"><span style="width:45%"></span></div>
+      <p class="sm mut" style="margin:6px 0 0">Si les 6 % du talent Précision sont déjà inclus, il te manque ≈ 9 points. Vérifie la valeur dans ta feuille de personnage en jeu.</p>
+    </div>
+  </div>
+  <div class="col" id="cR"></div>
+  <div class="weap" id="cW"></div>
+</div>
+<div class="det" id="det" aria-live="polite"></div>
+<p class="sm mut" style="margin-top:10px">Équipement relevé sur l'armurerie Blizzard le 10/12 à 19:35 UTC (Humain 60, EU, règles Normal, guilde &lt;Under Average&gt;). Les niveaux d'objet viennent d'outof.games.</p>
+</div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+<a href="#reals">Réals</a><a href="#plan">Plan</a><a href="#spe">Choix de spé</a><a href="#jouer">Jouer</a><a href="#logs">Logs</a><a href="#stuff">Stuff BiS</a><a href="#enchants">Enchants</a><a href="#or">Or</a><a href="#jeu">Le jeu</a><a href="#videos">Vidéos</a><a href="#limites">Limites</a>
+</nav>
+
+<section class="band alt" id="reals">
+<div class="wrap reals">
+<div>
+<h2>Plus que 25 Réals pour l'Anneau de canaliste</h2>
+<p>Les Réals de Terremine ternis (Tarnished Undermine Real) tombent une fois par jour sur chaque boss de donjon, avec un plafond de 250. On les dépense chez <b>Pix Xizzix, à Strangleronce</b>. Il faut 375 Réals pour les quatre pièces, achetées dans l'ordre ci-dessous. Achète dès que tu peux, pour ne jamais buter contre le plafond.</p>
+<label class="inp" for="nr">Réals en poche <input type="number" id="nr" min="0" max="250" step="1" value="50"> <button class="b" id="rst" type="button">Remettre à 50</button></label>
+<div class="track" id="trk" role="img" aria-label="Progression des Réals vers 375"><div class="fill" id="fill"></div></div>
+<p class="sm mut" id="rmsg"></p>
+</div>
+<div>
+<div class="big" id="bigN">50</div>
+<p class="mut" style="margin-top:4px">Réals en poche (ton chiffre est gardé dans ce navigateur)</p>
+<ul class="buy" id="buy"></ul>
+<p class="sm mut" style="margin-top:10px">Je pars du principe que tes « éclats de Terremine » sont cette monnaie. La Corde de magicien casse le bonus Brume-funeste : achète-la quand tu remplaces aussi les poignets et les mains.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="plan">
+<div class="wrap">
+<h2>Quatre étapes, du gratuit au raid</h2>
+<p class="mut">Coche au fur et à mesure : ta progression est gardée dans ce navigateur.</p>
+<div class="steps" id="steps"></div>
+<p class="prog" id="prog"></p>
+</div>
+</section>
+
+<section class="band alt" id="spe">
+<div class="wrap">
+<h2>Arcanes-Feu : la seule spé qui couvre raid et donjon</h2>
+<div class="two">
+<div>
+<p>Trois types de sources vont dans le même sens. <b>Les logs du premier jour</b> (foreverlogs.gg) placent l'Arcanes en tête des mages sur 6 des 7 boss où des mages ont des données. <b>Les tier lists</b> mettent toutes le Givre en bas. <b>Le guide Wowhead</b> présente le 32/16/3 comme le meilleur build raid et donjon. En donjon, l'Explosion des arcanes, dont la menace est réduite par Subtilité des arcanes, est la meilleure arme sur les packs.</p>
+<p>L'alternative est le <b>Feu profond 16/32/3</b> pour les combats longs mono-cible, si ton raid tue lentement et que le mana de l'Arcanes devient un problème. Attention à ne pas confondre : 32/16/3 est Arcanes-dominant, 16/32/3 est Feu-dominant. Le Givre ne se justifie plus qu'en farm, en JcJ ou pour la survie.</p>
+<h3>Obtenir la spé : aucune quête</h3>
+<p>Va voir un maître mage et achète la <b>double spécialisation (50 po)</b>. Place les talents avec le <a href="https://www.wowhead.com/forever/talent-calc/mage/vgakgd050205203100311531-525000012001-003_t0/2C1bbAChJn0BDFGJkqPrSTv">calculateur Arcanes-Feu 32/16/3</a>, puis rachète les rangs de sorts chez le maître. Autres builds : <a href="https://www.wowhead.com/forever/talent-calc/mage/vgakgd050205223101311531-5500003-003_t0/0BDFGHJkqPnrSTv1AB2C1G">Arcanes pur</a> (boss immunisé au Feu), <a href="https://www.wowhead.com/forever/talent-calc/mage/vgakgd0502052001001-55500001230133031-003_t0/1bbb2C1bbChaaaanKJQpSppta0BGDfkffffp">Feu profond 16/32/3</a>, et <a href="https://outof.games/realms/forever/talents/mage/?build=0500052--053530031121331251">ton Givre actuel</a>.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Ce que disent les classements</h3>
+<div class="tier">
+<div><b>Wowhead, 9 déc.</b>Feu A · Arcanes A · Givre C</div>
+<div><b>forevermeta.gg</b>Feu A · Arcanes A · Givre B</div>
+<div><b>wow.gg</b>Arcanes devant Feu C et Givre D</div>
+<div><b>Sims PGW, 9 déc.</b>Arcanes 15e, Feu 16e, Givre 20e sur 20</div>
+</div>
+<p class="sm mut" style="margin-top:10px">Les sims mettent les trois spés mage dans la moitié basse des 20 spés DPS. C'est un recul relatif : les réglages du 4 et du 7 décembre ont renforcé les autres classes, pas le mage. Popularité : 53 % des mages 60 jouent Givre, 26 % Feu, 20 % Arcanes (PCGames.de).</p>
+<h3>Les « nerfs » du 1er décembre</h3>
+<ul class="sm" style="padding-left:18px;margin:0">
+<li><b>Doigts de givre</b> : un seul tirage par vague de Blizzard, au lieu d'un par cible touchée.</li>
+<li><b>Éclair de givrefeu</b> : ne profite plus deux fois des cumuls de Déflagration des arcanes.</li>
+<li>Deux Explosions pyrotechniques d'affilée ne profitent plus toutes les deux de Réchauffement ; Idées claires ne fait plus de tirage en trop sur Blizzard.</li>
+<li>Blizzard les présente comme des corrections de bugs, sans baisse chiffrée. Ils touchent surtout le Givre et le Givrefeu. Aucun changement mage du 3 au 9 décembre.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="jouer">
+<div class="wrap two">
+<div>
+<h2>Jouer Arcanes-Feu en six priorités</h2>
+<p class="mut">À chaque incantation, lance le premier sort disponible de la liste (guide Wowhead de Foolipe, 7 déc.).</p>
+<ol class="prio">
+<li style="--c:var(--fire)"><span><b>Explosion pyrotechnique</b> à 3 cumuls de Réchauffement</span></li>
+<li style="--c:var(--fire)"><span><b>Trait de feu</b> dès qu'il est prêt (1 cumul de Réchauffement, 2 s'il est critique)</span></li>
+<li style="--c:var(--arc)"><span><b>Projectiles des arcanes</b> quand Barrage de projectiles se déclenche</span></li>
+<li style="--c:var(--arc)"><span><b>Déflagration des arcanes</b>, jusqu'à 4 cumuls, jamais au-delà</span></li>
+<li style="--c:var(--arc)"><span><b>Colère des arcanes</b> si elle est prête</span></li>
+<li style="--c:var(--fire)"><span><b>Boule de feu rang 1</b> en remplissage, pour le mana sur les combats de plus de 3-4 min</span></li>
+</ol>
+</div>
+<div>
+<h3 style="margin-top:6px">Ouverture et cooldowns</h3>
+<p>Colère des arcanes pré-incantée, Déflagration jusqu'à 4 cumuls, <b>Pouvoir des arcanes</b>, puis la liste. Évocation près de la panne sèche (annule-la si le boss va mourir). Les cumuls de Déflagration <b>ne se rafraîchissent pas</b> : ils tombent 18 s après le premier. L'objectif est de finir chaque combat à 0 mana.</p>
+<h3>En donjon</h3>
+<p>Explosion des arcanes, mais seulement une fois que le tank a regroupé les monstres (les tanks de Forever tiennent 3 ou 4 cibles). Si tu prends l'aggro : Nova de givre et recule vers le tank. Entre deux packs, économise avec la baguette.</p>
+<h3>Erreurs fréquentes</h3>
+<p>Déflagration au-delà de 4 cumuls (le coût double à chaque cumul), panne sèche de mana, AoE avant le regroupement.</p>
+<h3>Priorité des stats</h3>
+<p><b>Toucher jusqu'à 17 %</b> → Puissance des sorts → Critique → Hâte → Pénétration → Intelligence → Esprit. Avec Précision (6 %), il faut ≈ 11 % de toucher sur l'équipement. Le cap n'est pas officiel : certains guides disent 16 %.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="logs">
+<div class="wrap">
+<h2>Premier jour de logs : l'Arcanes devant, le Feu derrière</h2>
+<p>DPS sur l'ensemble des boss de raid, foreverlogs.gg. La barre donne la moyenne, le trait blanc la médiane. Pour comparaison, la meilleure spé du jeu (démoniste Démonologie) fait 703 de moyenne et 580 de médiane.</p>
+<div class="rows" id="dps" style="max-width:820px"></div>
+<h3>Boss par boss</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Boss</th><th>Arcanes moy. / méd.</th><th>Feu</th><th>Givre</th><th>Lecture</th></tr></thead>
+<tbody id="boss"></tbody></table></div>
+<p class="sm mut" style="margin-top:10px">Les raids ont ouvert le 9 décembre à 23:00 UTC : certaines lignes reposent sur une seule parse (≈1). En donjon, le filtre de foreverlogs.gg n'a pas pu être lu ; un seul extrait non vérifié place un mage Arcanes en tête des donjons à 1 403 DPS. Envoie tes propres combats avec <code>/combatlog</code> sur <a href="https://foreverlogs.gg/">foreverlogs.gg</a>.</p>
+</div>
+</section>
+
+<section class="band" id="stuff">
+<div class="wrap">
+<h2>Le pré-BiS Arcanes, emplacement par emplacement</h2>
+<p>Selon Foolipe (Wowhead), la colonne « sans achat » ne coûte que ≈ 6,4 % de DPS par rapport au pré-BiS. Les pièces « de courroux glacial » ne servent à rien en Arcanes-Feu. Le set T0.5 vaut ≈ 4 % de DPS en Arcanes, contre ≈ 2,5 % en Feu.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Emplacement</th><th>Pré-BiS Arcanes (source)</th><th>Sans achat (source)</th></tr></thead>
+<tbody id="bis"></tbody></table></div>
+<h3>Les cibles de raid déjà identifiables</h3>
+<p>Le butin de raid est en ilvl 65, avec des pièces « chaser » en ilvl 75. Aucun guide n'a encore publié de BiS raid. Le <b>T1 Manaflare Regalia</b> s'obtient par jetons : tête sur Onyxia, épaules sur Kathris the Haunted, torse sur The Wild King, bottes sur Tracker Stillwind (Hyjal). Bonus : +1 % de toucher à 2 pièces ; à 5 pièces, Pouvoir des arcanes recharge 60 s plus vite. À viser : <b>Crown of the Hollow Queen</b> (Chillhowl), <b>Webwoven Sash</b> (Khalith, 1 % toucher), <b>Wildweave Pants</b> (Tracker Stillwind, 1 % toucher), <b>Prism of Duality</b> (Anara Chillwind, 1,2 % toucher), <b>Eventide Blade</b> (Anara Chillwind, 94 PS), <b>Ancient Cornerstone Grimoire</b> (Onyxia). À éviter : Gloomrunner's Ring (Agilité) et Seed of Eternity (bijou de tank).</p>
+<p class="sm mut">Onyxia demande l'Amulette de Feudrake. Le dernier tiers des Barrow Deeps demande 5 fragments de broche et la réputation The Watchers au niveau honoré.</p>
+</div>
+</section>
+
+<section class="band alt" id="enchants">
+<div class="wrap two">
+<div>
+<h2>Enchantements : tu n'en as qu'un</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Emplacement</th><th>Enchantement</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Arme 1 main</td><td>Révélation</td><td>Déjà posé, garde-le en changeant d'arme</td></tr>
+<tr><td>Tête + jambes</td><td>Arcanum de focalisation (+8 PS)</td><td>Libram de focalisation, bibliothèque de Hache-tripes</td></tr>
+<tr><td>Poignets</td><td>Greater Spellpower (+16 PS)</td><td>Gros gain</td></tr>
+<tr><td>Torse</td><td>Major Intellect (+10 Int)</td><td></td></tr>
+<tr><td>Cou</td><td>Spell Power (+6 PS)</td><td>Nouveau dans Forever</td></tr>
+<tr><td>Main gauche</td><td>Wisdom (+6 Int, +5 Esp)</td><td></td></tr>
+<tr><td>Bottes</td><td>Speed</td><td>Confort</td></tr>
+<tr><td>Bâton (si bâton)</td><td>Spellblasting (+65 PS)</td><td>Enchantement 300</td></tr>
+</tbody></table></div>
+<p class="sm mut" style="margin-top:8px">Aucune châsse ni gemme vue sur les objets Forever. L'enchantement de gants Frost Power ne sert pas en Arcanes.</p>
+</div>
+<div>
+<h2>Consommables de raid</h2>
+<ul style="padding-left:18px;margin-top:0">
+<li>Flacon de pouvoir suprême (+150 PS)</li>
+<li>Élixir des arcanes supérieur (+35 PS), Elixir of the Whale, Mageblood sur les combats longs</li>
+<li>Huile de sorcier brillante, Saumon cuit</li>
+<li>Potion de Spellblasting majeure au pull ; Potion de mana majeure sur les boss de plus de 3 min</li>
+<li>Rune sombre ou démoniaque ; Elemental Purging contre les élémentaires</li>
+<li>Parchemins de Comprehension : Imbue Precision (+1 % crit, cumulable avec l'huile), Cat Familiar (+12 Int)</li>
+</ul>
+<p class="sm mut">Liste Arcanes-Feu de fonsas, complétée par Wowhead. Les élixirs de critique ne se cumulent ni entre eux ni avec les buffs de classe : prends le moins cher.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="or">
+<div class="wrap two">
+<div>
+<h2>Ton Dépeçage 300 paie tes enchantements</h2>
+<p>Tes vraies dépenses sont les enchantements et les consommables : chaque pièce chère a un équivalent gratuit dans la liste « sans achat ». Pour farmer, passe en Givre (ta spé 2) : le farm AoE a été affaibli, mais les meilleurs spots récompensent le dépeçage.</p>
+<p class="sm mut">Chiffres de ConquestCapped, un site qui vend de l'or : des ordres de grandeur.</p>
+</div>
+<div class="rows" id="gold"></div>
+</div>
+<div class="wrap" style="margin-top:22px">
+<div class="card warn"><b>Pièces que tu peux éviter :</b> Ceinture de l'archimage (≈ 550-625 po), Lame feuille-de-saule (≈ 600-680 po), Mantelet des Grumegueules (≈ 300-385 po). Prix du 10/12 relevés par Timesaver, vendeur d'or. La Robe de l'archimage est liée quand ramassée : seul un couturier 295 peut se la faire, donc pas toi.</div>
+</div>
+</section>
+
+<section class="band alt" id="jeu">
+<div class="wrap two">
+<div>
+<h2>WoW Forever en bref</h2>
+<p>Une branche officielle « Classic+ » de Blizzard, lancée le <b>4 novembre 2026</b>, niveau 60 permanent, client 1.60.1. Ce n'est ni le retail (Midnight) ni Classic Era. Il n'y a pas de royaumes nommés : un méga-royaume par ensemble de règles et par région, et aucun royaume français.</p>
+<p>Premiers raids depuis le <b>9 décembre à 23:00 UTC</b> : Barrow Deeps (10 joueurs), Hyjal Summit (20) et Onyxia's Lair (40). Pas de Mythique+. Le printemps 2027 apportera deux raids, deux donjons et une quête légendaire.</p>
+</div>
+<div>
+<h3 style="margin-top:6px">Progression du mage</h3>
+<p>Ni runes ni gravures. Tout passe par des arbres de talents vanilla retravaillés (Déflagration des arcanes, Barrage de projectiles, Colère des arcanes, Réchauffement, Javelot de glace, Doigts de givre), par Éclair de givrefeu au maître (niveau 40), par la double spé (niveau 40, 50 po) et par la compétence Comprehension, qui déchiffre des parchemins utiles jusqu'en raid. Le coût de réinitialisation des talents baisse avec le temps jusqu'à 1 po.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="videos">
+<div class="wrap">
+<h2>Vidéos repérées : aucune transcription lue</h2>
+<p>YouTube a bloqué la lecture des sous-titres depuis le serveur de recherche. Ces résumés ne disent donc pas ce que les créateurs disent à l'oral. Ils reposent sur la description et les chapitres (DESC), un extrait de recherche (EXTRAIT) ou le titre seul (TITRE). Une date marquée ≈ est approximative.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Date</th><th>Chaîne</th><th>Vidéo</th><th>Base</th><th>Ce qu'on en sait</th></tr></thead>
+<tbody id="vids"></tbody></table></div>
+</div>
+</section>
+
+<section class="band alt" id="limites">
+<div class="wrap">
+<h2>Ce qui n'a pas pu être vérifié</h2>
+<ul style="padding-left:18px">
+<li><b>Warcraft Logs</b> : forever.warcraftlogs.com existe, mais une vérification anti-bot Cloudflare a bloqué l'accès. Archon et Raider.IO aussi (403). Seul foreverlogs.gg a pu être lu.</li>
+<li>Ce que jouent les meilleurs mages (classes affichées en icônes), les chiffres par spé en donjon, et tes propres logs : introuvables.</li>
+<li>Le verdict oral des vidéos : aucune transcription lue.</li>
+<li>Le temps de recharge de 8 s sur Doigts de givre et la refonte du T1 du 3 décembre : évoqués, absents des notes officielles.</li>
+<li>Ta valeur exacte de toucher, et le rôle exact des 3 points Givre du build (probablement Précision).</li>
+</ul>
+<p class="mut">Tout repose sur une journée de logs de raid. D'autres réglages de classes sont annoncés : la double spé te protège si le Feu profond ou un autre build prend l'avantage.</p>
+</div>
+</section>
+
+<footer><div class="wrap">Sources principales : Blizzard (notes et correctifs), Wowhead Forever (guides Arcanes, Feu, Givre, tier lists), warcraft.wiki.gg, foreverlogs.gg, armurerie Blizzard et outof.games, ConquestCapped, Timesaver, chaînes YouTube citées. Situation au 10 décembre 2026.</div></footer>
+
+<script>
+{
+const C={p:'var(--red)',m:'var(--amb)',o:'var(--grn)'};
+const VL={p:'À changer en priorité',m:'À améliorer',o:'Bon pour l’instant'};
+const slots=[
+{k:'head',c:'L',n:'Tête',cur:'Bandeau rouge en tisse-mage',i:48,v:'p',t:'Turban de tisse-sort (Général Drakkisath, UBRS), ou Chapeau de feutre cramoisi (Barthilas, Stratholme)',b:'Sorcerer’s Crown (T0.5)',x:'Ajoute l’Arcanum de focalisation (+8 PS).'},
+{k:'neck',c:'L',n:'Cou',cur:'Pendentif de cristal arcanique',i:52,v:'o',t:'Collier de coquillages nacrés (Maître canonnier Willey, Stratholme)',b:'Collier de coquillages nacrés',x:'Faible priorité. Enchantement Spell Power (+6 PS).'},
+{k:'sh',c:'L',n:'Épaules',cur:'Espauliers célestes de courroux glacial',i:59,v:'p',t:'Châle funéraire (n’importe quel boss de Scholomance)',b:'Sorcerer’s Mantle (T0.5)',x:'Le bonus Givre ne sert à rien en Arcanes-Feu : à changer dès la respé.'},
+{k:'back',c:'L',n:'Dos',cur:'Cape de l’esprit follet',i:52,v:'m',r:1,t:'Cape en tisse-arcane (75 Réals, Pix Xizzix)',b:'Cape en tisse-arcane',x:'Elle apporte 1 % de toucher. Deuxième achat de Réals.'},
+{k:'chest',c:'L',n:'Torse',cur:'Robe de la couronne royale',i:60,v:'o',t:'Robe de magistère (Drakkisath) ou Robes of Dark Summons (Impaan, Blackmaw Hold)',b:'Robe de l’archimage (couture, liée quand ramassée)',x:'Il manque l’enchantement Major Intellect (+10 Int).'},
+{k:'wr',c:'L',n:'Poignets',cur:'Brume-funeste',i:57,v:'m',s:1,t:'Manchettes de magistère (BoE, BRS) ou Bracelets de prisonnier (quête « The Love Potion », BRD)',b:'Sorcerer’s Bindings (T0.5)',x:'Enchantement Greater Spellpower (+16 PS). Change-les en même temps que les mains et la taille.'},
+{k:'hands',c:'R',n:'Mains',cur:'Brume-funeste',i:59,v:'m',s:1,t:'Mains de puissance (Intendant Zigris, LBRS)',b:'Sorcerer’s Gauntlets (T0.5)',x:'Ces mains portent du toucher : ne descends pas plus loin du cap.'},
+{k:'waist',c:'R',n:'Taille',cur:'Brume-funeste',i:58,v:'m',s:1,r:1,t:'Corde de magicien (100 Réals) ou Écharpe de Ban’thok (Ok’thor, arène de BRD)',b:'Ceinture de l’archimage (≈ 550-625 po)',x:'Les 3 pièces Brume-funeste donnent ≈ +18 PS ensemble : remplace-les en bloc.'},
+{k:'legs',c:'R',n:'Jambes',cur:'Pantalon en tisse-fantôme',i:58,v:'m',t:'Pantalon du voile céleste (Omokk, LBRS) ou Jambières de magistère (Baron Rivendare, Stratholme)',b:'Sorcerer’s Leggings (T0.5)',x:'Ajoute l’Arcanum de focalisation.'},
+{k:'feet',c:'R',n:'Pieds',cur:'Bottes en tisse-mage noir',i:46,v:'p',t:'Bottes de précision de Kayser (Maître de guerre Voone, LBRS)',b:'Sorcerer’s Sandals (T0.5)',x:'Ton pire emplacement après la bague 2. Premier drop à viser.'},
+{k:'r1',c:'R',n:'Bague 1',cur:'Pierre chantante d’Ironforge',i:60,v:'o',t:'—',b:'Pierre chantante d’Ironforge',x:'Déjà BiS Arcanes : ne touche à rien.'},
+{k:'r2',c:'R',n:'Bague 2',cur:'Anneau purifié',i:44,v:'p',r:1,t:'Anneau de canaliste (75 Réals, Pix Xizzix)',b:'Anneau de canaliste',x:'Ilvl 44 et pas de toucher. Premier achat de Réals : il te manque 25 Réals.'},
+{k:'t1',c:'R',n:'Bijou 1',cur:'Icône vilebranche purifiée',i:51,v:'m',t:'Œil de la Bête (quête « General Drakkisath’s Demise », UBRS)',b:'Emblème draconique imprégné (Drakkisath)',x:'Passif acceptable en attendant. Emblème contre Onyxia, Highborne Research Tablet contre nagas et satyres.'},
+{k:'t2',c:'R',n:'Bijou 2',cur:'Talisman de gardien',i:50,v:'p',r:1,t:'Œil de la Bête, puis Analyseur de faiblesse (125 Réals)',b:'Œil de la Bête',x:'Bijou de détection de la furtivité : zéro DPS. À retirer aujourd’hui pour n’importe quel bijou offensif.'},
+{k:'mh',c:'W',n:'Main droite',cur:'Lame de l’arbitre + Révélation',i:53,v:'m',t:'Dague sorcière (Sombremaître Gandling, Scholomance)',b:'Lame feuille-de-saule (BoE ≈ 600-680 po)',x:'Fais reposer Révélation sur la nouvelle arme. La Lame de l’arbitre porte du toucher.'},
+{k:'oh',c:'W',n:'Main gauche',cur:'Colifichet en obsidienne',i:58,v:'o',t:'Tome des Égarés (Drakkisath)',b:'Therazane’s Touch (Garde Foudrepique exalté)',x:'Déjà dans la liste Wowhead. Enchantement Wisdom.'},
+{k:'rg',c:'W',n:'Baguette',cur:'Felflick’s Fire Flicker',i:58,v:'o',t:'Stylet d’os (Sombremaître Gandling, Scholomance)',b:'Stylet d’os',x:'Faible priorité.'}
+];
+const tile=s=>`<button class="slot" type="button" data-k="${s.k}" aria-pressed="false" style="--c:${C[s.v]}"><span class="ilv">${s.i}</span><span><span class="sn">${s.n}${s.r?'<span class="chip">Réals</span>':''}${s.s?'<span class="chip">Set</span>':''}</span><br><span class="si">${s.cur}</span></span></button>`;
+const put=(id,c)=>{document.getElementById(id).innerHTML=slots.filter(s=>s.c===c).map(tile).join('')};
+put('cL','L');put('cR','R');put('cW','W');
+document.getElementById('cL').insertAdjacentHTML('beforeend',`<div class="legend"><div><i style="background:var(--red)"></i>À changer en priorité</div><div><i style="background:var(--amb)"></i>À améliorer</div><div><i style="background:var(--grn)"></i>Bon pour l’instant</div><div class="mut" style="margin-top:6px">Le chiffre est le niveau d’objet. « Réals » : achetable chez Pix Xizzix. « Set » : bonus Brume-funeste.</div></div>`);
+const avg=slots.reduce((a,s)=>a+s.i,0)/slots.length;
+document.getElementById('avg').textContent=avg.toFixed(1).replace('.',',');
+const det=document.getElementById('det');
+const show=k=>{const s=slots.find(x=>x.k===k);
+document.querySelectorAll('.slot').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+det.style.setProperty('--c',C[s.v]);
+det.innerHTML=`<h3>${s.n} : ${s.cur} <span class="verd" style="--c:${C[s.v]}">${VL[s.v]}</span></h3><div><div class="lab">Porté (ilvl)</div><div class="v">${s.cur}, ${s.i}</div></div><div><div class="lab">Cible sans achat</div><div class="v">${s.t}</div></div><div><div class="lab">Pré-BiS Arcanes</div><div class="v">${s.b}</div></div><div><div class="lab">À savoir</div><div class="v">${s.x}</div></div>`};
+document.getElementById('doll').addEventListener('click',e=>{const b=e.target.closest('.slot');if(b)show(b.dataset.k)});
+show('t2');
+
+const svg=document.getElementById('sig');
+const cx=150,cy=150;
+const arc=(r,a0,a1)=>{const p=a=>[cx+r*Math.cos(a-Math.PI/2),cy+r*Math.sin(a-Math.PI/2)];const[x0,y0]=p(a0),[x1,y1]=p(a1);return`M${x0.toFixed(2)} ${y0.toFixed(2)}A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`};
+const ring=(r,w,parts,op)=>{let a=0,out='';const gap=.035;parts.forEach(([n,col])=>{if(!n)return;const sp=n/51*2*Math.PI;const d=arc(r,a+gap,a+sp-gap);const len=r*(sp-2*gap);out+=`<path class="arcp" d="${d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" opacity="${op}" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${len.toFixed(1)}" data-len="${len.toFixed(1)}"/>`;a+=sp});return out};
+let ticks='';for(let i=0;i<60;i++){const a=i/60*2*Math.PI,r0=i%5?141:137,r1=146;ticks+=`<line x1="${(cx+r0*Math.sin(a)).toFixed(1)}" y1="${(cy-r0*Math.cos(a)).toFixed(1)}" x2="${(cx+r1*Math.sin(a)).toFixed(1)}" y2="${(cy-r1*Math.cos(a)).toFixed(1)}" stroke="#4a4f8c" stroke-width="${i%5?1:2}"/>`}
+let star='';const pts=[];for(let i=0;i<7;i++){const a=i/7*2*Math.PI;pts.push([cx+72*Math.sin(a),cy-72*Math.cos(a)])}
+for(let i=0;i<7;i++){const p=pts[i],q=pts[(i+3)%7];star+=`<line x1="${p[0].toFixed(1)}" y1="${p[1].toFixed(1)}" x2="${q[0].toFixed(1)}" y2="${q[1].toFixed(1)}" stroke="#b48cff" stroke-opacity=".22" stroke-width="1"/>`}
+svg.innerHTML=`<defs><radialGradient id="glow"><stop offset="0" stop-color="#3a2d7a"/><stop offset="1" stop-color="#0d0f20" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="150" r="128" fill="url(#glow)"/>${ticks}<circle cx="150" cy="150" r="76" fill="none" stroke="#2c3160"/>${star}`+
+ring(122,16,[[32,'#b48cff'],[16,'#ff8a3d'],[3,'#7fd0ff']],1)+ring(96,8,[[12,'#b48cff'],[0,'#ff8a3d'],[39,'#7fd0ff']],.55)+
+`<text x="150" y="152" text-anchor="middle" font-family="Marcellus,serif" font-size="36" fill="#eceaf8">32/16/3</text><text x="150" y="176" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="14" fill="#aeadcc">Arcanes-Feu</text><text x="150" y="118" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="13" fill="#7fd0ff" opacity=".85">avant 12/0/39</text>`;
+requestAnimationFrame(()=>requestAnimationFrame(()=>svg.querySelectorAll('.arcp').forEach(p=>p.style.strokeDashoffset='0')));
+
+const buys=[['Anneau de canaliste',75,'remplace l’Anneau purifié (44)'],['Cape en tisse-arcane',75,'+1 % de toucher'],['Analyseur de faiblesse',125,'bijou offensif'],['Corde de magicien',100,'avec poignets et mains, pour le set']];
+const total=375;
+const nr=document.getElementById('nr');
+let saved=50;try{const v=localStorage.getItem('tj-reals');if(v!==null&&!isNaN(+v))saved=+v}catch(e){}
+nr.value=saved;
+const drawR=()=>{let n=Math.max(0,Math.min(250,Math.floor(+nr.value||0)));
+try{localStorage.setItem('tj-reals',n)}catch(e){}
+document.getElementById('bigN').textContent=n;
+document.getElementById('fill').style.width=Math.min(100,n/total*100)+'%';
+let cum=0,left=n,firstMiss=null;
+const mk=[];const li=[];
+buys.forEach(([name,cost,why],i)=>{cum+=cost;const ok=left>=cost;if(ok)left-=cost;else if(firstMiss===null)firstMiss=[name,cost-left];
+mk.push(`<div class="mk ${n>=cum?'got':''}" style="left:${(cum/total*100).toFixed(2)}%"><span class="t ${i%2?'dn':'up'}">${cum}</span></div>`);
+li.push(`<li><span class="n">${cost}</span><span><b>${name}</b><br><span class="sm mut">${why}</span></span>${ok?'<span class="ok">Achetable</span>':`<span class="no">encore ${cost-left}</span>`}</li>`);
+if(!ok)left=0});
+document.getElementById('trk').innerHTML='<div class="fill" id="fill" style="width:'+Math.min(100,n/total*100)+'%"></div>'+mk.join('');
+document.getElementById('buy').innerHTML=li.join('');
+document.getElementById('rmsg').textContent=firstMiss?`Prochain achat : ${firstMiss[0]}, il te manque ${firstMiss[1]} Réals. Il en faut ${Math.max(0,total-n)} au total pour les quatre pièces. Une seule Scholomance complète, avec sa dizaine de boss, en rapporte déjà une bonne partie.`:'Tu as de quoi tout acheter : file chez Pix Xizzix.';
+};
+nr.addEventListener('input',drawR);
+document.getElementById('rst').addEventListener('click',()=>{nr.value=50;drawR()});
+drawR();
+
+const steps=[
+['Aujourd’hui, sans farm',['Acheter la double spé (50 po) chez le maître mage','Placer Arcanes-Feu 32/16/3 et racheter les rangs de sorts','Garder Givre 12/0/39 en spé 2 pour farmer','Retirer le Talisman de gardien pour un bijou offensif','Activer /combatlog et envoyer sur foreverlogs.gg']],
+['Quêtes et enchantements',['Quête de l’Œil de la Bête (UBRS)','Bracelets de prisonnier, quête « The Love Potion » (BRD)','Libram de focalisation à Hache-tripes : Arcanum tête et jambes','Greater Spellpower aux poignets, Major Intellect au torse']],
+['Boucle quotidienne et Réals',['LBRS, UBRS, Scholomance, Stratholme chaque jour','Bottes de Kayser (Voone), Turban (Drakkisath), Châle funéraire (Scholo)','Dague sorcière et Stylet d’os (Gandling), Mains de puissance (Zigris)','Réals : Anneau, Cape, Analyseur, puis Corde avec poignets et mains']],
+['Raid',['Amulette de Feudrake pour Onyxia','Réputation The Watchers honoré et 5 fragments de broche','Pièces à toucher : Webwoven Sash, Wildweave Pants, Prism of Duality','Plus tard seulement : T0.5, Lame feuille-de-saule, Mantelet']]
+];
+let done={};try{done=JSON.parse(localStorage.getItem('tj-plan')||'{}')||{}}catch(e){done={}}
+document.getElementById('steps').innerHTML=steps.map(([h,items],i)=>`<div class="card step"><h3>${['Étape 1','Étape 2','Étape 3','Étape 4'][i]} · ${h}</h3><ul>${items.map((t,j)=>`<li><label><input type="checkbox" id="st-${i}-${j}" ${done[`${i}-${j}`]?'checked':''}><span>${t}</span></label></li>`).join('')}</ul></div>`).join('');
+const prog=()=>{const all=document.querySelectorAll('#steps input');const n=[...all].filter(x=>x.checked).length;document.getElementById('prog').textContent=`${n} sur ${all.length} fait${n>1?'s':''}.`};
+document.getElementById('steps').addEventListener('change',e=>{const id=e.target.id.slice(3);done[id]=e.target.checked;try{localStorage.setItem('tj-plan',JSON.stringify(done))}catch(x){}prog()});
+prog();
+
+const dps=[['Démonologie (réf.)',703,580,'#6b6f99'],['Arcanes',506,451,'#b48cff'],['Givre',498,408,'#7fd0ff'],['Feu',382,240,'#ff8a3d']];
+document.getElementById('dps').innerHTML=dps.map(([n,a,m,c])=>`<div class="row"><span>${n}</span><div class="bar"><span style="width:${a/703*100}%;--c:${c}"></span><span class="med" style="width:${m/703*100}%"></span></div><span class="num">${a} / ${m}</span></div>`).join('');
+
+const boss=[['Bandalar, Summit Guardian (Hyjal)','798 / 825, 2e spé sur 29','743 (≈1)','650 / 663','Arcanes nettement devant'],['Old Gloomlurker (Hyjal)','526 / 520','478 (≈1)','408 (≈1)','Arcanes'],['Gharalis the Abyssal (Hyjal)','524 / 449','—','—','Seul l’Arcanes est loggé'],['Chillhowl (Barrow Deeps)','486 / 532, 3e sur 22','167 (≈1)','—','Arcanes'],['Khalith the Dreadspinner (Barrow Deeps)','15e sur 15','405 / 240','—','Feu, échantillon minuscule'],['Amethrax (Barrow Deeps)','526 / 488, 3e sur 17','—','—','Seul l’Arcanes est loggé'],['Onyxia','345 / 332','98 (≈1)','330 / 332','Arcanes ≈ Givre'],['Ancient of Decay (Hyjal)','—','—','—','Pas encore tué']];
+document.getElementById('boss').innerHTML=boss.map(r=>`<tr>${r.map((c,i)=>`<td${i>0&&i<4?' class="r"':''}>${c}</td>`).join('')}</tr>`).join('');
+
+const bis=[['Tête','Sorcerer’s Crown (quête T0.5 « Saving the Best for Last »)','Turban de tisse-sort (Drakkisath, UBRS) ; Chapeau de feutre cramoisi (Barthilas, Stratholme)'],['Cou','Collier de coquillages nacrés (Willey, Stratholme)','Idem, ou Star of Mystaria (Balnazzar)'],['Épaules','Sorcerer’s Mantle (T0.5 « Anthion’s Parting Words »)','Châle funéraire (tout boss de Scholomance)'],['Dos','Cape en tisse-arcane (75 Réals)','Idem, garantie'],['Torse','Robe de l’archimage (couture 295, liée quand ramassée)','Robe de magistère (Drakkisath) ; Robes of Dark Summons (Impaan, Blackmaw Hold)'],['Poignets','Sorcerer’s Bindings (T0.5)','Manchettes de magistère (BoE, BRS) ; Bracelets de prisonnier (BRD)'],['Mains','Sorcerer’s Gauntlets (T0.5, 80 po)','Mains de puissance (Zigris, LBRS)'],['Taille','Ceinture de l’archimage (BoE ≈ 550 po)','Corde de magicien (100 Réals) ; Écharpe de Ban’thok (arène BRD)'],['Jambes','Sorcerer’s Leggings (T0.5)','Jambières de magistère (Rivendare) ; Pantalon du voile céleste (Omokk, LBRS)'],['Pieds','Sorcerer’s Sandals (T0.5)','Bottes de précision de Kayser (Voone, LBRS)'],['Bagues','Anneau de canaliste (75 Réals) + Pierre chantante d’Ironforge (BRD)','Anneau runique de sorcellerie (Valthalak, UBRS)'],['Bijoux','Œil de la Bête (quête UBRS) + Emblème draconique imprégné (Drakkisath)','Analyseur de faiblesse (125 Réals) ; Icône vilebranche purifiée'],['Arme','Lame feuille-de-saule (BoE ≈ 600-680 po)','Dague sorcière (Gandling, Scholomance)'],['Main gauche','Therazane’s Touch (Foudrepique exalté)','Tome des Égarés (Drakkisath) ; Colifichet en obsidienne (Pusillin)'],['Baguette','Stylet d’os (Gandling)','Idem']];
+document.getElementById('bis').innerHTML=bis.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const gold=[['Krol’dok Stronghold',50,80,'ogres, sans dépeçage'],['Hache-tripes Nord',35,50,'mâtins, dépeçage requis'],['Temple d’Atal’Hakkar',35,50,'+⅓ avec dépeçage'],['Silithus',25,35,'']];
+document.getElementById('gold').innerHTML='<p class="sm mut" style="margin:0">Or par heure estimé (fourchette)</p>'+gold.map(([n,a,b,w])=>`<div class="row"><span>${n}${w?`<br><span class="sm mut">${w}</span>`:''}</span><div class="bar"><span style="left:${a/80*100}%;width:${(b-a)/80*100}%;--c:var(--gold)"></span></div><span class="num">${a}-${b} po</span></div>`).join('');
+
+const yt='https://www.youtube.com/watch?v=';
+const vids=[['10/12','Xaryu','How to ACTUALLY Play Arcane Mage in WoW Forever','jqhnliGfE8w','TITRE','Guide de jeu Arcanes, le jour du premier raid'],['≈09/12','Xaryu','Everyone Says WoW Forever Mages Will Suck… They’re Wrong','C_XJWT6N3G0','TITRE','Retour à l’optimisme après les craintes de nerfs'],['≈03/12','Xaryu','WoW Forever’s First BIG Hotfix Changes Everything','ljNNzq1jjnY','EXTRAIT','Réaction au correctif du 1er décembre'],['≈02/12','Xaryu','Which Mage Spec Should I ACTUALLY Play in WoW Forever?','E8KOkmoZzSU','TITRE','Choix de spé ; verdict inconnu'],['10/12','Perfect Gaming Weather','Every Mage Build in WoW Forever Simmed','-8YdMMzZWHo','DESC','Builds de 7 sites simulés ; chapitres Deep Fire et Arcane + Fire ; les cumuls de Déflagration ne se rafraîchissent pas'],['09/12','Perfect Gaming Weather','DPS Tier List After the Dec 4 & Dec 7 Class Tuning','JUKOd3LED88','DESC','Givre 1er, Feu 5e, Arcanes 6e en partant du plus faible, sur 20'],['10/12','HitCapped','Mage in WoW: Forever: Overpowered or Gutted?','bc6akdsunL4','DESC','Tour des spés, du mana et des parchemins ; pas encore de vraies données de raid'],['09/12','Liljaina','Mage Tier Set Changed Prior to the Raids Dropping','X9DeZpxHQgs','DESC','T1 refondu le 3/12 : bonus 5 pièces par spé, plus lié à Givrefeu'],['≈02/12','Liljaina','Mage BiS List on a Budget','76SFroh1TM4','EXTRAIT','Pré-BiS Feu chiffré à ≈ 1 800 po'],['≈01/12','Liljaina','Which Mage Spec Does the Most DPS in WoW Forever?','ATX7INrDnSk','EXTRAIT','Scholomance en build raid 16/32/3'],['09/12','fonsas','Arcane Fire Mage Raid Consumables Checklist','C-zFvsr91I8','DESC','Liste de consommables Arcanes-Feu'],['05/12','Forever Codex','Mage Pre-Raid BiS: The Last Tier 0.5 Stage Isn’t Worth Wearing','uCKEia-lFRY','DESC','Dernière étape T0.5 inutile en Feu/Givre, mais l’Arcanes garde le set'],['07/12','Forever Codex','Green Items Beat Free Gear in Five Slots','kBUMLSxU4V8','DESC','Les verts « de courroux » battent les bleus de donjon pour Feu/Givre'],['19/11','Zeegers','Arcane Fire Mage Guide','yY7QlZl7HR4','DESC','Build très mobile, priorités dynamiques'],['07/12','Venruki','First Raid As A Mage (NO TIER 0.5)','F_AIX2o4AIQ','TITRE','Le T0.5 complet n’est pas nécessaire pour raider'],['≈27/11','AverageJonas WoW','Is Frostfire Mage ACTUALLY bad?','JxmnOSemvWU','EXTRAIT','Défense du Givrefeu, avant le correctif'],['≈13/11','KaidGames2','The ONLY FROST MAGE Guide You Need','jNIvlOu6N2s','EXTRAIT','Guide Givre complet, avant les correctifs de décembre'],['≈07/12','Sodapoppin','Sodapoppin’s Class Tier List For WoW Forever','SCJFiyHawO8','TITRE','Tier list de classes ; place du mage inconnue'],['02/12','Berke','Mage AOE got NERFED','Cx9qdCX0mJg','TITRE','Réaction au correctif du 1er décembre'],['10/12','Morphus TV','This New Trinket Solves Mage AoE Mana','sQS5urRhtwg','DESC','Bijou Blue Dragon (Foire de Sombrelune) pour le mana en farm'],['26/11','Ballasta (FR)','WoW Forever : meilleur build Mage Arcanes DPS','CxJchkRgvrY','DESC','Recommande 32/16/3 ; mana, cap de toucher, armes à farmer'],['≈28/11','Le Gobelin Malin (FR)','Arcanes, Feu ou Givre ? La bonne spé pour l’XP, les raids et le PvP','JmIitK277IA','EXTRAIT','Revue des trois spés ; verdict absent de l’extrait'],['03/11','Aïdo (FR)','GUIDE MAGE COMPLET','4q4nnsQozGg','DESC','Changements, leveling, builds et rotations ; avant la fin de jeu'],['28/11','Lapi (FR)','LA RESPÉCIALISATION DANS WOW FOREVER','MgP1pZiVYj0','TITRE','Conseils sur la respé']];
+document.getElementById('vids').innerHTML=vids.map(([d,c,t,id,b,s])=>`<tr><td style="white-space:nowrap">${d}</td><td>${c}</td><td><a href="${yt}${id}">${t}</a></td><td><span class="tag">${b}</span></td><td>${s}</td></tr>`).join('');
+}
+</script>
+<script>{const lab=()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}};lab();new MutationObserver(lab).observe(document.body,{childList:true,subtree:true})}</script>
+</body>
+</html>

@@ -204,9 +204,9 @@ footer{padding:28px max(5vw,16px);color:var(--mut);font-size:14px;border-top:1px
 .mi span{font-size:12px;color:var(--mut)}
 .mx td{vertical-align:middle}
 @media(max-width:600px){.stp{padding-left:40px}.dot{width:29px;height:29px;font-size:15px}.stp::before{left:13px}.stair{height:200px;gap:6px}}
-.tonight{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;counter-reset:n}
-.tonight li{counter-increment:n;position:relative;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:14px 44px 16px 16px}
-.tonight li::before{content:counter(n);position:absolute;right:14px;top:8px;font-family:Marcellus,serif;font-size:34px;color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.tonight{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;counter-reset:n;align-items:start}
+.tonight>li{counter-increment:n;position:relative;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:14px 44px 16px 16px}
+.tonight>li::before{content:counter(n);position:absolute;right:14px;top:8px;font-family:Marcellus,serif;font-size:34px;color:color-mix(in srgb,var(--gold) 45%,transparent)}
 .tonight .tt{display:block;font-size:14px;color:var(--gold);font-weight:700;margin-bottom:6px;padding-right:30px}
 </style>
 </head>
@@ -247,14 +247,27 @@ footer{padding:28px max(5vw,16px);color:var(--mut);font-size:14px;border-top:1px
 
 <section class="band alt" id="soir">
 <div class="wrap">
-<h2>Ce soir : la spé, l'anneau et un premier donjon</h2>
-<p class="mut">Le plus rentable pour une soirée, dans l'ordre. Les durées sont des estimations.</p>
+<h2>Ce soir : la spé, les quêtes de Pix et un LBRS qui compte quatre fois</h2>
+<p class="mut">Dans l'ordre. Les durées sont des estimations. Ce qui a changé : passe chez Pix <b>avant</b> le donjon, car seuls les Réaux ramassés après avoir pris sa quête comptent.</p>
 <ol class="tonight">
-<li><span class="tt">En ville · ≈ 15 min</span><div><b>Chez le maître mage :</b> achète la double spé (50 po). Mets Arcanes-Feu 32/16/3 en spé 1 et Givre 18/0/33 (version donjon) en spé 2, puis rachète les rangs de sorts. Retire le Talisman de gardien et tape <code>/combatlog</code>.</div></li>
-<li><span class="tt">Un donjon · ≈ 30-45 min</span><div><b>Pic Rochenoire inférieur ou Scholomance</b>, en Arcanes-Feu. Chaque boss donne 1 Réal par jour : il t'en manque 25 pour l'Anneau de canaliste. En bonus possible : Bottes de Kayser (Voone, LBRS) ou Châle funéraire (n'importe quel boss de Scholomance).</div></li>
-<li><span class="tt">Baie-du-Butin · ≈ 10 min</span><div><b>Chez Pix Xizzix (28.4, 75.8) :</b> achète l'Anneau de canaliste (75 Réals), qui remplace ta bague ilvl 44, et prends la quête hebdomadaire.</div></li>
-<li><span class="tt">S'il te reste du temps</span><div><b>De l'or en Givre farm :</b> Hache-tripes Nord (Gordok Mastiffs, dépeçage) ou Temple d'Atal'Hakkar, sans dépasser 5 entrées par heure. Garde l'or pour les enchantements poignets (Greater Spellpower) et torse (Major Intellect).</div></li>
+<li><span class="tt">Hurlevent · ≈ 15 min</span><div><b>Chez le maître mage :</b> achète la double spé (50 po). Mets Arcanes-Feu 32/16/3 en spé 1 et Givre 18/0/33 (version donjon) en spé 2, puis rachète les rangs de sorts. Retire le Talisman de gardien et tape <code>/combatlog</code>.</div></li>
+<li><span class="tt">Baie-du-Butin · ≈ 10 min</span><div><b>Chez Pix Xizzix (28.4, 75.8) :</b> prends «&nbsp;Montrez-moi l'argent !&nbsp;» et les trois «&nbsp;Recherche&nbsp;», surtout <b>«&nbsp;actes juridiques de Rochenoire&nbsp;»</b>. N'achète rien : tu as 50 Réaux et l'Anneau de canaliste en coûte 75.</div></li>
+<li><span class="tt">Pic Rochenoire inférieur · ≈ 45-60 min</span><div><b>En Arcanes-Feu, un seul passage pour quatre choses :</b>
+<ul class="sm" style="margin:6px 0 0;padding-left:18px">
+<li>À l'entrée, approche l'<b>Infiltrateur du Bouclier balafré</b> : il se transforme et donne «&nbsp;Le sceau de l'ascension&nbsp;».</li>
+<li>Gemmes sur <b>Omokk</b>, <b>Voone</b> et <b>Wyrmthalak</b>, plus le Sceau non décoré sur les monstres.</li>
+<li><b>Wyrmthalak</b> lâche les <b>Ordres de Drakkisath</b> (début de l'Œil de la Bête) et l'objet pour Pix.</li>
+<li>Des Réaux sur chaque boss, et peut-être les Bottes de Kayser (Voone).</li></ul>
+Garde de la place dans tes sacs : un objet de quête peut disparaître si tu es plein.</div></li>
+<li><span class="tt">Veille de Morgan · ≈ 10 min</span><div><b>Juste à côté, dans les Steppes Ardentes :</b> rends les Ordres au <b>Maréchal Maxwell</b> (84.6, 68.8) et prends «&nbsp;La reddition du général Drakkisath&nbsp;». Sur place, <b>Helendis Riverhorn</b> (85.6, 69.0) donne «&nbsp;La menace des draconiens&nbsp;», le début de l'accès à Onyxia.</div></li>
+<li><span class="tt">S'il te reste du temps</span><div><b>Un 2e donjon pour les Réaux</b> : Scholomance (Châle funéraire possible). Compte environ 5 à 8 Réaux par donjon complet : il en faut 25 de plus pour l'anneau, donc 3 ou 4 donjons. <b>Sinon, de l'or</b> en Givre : Hache-Tripes Nord ou Temple d'Atal'Hakkar, 5 entrées par heure au maximum.</div></li>
 </ol>
+<div class="card" style="margin-top:16px"><b style="color:var(--gold)">Plus tard cette semaine</b>
+<ol class="sm" style="margin:8px 0 0;padding-left:20px">
+<li>Forge le Sceau de l'Ascension chez <b>Brandeguerre</b> (Marécage d'Âprefange).</li>
+<li><b>Pic Rochenoire supérieur</b> : Drakkisath donne l'<b>Œil de la Bête</b>, l'objet pour Pix et parfois la Robe de magistère.</li>
+<li><b>Profondeurs de Rochenoire</b> : Thaurissan pour Pix, et «&nbsp;Le philtre d'amour&nbsp;» chez Nagmara (Bracelets de prisonnier).</li>
+<li>Retour chez Pix à 75 Réaux : <b>Anneau de canaliste</b>, et rends la quête «&nbsp;Recherche&nbsp;» avant le reset hebdomadaire.</li></ol></div>
 </div>
 </section>
 

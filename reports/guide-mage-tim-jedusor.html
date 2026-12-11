@@ -230,8 +230,8 @@ footer{padding:28px max(5vw,16px);color:var(--mut);font-size:14px;border-top:1px
 
 <header class="band top">
 <div class="wrap">
-<h1>Tim Jedusor passe Arcanes-Feu</h1>
-<p class="lede">Dans WoW Forever au 10 décembre 2026, la meilleure spé unique pour le raid <i>et</i> le donjon est <b>Arcanes-Feu 32/16/3</b>. Le Givre reste jouable : prends-le en deuxième spé (18/0/33) pour les donjons, les quêtes et le farm. Ton équipement est pré-raid (niveau d'objet moyen ≈ 55,6 avec le Masque de Brume-funeste et la Dague sorcière). Le plus urgent : remplacer le bijou Talisman de gardien et monter le toucher vers 17 %. Les enchantements viendront quand les pièces seront définitives. Clique un emplacement pour voir quoi mettre à la place et où le trouver.</p>
+<h1>Tim Jedusor, mage Arcanes-Feu</h1>
+<p class="lede">Ta meilleure spé pour le raid <i>et</i> le donjon dans WoW Forever est <b>Arcanes-Feu 32/16/3</b>. Le Givre 18/0/33 reste en spé 2 pour les donjons, les quêtes et le farm. Ton stuff est pré-raid (ilvl moyen ≈ 55,6) : le plus urgent est de remplacer le Talisman de gardien et de monter le toucher vers 17 %. Clique un emplacement pour voir quoi mettre à la place, survole un objet pour sa fiche.</p>
 
 <div class="doll" id="doll">
   <div class="col" id="cL"></div>
@@ -380,7 +380,7 @@ Garde de la place dans tes sacs : un objet de quête peut disparaître si tu es 
 .qx-bd .o{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
 .qx-bd .w{color:var(--red);border-color:color-mix(in srgb,var(--red) 45%,transparent)}
 .qx-from{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin-top:12px;font-size:15px;background:var(--bg);border-radius:10px;padding:10px 12px}
-.qx-from dt{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700;padding-top:3px}
+.qx-from dt{font-size:12px;letter-spacing:0;text-transform:none;color:var(--mut);font-weight:700;padding-top:3px}
 .qx-from dd{margin:0}
 .qx code,.qx-a code{font:600 13px/1 ui-monospace,Menlo,Consolas,monospace;background:#0b0c18;border:1px solid var(--line);border-radius:5px;padding:3px 6px;color:var(--frost);white-space:nowrap}
 .qx ol{margin:12px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:7px}
@@ -510,12 +510,12 @@ A.forEach(([ic,qc,n,t])=>{const d=document.createElement('div');d.className='qx-
 .rt-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:18px 0 4px}
 .rt-head h3{margin:0;font-size:clamp(24px,3vw,32px);color:var(--sc)}
 .rt-head p{margin:0;max-width:62ch}
-.rt-lbl{font:700 12px/1.2 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:26px 0 10px}
+.rt-lbl{font:700 12px/1.2 "Source Sans 3",sans-serif;letter-spacing:0;text-transform:none;color:var(--mut);margin:26px 0 10px}
 .rt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30em),1fr));gap:22px 34px;align-items:start}
 .rt-frame{background:linear-gradient(#1a1b30,#121325);border:1px solid #3a3d63;border-radius:10px;padding:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
 .rt-bar{display:flex;flex-wrap:wrap;gap:7px;padding:8px;background:#07080f;border:1px solid #2a2c45;border-radius:6px;box-shadow:inset 0 2px 6px rgba(0,0,0,.8)}
 .rt-bar+.rt-bar{margin-top:8px}
-.rt-bar small{flex-basis:100%;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8d8cad;margin:-2px 0 -1px 2px}
+.rt-bar small{flex-basis:100%;font-size:11px;letter-spacing:0;text-transform:none;color:#8d8cad;margin:-2px 0 -1px 2px}
 .rt-ic{--s:48px;display:inline-block;vertical-align:middle;position:relative;width:var(--s);height:var(--s);flex:none;border-radius:4px;padding:0;border:0;cursor:pointer;background:#000 center/cover no-repeat;box-shadow:0 0 0 1px #000,0 0 0 2px #5b5a6e,inset 0 0 0 1px rgba(255,255,255,.18),inset 0 -10px 14px rgba(0,0,0,.35)}
 .rt-ic:hover,.rt-ic.on{box-shadow:0 0 0 1px #000,0 0 0 2px var(--gold),0 0 12px rgba(233,196,106,.55)}
 .rt-ic:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -572,7 +572,7 @@ A.forEach(([ic,qc,n,t])=>{const d=document.createElement('div');d.className='qx-
 .rt-next .plus{font:400 28px Marcellus,serif;color:var(--mut)}
 .rt-next b{display:block;font:400 24px/1.15 Marcellus,Georgia,serif;margin-top:12px;color:var(--sc)}
 .rt-next p{margin:6px auto 0;max-width:34ch;font-size:15px}
-.rt-next small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.rt-next small{display:block;font-size:12px;letter-spacing:0;text-transform:none;color:var(--mut);margin-bottom:10px}
 .rt-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .rt-list li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
 .rt-list .ics{display:flex;gap:4px;flex:none}
@@ -960,7 +960,7 @@ if(!S[cur.s])cur.s='af';render();
 .mn-tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:var(--pan2);border:1px solid var(--line);border-radius:99px;padding:3px 10px 3px 3px}
 .mn-tag i{width:22px;height:22px;border-radius:50%;background:center/cover;box-shadow:0 0 0 1px #000}
 .mn-way{width:100%;border-collapse:collapse;font-size:15px}
-.mn-way th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:700;padding:6px 10px;border-bottom:1px solid var(--line)}
+.mn-way th{text-align:left;font-size:12px;letter-spacing:0;text-transform:none;color:var(--mut);font-weight:700;padding:6px 10px;border-bottom:1px solid var(--line)}
 .mn-way td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 .mn-way code{font:600 14px/1 ui-monospace,Menlo,Consolas,monospace;background:#0b0c18;border:1px solid var(--line);border-radius:6px;padding:5px 8px;color:var(--frost);white-space:nowrap}
 .mn-cp{font:inherit;font-size:13px;font-weight:700;margin-left:8px;min-height:32px;padding:0 10px;border-radius:7px;border:1px solid var(--line);background:var(--pan2);color:var(--ink);cursor:pointer}

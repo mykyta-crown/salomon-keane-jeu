@@ -1,0 +1,2458 @@
+{
+ "character": {
+  "avatar": {
+   "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar.jpg"
+  },
+  "class": {
+   "id": 8,
+   "name": "Mage",
+   "enum": "MAGE",
+   "slug": "mage"
+  },
+  "faction": {
+   "id": 0,
+   "name": "Alliance",
+   "enum": "ALLIANCE",
+   "slug": "alliance"
+  },
+  "gender": {
+   "id": 0,
+   "name": "Homme",
+   "enum": "MALE",
+   "slug": "homme"
+  },
+  "guild": {
+   "faction": {
+    "id": 0,
+    "name": "Alliance",
+    "enum": "ALLIANCE",
+    "slug": "alliance"
+   },
+   "name": "Under Average",
+   "region": "eu",
+   "slug": "under-average"
+  },
+  "isRemix": false,
+  "lastUpdatedTimestamp": {
+   "epoch": 1797039203000,
+   "iso8601": "2026-12-12T01:33:23Z"
+  },
+  "level": 60,
+  "media": {
+   "main-sd-raw": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-sd-raw.png"
+   },
+   "avatar-sd": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar-sd.jpg"
+   },
+   "main-raw": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-raw.png"
+   },
+   "avatar": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar.jpg"
+   }
+  },
+  "name": "Tim",
+  "professions": {
+   "primaries": [
+    {
+     "description": "Une compétence en dépeçage plus élevée vous permet de récolter les peaux de monstres plus puissants. Une fois que votre compétence dépasse 100, vous pouvez la diviser par 5 pour connaître le niveau maximum des monstres que vous pouvez dépecer.",
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
+     },
+     "id": 393,
+     "name": "Skinning",
+     "tiers": [
+      {
+       "id": 2947,
+       "maxSkillPoints": 300,
+       "name": "Skinning",
+       "skillPoints": 300
+      }
+     ]
+    },
+    {
+     "description": "Une compétence plus élevée en minage vous permet de récolter des minerais plus difficiles. Si vous ne pouvez pas récolter un minerai donné, augmentez votre score en récoltant des minerais plus accessibles dans des zones de niveau inférieur.",
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136248.jpg"
+     },
+     "id": 186,
+     "name": "Mining",
+     "tiers": [
+      {
+       "id": 2946,
+       "maxSkillPoints": 300,
+       "name": "Mining",
+       "skillPoints": 263
+      }
+     ]
+    }
+   ],
+   "secondaries": [
+    {
+     "description": "Un plus haut score dans la compétence cuisine vous permet d’apprendre des recettes plus difficiles. Les recettes de cuisine se trouvent dans le monde entier auprès de maîtres aussi bien qu’en recompense de quêtes ou qu’en butin de monstres.",
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+     },
+     "id": 185,
+     "name": "Cooking",
+     "tiers": [
+      {
+       "id": 2939,
+       "maxSkillPoints": 150,
+       "name": "Cooking",
+       "skillPoints": 150
+      }
+     ]
+    },
+    {
+     "description": "Un plus haut score dans la compétence pêche augmente vos chances d'attraper des poissons dans le monde. Si vous n'arrivez pas à pêcher dans une zone spécifique, allez dans des zones de plus bas niveau ou utilisez des appâts.",
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
+     },
+     "id": 356,
+     "name": "Fishing",
+     "tiers": [
+      {
+       "id": 2943,
+       "maxSkillPoints": 225,
+       "name": "Fishing",
+       "skillPoints": 158
+      }
+     ]
+    },
+    {
+     "description": "Une compétence plus élevée en secourisme  vous permet d'apprendre à mieux soigner. Il est possible d'augmenter cette compétence grâce à des professeurs, aux monstres que vous tuez ou en récompense de quêtes.",
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
+     },
+     "id": 129,
+     "name": "First Aid",
+     "tiers": [
+      {
+       "id": 2942,
+       "maxSkillPoints": 75,
+       "name": "First Aid",
+       "skillPoints": 11
+      }
+     ]
+    }
+   ]
+  },
+  "pvp": {
+   "honorableKills": {
+    "tier": 0,
+    "value": 0
+   },
+   "rank": {
+    "value": 0
+   },
+   "region": "eu"
+  },
+  "race": {
+   "id": 1,
+   "name": "Humain",
+   "enum": "HUMAN",
+   "slug": "human"
+  },
+  "region": "eu",
+  "ruleset": {
+   "name": "Normal",
+   "rulesetId": 2,
+   "slug": "normal"
+  },
+  "slug": "tim-jedusor",
+  "specs": [
+   {
+    "active": true,
+    "icon": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135932.jpg"
+    },
+    "id": "arcane",
+    "name": "Arcane",
+    "spentPoints": 18,
+    "talents": [
+     {
+      "cast": "Passive",
+      "description": "Augmente de 25% les points de dégâts que vous infligez avec une Baguette.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg"
+      },
+      "id": 135345,
+      "name": "Spécialisation Baguette",
+      "rank": 2
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente votre armure d’un montant égal à 75 % de votre Intelligence.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135733.jpg"
+      },
+      "id": 135332,
+      "name": "Résistance des arcanes",
+      "rank": 3
+     },
+     {
+      "cast": "Passive",
+      "description": "Réduit de 15 la résistance de votre cible à tous les types de magie, et diminue de 30% la menace générée par vos sorts d'Arcanes.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135894.jpg"
+      },
+      "id": 135342,
+      "name": "Subtilité des arcanes",
+      "rank": 2
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente toutes les résistances de 10. Tous les sorts auxquels vous résistez entièrement restaurent 2 % de votre total de mana. Cet effet ne peut pas se déclencher plus d’une fois par seconde.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136011.jpg"
+      },
+      "id": 135341,
+      "name": "Absorption de magie",
+      "rank": 2
+     },
+     {
+      "cast": "Passive",
+      "description": "Vous confère 10 % de chances d’entrer dans un état d’Idées claires après qu’un sort de dégâts a touché une cible. L’état d’Idées claires réduit de 100 % le coût en mana de votre prochain sort de dégâts.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136170.jpg"
+      },
+      "id": 135340,
+      "name": "Concentration des arcanes",
+      "rank": 5
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente la portée de vos sorts des Arcanes de 3 m.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/6035311.jpg"
+      },
+      "id": 135338,
+      "name": "Géométrie des arcanes",
+      "rank": 1
+     },
+     {
+      "cast": "Passive",
+      "description": "Vous confère 50% de votre vitesse de récupération du mana normale pendant l'incantation.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136208.jpg"
+      },
+      "id": 135333,
+      "name": "Méditation des arcanes",
+      "rank": 3
+     }
+    ]
+   },
+   {
+    "active": true,
+    "icon": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135846.jpg"
+    },
+    "id": "frost",
+    "name": "Givre",
+    "spentPoints": 33,
+    "talents": [
+     {
+      "cast": "Passive",
+      "description": "Réduit le temps d’incantation de votre sort Éclair de givre de 0,5 s.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135846.jpg"
+      },
+      "id": 135309,
+      "name": "Eclair de givre amélioré",
+      "rank": 5
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente de 6 % les chances de toucher avec tous les sorts.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135989.jpg"
+      },
+      "id": 135308,
+      "name": "Précision",
+      "rank": 3
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente de 100% les points de dégâts supplémentaires infligés par les coups critiques de vos sorts de Givre.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135855.jpg"
+      },
+      "id": 135307,
+      "name": "Eclats de glace",
+      "rank": 5
+     },
+     {
+      "cast": "Passive",
+      "description": "Confère 15 % de chances à vos effets d’engourdissement de geler la cible pendant 5 sec.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135842.jpg"
+      },
+      "id": 135304,
+      "name": "Morsure de givre",
+      "rank": 3
+     },
+     {
+      "cast": "Passive",
+      "description": "Ajoute un effet d’engourdissement à votre sort Blizzard. Il réduit la vitesse de déplacement de la cible de 15 % pendant 1,5 s.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135857.jpg"
+      },
+      "id": 135301,
+      "name": "Blizzard amélioré",
+      "rank": 1
+     },
+     {
+      "cast": "Instantané",
+      "cooldown": "8 s de recharge",
+      "cost": "Mana : 45",
+      "description": "Inflige 28 à 33 points de dégâts de givre à une cible ennemie. Inflige 300 % de dégâts de givre supplémentaires aux cibles gelées.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135844.jpg"
+      },
+      "id": 135297,
+      "name": "Javelot de glace",
+      "range": "portée de 30 m.",
+      "rank": 1
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente de 50 % les chances de coup critique de tous vos sorts contre les cibles gelées.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135849.jpg"
+      },
+      "id": 135298,
+      "name": "Fracasser",
+      "rank": 3
+     },
+     {
+      "cast": "Passive",
+      "description": "Augmente de 35% les points de dégâts infligés par votre sort Cône de froid.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135852.jpg"
+      },
+      "id": 135295,
+      "name": "Cône de froid amélioré",
+      "rank": 3
+     },
+     {
+      "cast": "Instantané",
+      "cooldown": "10 min de recharge",
+      "description": "Réinitialise les temps de recharge restants de tous vos autres sorts de givre.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135865.jpg"
+      },
+      "id": 135296,
+      "name": "Morsure du froid",
+      "rank": 1
+     },
+     {
+      "cast": "Passive",
+      "description": "Donne à vos effets d’engourdissement 15 % de chances de déclencher l’effet Doigts de givre, qui permet à 2 prochains sorts d’agir comme si la cible était gelée. Dure 15 sec.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/236227.jpg"
+      },
+      "id": 135294,
+      "name": "Doigts de givre",
+      "rank": 2
+     },
+     {
+      "cast": "Passive",
+      "description": "Confère à vos sorts Éclair de givre et Javelot de glace renforcé par Doigts de givre 100 % de chances d’appliquer l’effet Froid de l’hiver, qui augmente les dégâts infligés à la cible par votre prochain sort Cône de froid de 20 % ainsi que de 7 % de vos dégâts des sorts. Cumulable jusqu’à 5 fois. Les chances sont réduites pour les rangs d’Éclair de givre ayant un temps d’incantation plus court.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135836.jpg"
+      },
+      "id": 135293,
+      "name": "Froid hivernal",
+      "rank": 5
+     },
+     {
+      "cast": "Instantané",
+      "cooldown": "30 s de recharge",
+      "cost": "Mana : 305",
+      "description": "Vous protège à l’aide d’un bouclier qui absorbe 565 points de dégâts et augmente vos dégâts de givre de 15 % pendant 1 min. Tant que le bouclier est actif, vos dégâts de givre augmentent de 5 % supplémentaires, et vos incantations ne sont plus interrompues lorsque vous subissez des dégâts.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135988.jpg"
+      },
+      "id": 135292,
+      "name": "Barrière de glace",
+      "rank": 1
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "basic": {
+    "primary": [
+     {
+      "enum": "HEALTH",
+      "slug": "health",
+      "value": {
+       "type": "WHOLE",
+       "value": 2845
+      }
+     },
+     {
+      "enum": "MANA",
+      "slug": "mana",
+      "value": {
+       "type": "WHOLE",
+       "value": 4488
+      }
+     },
+     {
+      "enum": "ITEMLEVEL",
+      "slug": "item-level",
+      "value": {
+       "type": "WHOLE"
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "bonus": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "effective": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "rating": {
+        "type": "DECIMAL",
+        "value": 0
+       },
+       "type": "RATED"
+      },
+      "enum": "MOVEMENTSPEED",
+      "slug": "movement-speed",
+      "value": {
+       "type": "DECIMAL",
+       "value": 0
+      }
+     }
+    ],
+    "secondary": [
+     {
+      "enum": "DAMAGE",
+      "slug": "damage",
+      "value": {
+       "max": {
+        "type": "WHOLE",
+        "value": 59.285713
+       },
+       "min": {
+        "type": "WHOLE",
+        "value": 32.285713
+       },
+       "type": "RANGE"
+      }
+     },
+     {
+      "enum": "ATTACKPOWER",
+      "slug": "attack-power",
+      "value": {
+       "type": "WHOLE",
+       "value": 20
+      }
+     },
+     {
+      "enum": "ATTACKSPEED",
+      "slug": "attack-speed",
+      "value": {
+       "type": "DECIMAL",
+       "value": 2
+      }
+     }
+    ]
+   },
+   "groups": [
+    {
+     "name": "General",
+     "stats": [
+      {
+       "enum": "HEALTH",
+       "slug": "health",
+       "value": {
+        "type": "WHOLE",
+        "value": 2845
+       }
+      },
+      {
+       "enum": "MANA",
+       "slug": "mana",
+       "value": {
+        "type": "WHOLE",
+        "value": 4488
+       }
+      },
+      {
+       "enum": "ITEMLEVEL",
+       "slug": "item-level",
+       "value": {
+        "type": "WHOLE"
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "MOVEMENTSPEED",
+       "slug": "movement-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "name": "Attributes",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 30
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 0
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 30
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 30
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "STRENGTH",
+       "slug": "strength",
+       "value": {
+        "type": "WHOLE",
+        "value": 30
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 35
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 0
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 35
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 35
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "AGILITY",
+       "slug": "agility",
+       "value": {
+        "type": "WHOLE",
+        "value": 35
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 125
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 112
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 237
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 237
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "INTELLECT",
+       "slug": "intellect",
+       "value": {
+        "type": "WHOLE",
+        "value": 237
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 45
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 72
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 117
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 117
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "STAMINA",
+       "slug": "stamina",
+       "value": {
+        "type": "WHOLE",
+        "value": 117
+       }
+      }
+     ]
+    },
+    {
+     "name": "Enhancements",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 2
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 28
+        },
+        "type": "RATED"
+       },
+       "enum": "CRITICALSTRIKE",
+       "slug": "critical-strike",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 3
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "HASTE",
+       "slug": "haste",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "MASTERY",
+       "slug": "mastery",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "enum": "BONUSARMOR",
+       "slug": "bonus-armor",
+       "value": {
+        "type": "WHOLE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "LEECH",
+       "slug": "leech",
+       "value": {
+        "type": "DECIMAL"
+       }
+      },
+      {
+       "enum": "VERSATILITY",
+       "slug": "versatility",
+       "value": {
+        "type": "WHOLE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "AVOIDANCE",
+       "slug": "avoidance",
+       "value": {
+        "type": "DECIMAL",
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "name": "Attack",
+     "stats": [
+      {
+       "enum": "DAMAGE",
+       "slug": "damage",
+       "value": {
+        "max": {
+         "type": "WHOLE",
+         "value": 59.285713
+        },
+        "min": {
+         "type": "WHOLE",
+         "value": 32.285713
+        },
+        "type": "RANGE"
+       }
+      },
+      {
+       "enum": "ATTACKPOWER",
+       "slug": "attack-power",
+       "value": {
+        "type": "WHOLE",
+        "value": 20
+       }
+      },
+      {
+       "enum": "ATTACKSPEED",
+       "slug": "attack-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 2
+       }
+      },
+      {
+       "enum": "ATTACKDPS",
+       "slug": "attack-dps",
+       "value": {
+        "type": "DECIMAL",
+        "value": 28.61607
+       }
+      }
+     ]
+    },
+    {
+     "name": "Spell",
+     "stats": [
+      {
+       "enum": "SPELLPOWER",
+       "slug": "spell-power",
+       "value": {
+        "type": "WHOLE",
+        "value": 252
+       }
+      },
+      {
+       "enum": "MANAREGEN",
+       "slug": "mana-regen",
+       "value": {
+        "type": "DECIMAL",
+        "value": 170
+       }
+      }
+     ]
+    },
+    {
+     "name": "Defense",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 177
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 560
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 737
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 737
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "ARMOR",
+       "slug": "armor",
+       "value": {
+        "type": "WHOLE",
+        "value": 737
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "DODGE",
+       "slug": "dodge",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 4.519
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "PARRY",
+       "slug": "parry",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "BLOCK",
+       "slug": "block",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      }
+     ]
+    }
+   ],
+   "overview": [
+    {
+     "enum": "HEALTH",
+     "slug": "health",
+     "value": {
+      "type": "WHOLE",
+      "value": 2845
+     }
+    },
+    {
+     "enum": "MANA",
+     "slug": "mana",
+     "value": {
+      "type": "WHOLE",
+      "value": 4488
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 30
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 0
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 30
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 30
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "STRENGTH",
+     "slug": "strength",
+     "value": {
+      "type": "WHOLE",
+      "value": 30
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 125
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 112
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 237
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 237
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "INTELLECT",
+     "slug": "intellect",
+     "value": {
+      "type": "WHOLE",
+      "value": 237
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 35
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 0
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 35
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 35
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "AGILITY",
+     "slug": "agility",
+     "value": {
+      "type": "WHOLE",
+      "value": 35
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 45
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 72
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 117
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 117
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "STAMINA",
+     "slug": "stamina",
+     "value": {
+      "type": "WHOLE",
+      "value": 117
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "PERCENTAGE",
+       "value": 0
+      },
+      "bonus": {
+       "type": "PERCENTAGE",
+       "value": 2
+      },
+      "effective": {
+       "type": "PERCENTAGE",
+       "value": 0
+      },
+      "rating": {
+       "type": "DECIMAL",
+       "value": 28
+      },
+      "type": "RATED"
+     },
+     "enum": "CRITICALSTRIKE",
+     "slug": "critical-strike",
+     "value": {
+      "type": "PERCENTAGE",
+      "value": 3
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 120
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 95
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 215
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 215
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "SPIRIT",
+     "slug": "spirit",
+     "value": {
+      "type": "WHOLE",
+      "value": 215
+     }
+    }
+   ]
+  },
+  "surname": "Jedusor",
+  "url": "/forever/eu/armory/character/tim-jedusor/",
+  "render": {
+   "staticFallback": {
+    "url": "https://render.worldofwarcraft.com/shadow/profile-background/mage-human-male.jpg"
+   },
+   "foregroundFallback": {
+    "url": "https://render.worldofwarcraft.com/shadow/profile-raw/human-male.png"
+   },
+   "background": {
+    "url": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_human.jpg",
+    "color": null
+   },
+   "shadow": {
+    "url": "https://render.worldofwarcraft.com/profile-foreground/foreground-shadow.png"
+   },
+   "foreground": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-raw.png"
+   },
+   "foregroundSd": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-sd-raw.png"
+   }
+  },
+  "achievementUrl": "/forever/eu/armory/character/tim-jedusor/achievements",
+  "isOutdated": false,
+  "showRangedSlot": true
+ },
+ "summary": {
+  "character": {
+   "avatar": {
+    "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar.jpg"
+   },
+   "class": {
+    "id": 8,
+    "name": "Mage",
+    "enum": "MAGE",
+    "slug": "mage"
+   },
+   "faction": {
+    "id": 0,
+    "name": "Alliance",
+    "enum": "ALLIANCE",
+    "slug": "alliance"
+   },
+   "gender": {
+    "id": 0,
+    "name": "Homme",
+    "enum": "MALE",
+    "slug": "homme"
+   },
+   "guild": {
+    "faction": {
+     "id": 0,
+     "name": "Alliance",
+     "enum": "ALLIANCE",
+     "slug": "alliance"
+    },
+    "name": "Under Average",
+    "region": "eu",
+    "slug": "under-average"
+   },
+   "isRemix": false,
+   "lastUpdatedTimestamp": {
+    "epoch": 1797039203000,
+    "iso8601": "2026-12-12T01:33:23Z"
+   },
+   "level": 60,
+   "media": {
+    "main-sd-raw": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-sd-raw.png"
+    },
+    "avatar-sd": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar-sd.jpg"
+    },
+    "main-raw": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-raw.png"
+    },
+    "avatar": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-avatar.jpg"
+    }
+   },
+   "name": "Tim",
+   "professions": {
+    "primaries": [
+     {
+      "description": "Une compétence en dépeçage plus élevée vous permet de récolter les peaux de monstres plus puissants. Une fois que votre compétence dépasse 100, vous pouvez la diviser par 5 pour connaître le niveau maximum des monstres que vous pouvez dépecer.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
+      },
+      "id": 393,
+      "name": "Skinning",
+      "tiers": [
+       {
+        "id": 2947,
+        "maxSkillPoints": 300,
+        "name": "Skinning",
+        "skillPoints": 300
+       }
+      ]
+     },
+     {
+      "description": "Une compétence plus élevée en minage vous permet de récolter des minerais plus difficiles. Si vous ne pouvez pas récolter un minerai donné, augmentez votre score en récoltant des minerais plus accessibles dans des zones de niveau inférieur.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136248.jpg"
+      },
+      "id": 186,
+      "name": "Mining",
+      "tiers": [
+       {
+        "id": 2946,
+        "maxSkillPoints": 300,
+        "name": "Mining",
+        "skillPoints": 263
+       }
+      ]
+     }
+    ],
+    "secondaries": [
+     {
+      "description": "Un plus haut score dans la compétence cuisine vous permet d’apprendre des recettes plus difficiles. Les recettes de cuisine se trouvent dans le monde entier auprès de maîtres aussi bien qu’en recompense de quêtes ou qu’en butin de monstres.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+      },
+      "id": 185,
+      "name": "Cooking",
+      "tiers": [
+       {
+        "id": 2939,
+        "maxSkillPoints": 150,
+        "name": "Cooking",
+        "skillPoints": 150
+       }
+      ]
+     },
+     {
+      "description": "Un plus haut score dans la compétence pêche augmente vos chances d'attraper des poissons dans le monde. Si vous n'arrivez pas à pêcher dans une zone spécifique, allez dans des zones de plus bas niveau ou utilisez des appâts.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
+      },
+      "id": 356,
+      "name": "Fishing",
+      "tiers": [
+       {
+        "id": 2943,
+        "maxSkillPoints": 225,
+        "name": "Fishing",
+        "skillPoints": 158
+       }
+      ]
+     },
+     {
+      "description": "Une compétence plus élevée en secourisme  vous permet d'apprendre à mieux soigner. Il est possible d'augmenter cette compétence grâce à des professeurs, aux monstres que vous tuez ou en récompense de quêtes.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
+      },
+      "id": 129,
+      "name": "First Aid",
+      "tiers": [
+       {
+        "id": 2942,
+        "maxSkillPoints": 75,
+        "name": "First Aid",
+        "skillPoints": 11
+       }
+      ]
+     }
+    ]
+   },
+   "pvp": {
+    "honorableKills": {
+     "tier": 0,
+     "value": 0
+    },
+    "rank": {
+     "value": 0
+    },
+    "region": "eu"
+   },
+   "race": {
+    "id": 1,
+    "name": "Humain",
+    "enum": "HUMAN",
+    "slug": "human"
+   },
+   "region": "eu",
+   "ruleset": {
+    "name": "Normal",
+    "rulesetId": 2,
+    "slug": "normal"
+   },
+   "slug": "tim-jedusor",
+   "specs": [
+    {
+     "active": true,
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135932.jpg"
+     },
+     "id": "arcane",
+     "name": "Arcane",
+     "spentPoints": 18,
+     "talents": [
+      {
+       "cast": "Passive",
+       "description": "Augmente de 25% les points de dégâts que vous infligez avec une Baguette.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg"
+       },
+       "id": 135345,
+       "name": "Spécialisation Baguette",
+       "rank": 2
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente votre armure d’un montant égal à 75 % de votre Intelligence.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135733.jpg"
+       },
+       "id": 135332,
+       "name": "Résistance des arcanes",
+       "rank": 3
+      },
+      {
+       "cast": "Passive",
+       "description": "Réduit de 15 la résistance de votre cible à tous les types de magie, et diminue de 30% la menace générée par vos sorts d'Arcanes.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135894.jpg"
+       },
+       "id": 135342,
+       "name": "Subtilité des arcanes",
+       "rank": 2
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente toutes les résistances de 10. Tous les sorts auxquels vous résistez entièrement restaurent 2 % de votre total de mana. Cet effet ne peut pas se déclencher plus d’une fois par seconde.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136011.jpg"
+       },
+       "id": 135341,
+       "name": "Absorption de magie",
+       "rank": 2
+      },
+      {
+       "cast": "Passive",
+       "description": "Vous confère 10 % de chances d’entrer dans un état d’Idées claires après qu’un sort de dégâts a touché une cible. L’état d’Idées claires réduit de 100 % le coût en mana de votre prochain sort de dégâts.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136170.jpg"
+       },
+       "id": 135340,
+       "name": "Concentration des arcanes",
+       "rank": 5
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente la portée de vos sorts des Arcanes de 3 m.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/6035311.jpg"
+       },
+       "id": 135338,
+       "name": "Géométrie des arcanes",
+       "rank": 1
+      },
+      {
+       "cast": "Passive",
+       "description": "Vous confère 50% de votre vitesse de récupération du mana normale pendant l'incantation.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136208.jpg"
+       },
+       "id": 135333,
+       "name": "Méditation des arcanes",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "active": true,
+     "icon": {
+      "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135846.jpg"
+     },
+     "id": "frost",
+     "name": "Givre",
+     "spentPoints": 33,
+     "talents": [
+      {
+       "cast": "Passive",
+       "description": "Réduit le temps d’incantation de votre sort Éclair de givre de 0,5 s.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135846.jpg"
+       },
+       "id": 135309,
+       "name": "Eclair de givre amélioré",
+       "rank": 5
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente de 6 % les chances de toucher avec tous les sorts.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135989.jpg"
+       },
+       "id": 135308,
+       "name": "Précision",
+       "rank": 3
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente de 100% les points de dégâts supplémentaires infligés par les coups critiques de vos sorts de Givre.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135855.jpg"
+       },
+       "id": 135307,
+       "name": "Eclats de glace",
+       "rank": 5
+      },
+      {
+       "cast": "Passive",
+       "description": "Confère 15 % de chances à vos effets d’engourdissement de geler la cible pendant 5 sec.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135842.jpg"
+       },
+       "id": 135304,
+       "name": "Morsure de givre",
+       "rank": 3
+      },
+      {
+       "cast": "Passive",
+       "description": "Ajoute un effet d’engourdissement à votre sort Blizzard. Il réduit la vitesse de déplacement de la cible de 15 % pendant 1,5 s.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135857.jpg"
+       },
+       "id": 135301,
+       "name": "Blizzard amélioré",
+       "rank": 1
+      },
+      {
+       "cast": "Instantané",
+       "cooldown": "8 s de recharge",
+       "cost": "Mana : 45",
+       "description": "Inflige 28 à 33 points de dégâts de givre à une cible ennemie. Inflige 300 % de dégâts de givre supplémentaires aux cibles gelées.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135844.jpg"
+       },
+       "id": 135297,
+       "name": "Javelot de glace",
+       "range": "portée de 30 m.",
+       "rank": 1
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente de 50 % les chances de coup critique de tous vos sorts contre les cibles gelées.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135849.jpg"
+       },
+       "id": 135298,
+       "name": "Fracasser",
+       "rank": 3
+      },
+      {
+       "cast": "Passive",
+       "description": "Augmente de 35% les points de dégâts infligés par votre sort Cône de froid.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135852.jpg"
+       },
+       "id": 135295,
+       "name": "Cône de froid amélioré",
+       "rank": 3
+      },
+      {
+       "cast": "Instantané",
+       "cooldown": "10 min de recharge",
+       "description": "Réinitialise les temps de recharge restants de tous vos autres sorts de givre.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135865.jpg"
+       },
+       "id": 135296,
+       "name": "Morsure du froid",
+       "rank": 1
+      },
+      {
+       "cast": "Passive",
+       "description": "Donne à vos effets d’engourdissement 15 % de chances de déclencher l’effet Doigts de givre, qui permet à 2 prochains sorts d’agir comme si la cible était gelée. Dure 15 sec.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/236227.jpg"
+       },
+       "id": 135294,
+       "name": "Doigts de givre",
+       "rank": 2
+      },
+      {
+       "cast": "Passive",
+       "description": "Confère à vos sorts Éclair de givre et Javelot de glace renforcé par Doigts de givre 100 % de chances d’appliquer l’effet Froid de l’hiver, qui augmente les dégâts infligés à la cible par votre prochain sort Cône de froid de 20 % ainsi que de 7 % de vos dégâts des sorts. Cumulable jusqu’à 5 fois. Les chances sont réduites pour les rangs d’Éclair de givre ayant un temps d’incantation plus court.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135836.jpg"
+       },
+       "id": 135293,
+       "name": "Froid hivernal",
+       "rank": 5
+      },
+      {
+       "cast": "Instantané",
+       "cooldown": "30 s de recharge",
+       "cost": "Mana : 305",
+       "description": "Vous protège à l’aide d’un bouclier qui absorbe 565 points de dégâts et augmente vos dégâts de givre de 15 % pendant 1 min. Tant que le bouclier est actif, vos dégâts de givre augmentent de 5 % supplémentaires, et vos incantations ne sont plus interrompues lorsque vous subissez des dégâts.",
+       "icon": {
+        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/135988.jpg"
+       },
+       "id": 135292,
+       "name": "Barrière de glace",
+       "rank": 1
+      }
+     ]
+    }
+   ],
+   "stats": {
+    "basic": {
+     "primary": [
+      {
+       "enum": "HEALTH",
+       "slug": "health",
+       "value": {
+        "type": "WHOLE",
+        "value": 2845
+       }
+      },
+      {
+       "enum": "MANA",
+       "slug": "mana",
+       "value": {
+        "type": "WHOLE",
+        "value": 4488
+       }
+      },
+      {
+       "enum": "ITEMLEVEL",
+       "slug": "item-level",
+       "value": {
+        "type": "WHOLE"
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "MOVEMENTSPEED",
+       "slug": "movement-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 0
+       }
+      }
+     ],
+     "secondary": [
+      {
+       "enum": "DAMAGE",
+       "slug": "damage",
+       "value": {
+        "max": {
+         "type": "WHOLE",
+         "value": 59.285713
+        },
+        "min": {
+         "type": "WHOLE",
+         "value": 32.285713
+        },
+        "type": "RANGE"
+       }
+      },
+      {
+       "enum": "ATTACKPOWER",
+       "slug": "attack-power",
+       "value": {
+        "type": "WHOLE",
+        "value": 20
+       }
+      },
+      {
+       "enum": "ATTACKSPEED",
+       "slug": "attack-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 2
+       }
+      }
+     ]
+    },
+    "groups": [
+     {
+      "name": "General",
+      "stats": [
+       {
+        "enum": "HEALTH",
+        "slug": "health",
+        "value": {
+         "type": "WHOLE",
+         "value": 2845
+        }
+       },
+       {
+        "enum": "MANA",
+        "slug": "mana",
+        "value": {
+         "type": "WHOLE",
+         "value": 4488
+        }
+       },
+       {
+        "enum": "ITEMLEVEL",
+        "slug": "item-level",
+        "value": {
+         "type": "WHOLE"
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "MOVEMENTSPEED",
+        "slug": "movement-speed",
+        "value": {
+         "type": "DECIMAL",
+         "value": 0
+        }
+       }
+      ]
+     },
+     {
+      "name": "Attributes",
+      "stats": [
+       {
+        "details": {
+         "base": {
+          "type": "WHOLE",
+          "value": 30
+         },
+         "bonus": {
+          "type": "WHOLE",
+          "value": 0
+         },
+         "effective": {
+          "type": "WHOLE",
+          "value": 30
+         },
+         "rating": {
+          "type": "WHOLE",
+          "value": 30
+         },
+         "type": "ENHANCED"
+        },
+        "enum": "STRENGTH",
+        "slug": "strength",
+        "value": {
+         "type": "WHOLE",
+         "value": 30
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "WHOLE",
+          "value": 35
+         },
+         "bonus": {
+          "type": "WHOLE",
+          "value": 0
+         },
+         "effective": {
+          "type": "WHOLE",
+          "value": 35
+         },
+         "rating": {
+          "type": "WHOLE",
+          "value": 35
+         },
+         "type": "ENHANCED"
+        },
+        "enum": "AGILITY",
+        "slug": "agility",
+        "value": {
+         "type": "WHOLE",
+         "value": 35
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "WHOLE",
+          "value": 125
+         },
+         "bonus": {
+          "type": "WHOLE",
+          "value": 112
+         },
+         "effective": {
+          "type": "WHOLE",
+          "value": 237
+         },
+         "rating": {
+          "type": "WHOLE",
+          "value": 237
+         },
+         "type": "ENHANCED"
+        },
+        "enum": "INTELLECT",
+        "slug": "intellect",
+        "value": {
+         "type": "WHOLE",
+         "value": 237
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "WHOLE",
+          "value": 45
+         },
+         "bonus": {
+          "type": "WHOLE",
+          "value": 72
+         },
+         "effective": {
+          "type": "WHOLE",
+          "value": 117
+         },
+         "rating": {
+          "type": "WHOLE",
+          "value": 117
+         },
+         "type": "ENHANCED"
+        },
+        "enum": "STAMINA",
+        "slug": "stamina",
+        "value": {
+         "type": "WHOLE",
+         "value": 117
+        }
+       }
+      ]
+     },
+     {
+      "name": "Enhancements",
+      "stats": [
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 2
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 28
+         },
+         "type": "RATED"
+        },
+        "enum": "CRITICALSTRIKE",
+        "slug": "critical-strike",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 3
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "HASTE",
+        "slug": "haste",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 0
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "MASTERY",
+        "slug": "mastery",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 0
+        }
+       },
+       {
+        "enum": "BONUSARMOR",
+        "slug": "bonus-armor",
+        "value": {
+         "type": "WHOLE",
+         "value": 0
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "LEECH",
+        "slug": "leech",
+        "value": {
+         "type": "DECIMAL"
+        }
+       },
+       {
+        "enum": "VERSATILITY",
+        "slug": "versatility",
+        "value": {
+         "type": "WHOLE",
+         "value": 0
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "AVOIDANCE",
+        "slug": "avoidance",
+        "value": {
+         "type": "DECIMAL",
+         "value": 0
+        }
+       }
+      ]
+     },
+     {
+      "name": "Attack",
+      "stats": [
+       {
+        "enum": "DAMAGE",
+        "slug": "damage",
+        "value": {
+         "max": {
+          "type": "WHOLE",
+          "value": 59.285713
+         },
+         "min": {
+          "type": "WHOLE",
+          "value": 32.285713
+         },
+         "type": "RANGE"
+        }
+       },
+       {
+        "enum": "ATTACKPOWER",
+        "slug": "attack-power",
+        "value": {
+         "type": "WHOLE",
+         "value": 20
+        }
+       },
+       {
+        "enum": "ATTACKSPEED",
+        "slug": "attack-speed",
+        "value": {
+         "type": "DECIMAL",
+         "value": 2
+        }
+       },
+       {
+        "enum": "ATTACKDPS",
+        "slug": "attack-dps",
+        "value": {
+         "type": "DECIMAL",
+         "value": 28.61607
+        }
+       }
+      ]
+     },
+     {
+      "name": "Spell",
+      "stats": [
+       {
+        "enum": "SPELLPOWER",
+        "slug": "spell-power",
+        "value": {
+         "type": "WHOLE",
+         "value": 252
+        }
+       },
+       {
+        "enum": "MANAREGEN",
+        "slug": "mana-regen",
+        "value": {
+         "type": "DECIMAL",
+         "value": 170
+        }
+       }
+      ]
+     },
+     {
+      "name": "Defense",
+      "stats": [
+       {
+        "details": {
+         "base": {
+          "type": "WHOLE",
+          "value": 177
+         },
+         "bonus": {
+          "type": "WHOLE",
+          "value": 560
+         },
+         "effective": {
+          "type": "WHOLE",
+          "value": 737
+         },
+         "rating": {
+          "type": "WHOLE",
+          "value": 737
+         },
+         "type": "ENHANCED"
+        },
+        "enum": "ARMOR",
+        "slug": "armor",
+        "value": {
+         "type": "WHOLE",
+         "value": 737
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "DODGE",
+        "slug": "dodge",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 4.519
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "PARRY",
+        "slug": "parry",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 0
+        }
+       },
+       {
+        "details": {
+         "base": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "bonus": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "effective": {
+          "type": "PERCENTAGE",
+          "value": 0
+         },
+         "rating": {
+          "type": "DECIMAL",
+          "value": 0
+         },
+         "type": "RATED"
+        },
+        "enum": "BLOCK",
+        "slug": "block",
+        "value": {
+         "type": "PERCENTAGE",
+         "value": 0
+        }
+       }
+      ]
+     }
+    ],
+    "overview": [
+     {
+      "enum": "HEALTH",
+      "slug": "health",
+      "value": {
+       "type": "WHOLE",
+       "value": 2845
+      }
+     },
+     {
+      "enum": "MANA",
+      "slug": "mana",
+      "value": {
+       "type": "WHOLE",
+       "value": 4488
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "WHOLE",
+        "value": 30
+       },
+       "bonus": {
+        "type": "WHOLE",
+        "value": 0
+       },
+       "effective": {
+        "type": "WHOLE",
+        "value": 30
+       },
+       "rating": {
+        "type": "WHOLE",
+        "value": 30
+       },
+       "type": "ENHANCED"
+      },
+      "enum": "STRENGTH",
+      "slug": "strength",
+      "value": {
+       "type": "WHOLE",
+       "value": 30
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "WHOLE",
+        "value": 125
+       },
+       "bonus": {
+        "type": "WHOLE",
+        "value": 112
+       },
+       "effective": {
+        "type": "WHOLE",
+        "value": 237
+       },
+       "rating": {
+        "type": "WHOLE",
+        "value": 237
+       },
+       "type": "ENHANCED"
+      },
+      "enum": "INTELLECT",
+      "slug": "intellect",
+      "value": {
+       "type": "WHOLE",
+       "value": 237
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "WHOLE",
+        "value": 35
+       },
+       "bonus": {
+        "type": "WHOLE",
+        "value": 0
+       },
+       "effective": {
+        "type": "WHOLE",
+        "value": 35
+       },
+       "rating": {
+        "type": "WHOLE",
+        "value": 35
+       },
+       "type": "ENHANCED"
+      },
+      "enum": "AGILITY",
+      "slug": "agility",
+      "value": {
+       "type": "WHOLE",
+       "value": 35
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "WHOLE",
+        "value": 45
+       },
+       "bonus": {
+        "type": "WHOLE",
+        "value": 72
+       },
+       "effective": {
+        "type": "WHOLE",
+        "value": 117
+       },
+       "rating": {
+        "type": "WHOLE",
+        "value": 117
+       },
+       "type": "ENHANCED"
+      },
+      "enum": "STAMINA",
+      "slug": "stamina",
+      "value": {
+       "type": "WHOLE",
+       "value": 117
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "bonus": {
+        "type": "PERCENTAGE",
+        "value": 2
+       },
+       "effective": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "rating": {
+        "type": "DECIMAL",
+        "value": 28
+       },
+       "type": "RATED"
+      },
+      "enum": "CRITICALSTRIKE",
+      "slug": "critical-strike",
+      "value": {
+       "type": "PERCENTAGE",
+       "value": 3
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "WHOLE",
+        "value": 120
+       },
+       "bonus": {
+        "type": "WHOLE",
+        "value": 95
+       },
+       "effective": {
+        "type": "WHOLE",
+        "value": 215
+       },
+       "rating": {
+        "type": "WHOLE",
+        "value": 215
+       },
+       "type": "ENHANCED"
+      },
+      "enum": "SPIRIT",
+      "slug": "spirit",
+      "value": {
+       "type": "WHOLE",
+       "value": 215
+      }
+     }
+    ]
+   },
+   "surname": "Jedusor",
+   "url": "/forever/eu/armory/character/tim-jedusor/",
+   "render": {
+    "staticFallback": {
+     "url": "https://render.worldofwarcraft.com/shadow/profile-background/mage-human-male.jpg"
+    },
+    "foregroundFallback": {
+     "url": "https://render.worldofwarcraft.com/shadow/profile-raw/human-male.png"
+    },
+    "background": {
+     "url": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_human.jpg",
+     "color": null
+    },
+    "shadow": {
+     "url": "https://render.worldofwarcraft.com/profile-foreground/foreground-shadow.png"
+    },
+    "foreground": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-raw.png"
+    },
+    "foregroundSd": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/character/6941/51/5785395-main-sd-raw.png"
+    }
+   },
+   "achievementUrl": "/forever/eu/armory/character/tim-jedusor/achievements",
+   "isOutdated": false,
+   "showRangedSlot": true
+  },
+  "pets": [],
+  "raids": [],
+  "pvp": {
+   "honorableKills": {
+    "tier": 0,
+    "value": 0
+   },
+   "rank": {
+    "value": 0
+   },
+   "region": "eu",
+   "ratings": {
+    "2v2": {
+     "winCount": 0,
+     "lossCount": 0,
+     "total": 0,
+     "rating": 0,
+     "tier": {
+      "id": 1,
+      "icon": {
+       "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/RJ6XE5WS8D6G1528483047503.png"
+      }
+     },
+     "winLoss": 0
+    },
+    "3v3": {
+     "winCount": 0,
+     "lossCount": 0,
+     "total": 0,
+     "rating": 0,
+     "tier": {
+      "id": 1,
+      "icon": {
+       "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/RJ6XE5WS8D6G1528483047503.png"
+      }
+     },
+     "winLoss": 0
+    },
+    "battlegrounds": {
+     "winCount": 0,
+     "lossCount": 0,
+     "total": 0,
+     "rating": 0,
+     "tier": {
+      "id": 1,
+      "icon": {
+       "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/RJ6XE5WS8D6G1528483047503.png"
+      }
+     },
+     "winLoss": 0
+    },
+    "shuffle": {
+     "winCount": 0,
+     "lossCount": 0,
+     "total": 0,
+     "rating": 0,
+     "tier": {
+      "id": 1,
+      "icon": {
+       "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/RJ6XE5WS8D6G1528483047503.png"
+      }
+     },
+     "winLoss": 0
+    },
+    "blitz": {
+     "winCount": 0,
+     "lossCount": 0,
+     "total": 0,
+     "rating": 0,
+     "tier": {
+      "id": 1,
+      "icon": {
+       "url": "https://bnetcmsus-a.akamaihd.net/cms/template_resource/RJ6XE5WS8D6G1528483047503.png"
+      }
+     },
+     "winLoss": 0
+    }
+   }
+  },
+  "region": "eu",
+  "mythicKeystoneDungeons": {
+   "dungeons": []
+  }
+ },
+ "supportedArmoryTabs": [
+  "character",
+  "professions",
+  "collections",
+  "pvp",
+  "reputation"
+ ]
+}

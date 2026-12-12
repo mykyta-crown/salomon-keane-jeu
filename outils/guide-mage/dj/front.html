@@ -1,0 +1,133 @@
+<section class="band" id="donjons">
+<style>
+.dj-lead{max-width:70ch}
+.dj-key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 18px;font-size:14.5px;color:var(--mut)}
+.dj-key span{display:inline-flex;align-items:center;gap:8px}
+.dj-key i{width:16px;height:16px;border-radius:50%;border:3px solid var(--c);flex:none}
+.dj-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:8px;margin-bottom:22px}
+.dj-t{display:grid;gap:3px;text-align:left;background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:10px 12px 11px;color:var(--ink);font:inherit;cursor:pointer;min-height:44px}
+.dj-t:hover{background:var(--pan2)}
+.dj-t:focus-visible{outline:2px solid var(--arc);outline-offset:2px}
+.dj-t[aria-selected=true]{background:linear-gradient(180deg,#2a2160,#1d2144);border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.dj-tn{font:400 19px/1.1 Marcellus,Georgia,serif}
+.dj-tc{font-size:13.5px;color:var(--mut)}
+.dj-tc b{color:var(--gold);font-weight:700}
+.dj-ti{display:flex;gap:4px;margin-top:4px;min-height:26px}
+.dj-ti img{width:26px;height:26px;border-radius:4px;box-shadow:0 0 0 1px #000}
+.dj-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:end;margin-bottom:16px}
+.dj-head h3{margin:0;font-size:clamp(26px,3vw,34px)}
+.dj-head h3 small{display:block;font:400 15px/1.3 "Source Sans 3",sans-serif;color:var(--mut);margin-top:6px}
+.dj-head p{margin:8px 0 0;font-size:17px}
+.dj-st{display:flex;gap:8px}
+.dj-st div{min-width:84px;text-align:center;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;color:var(--mut)}
+.dj-st b{display:block;font:400 26px/1.1 Marcellus,Georgia,serif;color:var(--c,var(--ink))}
+.dj-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:start}
+.dj-mapc{position:sticky;top:14px}
+.dj-map{background:radial-gradient(ellipse at 30% 0,#1d2050,#10122a 75%);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.dj-map svg{display:block;width:100%}
+.dj-map text{font-family:"Source Sans 3",sans-serif;paint-order:stroke;stroke:#10122a;stroke-width:4px;stroke-linejoin:round}
+.dj-node{cursor:pointer;outline:none}
+.dj-node .rg{fill:none}
+.dj-node.c-s image{filter:grayscale(.85) brightness(.75)}
+.dj-node:focus-visible .rg,.dj-node.on .rg{stroke:#fff;stroke-width:4px}
+.dj-node:hover .rg{stroke-width:4px}
+.dj-lay{margin-top:10px;font-size:15px;color:var(--mut)}
+.dj-lay summary{cursor:pointer;color:var(--ink);min-height:32px}
+.dj-g{margin:0 0 18px}
+.dj-gh{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:400 21px/1.2 Marcellus,Georgia,serif}
+.dj-gh i{width:14px;height:14px;border-radius:50%;border:3px solid var(--c)}
+.dj-gh span{font:600 14px "Source Sans 3",sans-serif;color:var(--mut)}
+.dj-c{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;scroll-margin:80px;transition:box-shadow .2s,background .2s}
+.dj-c.on{background:var(--pan2);box-shadow:0 0 0 2px var(--c)}
+.dj-med{position:relative;width:64px;height:64px}
+.dj-med img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 2px #000,0 0 0 4px var(--c)}
+.dj-no{position:absolute;right:-6px;top:-6px;min-width:24px;height:24px;padding:0 5px;border-radius:99px;background:#0b0d1c;border:2px solid var(--c);font:700 13px/20px "Source Sans 3",sans-serif;text-align:center;color:var(--ink)}
+.dj-c h4{margin:2px 0 0;font:400 20px/1.15 Marcellus,Georgia,serif}
+.dj-c h4 small{font:400 13.5px "Source Sans 3",sans-serif;color:var(--mut);margin-left:6px}
+.dj-w{margin:4px 0 8px;font-size:14.5px;color:var(--mut);max-width:none}
+.dj-loot{list-style:none;margin:0;padding:0;display:grid;gap:6px;grid-column:1/-1}
+.dj-loot li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:2px 10px;align-items:center;background:#0f1126;border:1px solid #262a52;border-radius:9px;padding:6px 10px 6px 6px}
+.dj-loot img{width:32px;height:32px;border-radius:5px;grid-row:span 2;box-shadow:0 0 0 1px #000,0 0 0 2px var(--qc,#555)}
+.dj-loot .nm{font-weight:600;color:var(--qt,#fff);line-height:1.2}
+.dj-loot .mt{font-size:13px;color:var(--mut);grid-column:2}
+.dj-loot .gn{grid-row:1/3;grid-column:3;font:700 15px "Source Sans 3",sans-serif;color:var(--grn);white-space:nowrap;text-align:right}
+.dj-loot .gn small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}
+.dj-loot .tg{grid-row:1/3;grid-column:3;font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.tg.plan{color:var(--gold);border-color:#6b5a2e}.tg.q{color:var(--arc)}.tg.key{color:var(--frost)}.tg.own{color:var(--mut)}
+.dj-nt{grid-column:1/-1;margin:8px 0 0;font-size:14.5px;max-width:none}
+.dj-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:13.5px;color:var(--mut)}
+.dj-meta a{color:var(--frost)}
+.dj-sl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dj-s{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:0 10px;align-items:center;padding:6px 10px 6px 6px;border-radius:10px;border:1px solid transparent;scroll-margin:80px}
+.dj-s.on{border-color:var(--mut);background:var(--pan)}
+.dj-s img{width:36px;height:36px;border-radius:50%;filter:grayscale(.8);box-shadow:0 0 0 2px #000,0 0 0 3px #4b4f78}
+.dj-s b{font-weight:600}
+.dj-s b small{font-weight:400;color:var(--mut);margin-left:6px;font-size:13px}
+.dj-s .x{display:block;font-size:13.5px;color:var(--mut)}
+.dj-s .r{font-size:13px;color:var(--mut);white-space:nowrap}
+.dj-fine{margin-top:18px;font-size:14px;color:var(--mut);max-width:80ch}
+@media(max-width:960px){.dj-body{grid-template-columns:minmax(0,1fr)}.dj-mapc{position:static}}
+@media(max-width:600px){.dj-pick{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.dj-t{flex:0 0 66%;scroll-snap-align:start}.dj-head{grid-template-columns:minmax(0,1fr)}.dj-st div{min-width:0;flex:1}.dj-c{grid-template-columns:52px minmax(0,1fr)}.dj-med,.dj-med img{width:52px;height:52px}}
+</style>
+<div class="wrap">
+<h2>Donjons : qui tuer, et pour quoi</h2>
+<p class="dj-lead">Choisis un donjon : le plan montre le chemin, chaque boss est un médaillon. En or, ceux qui donnent un objet de ton parcours, une quête ou une vraie amélioration. En bleu, ceux qui ouvrent la suite ou donnent un petit bonus. En gris, ceux qui ne te servent à rien. Tous les vrais boss donnent quand même 1 Réal par jour, 3 pour le dernier.</p>
+<div class="dj-key"><span><i style="--c:var(--gold)"></i>À tuer</span><span><i style="--c:var(--frost)"></i>Utile ou passage obligé</span><span><i style="--c:#5b5f86"></i>Rien pour toi</span><span>Pointillé : rare ou optionnel</span><span style="display:inline"><b style="color:var(--grn)">+11</b> : gain estimé en puissance des sorts face à ta pièce actuelle</span></div>
+<div class="dj-pick" id="djPick" role="tablist" aria-label="Donjons"></div>
+<div id="djPanel" role="tabpanel"></div>
+<p class="dj-fine">Boss, ordre et butin : infobulles Wowhead de WoW Forever (FR et EN), tables de butin Forever de wowtbc.gg, warcraft.wiki.gg et Warcraft Tavern, relevés le 11/12/2026. Les plans des donjons classiques sont ceux d'origine ; ceux de Noiregueules et de la Terrasse viennent des guides Forever. Les médaillons montrent la famille du boss avec une icône du jeu : les sites d'images ont refusé le téléchargement automatique, donc ce ne sont pas des captures. Le gain « +N » combine puissance des sorts, Intelligence (×0,45), toucher (13 par %) et critique (9 par %) ; les dégâts de Feu comptent à moitié. Grebmar, Ok'thor et Thaurissan sont à BRD, que cette page ne détaille pas : tu as déjà leur cape et leur robe.</p>
+</div>
+<script type="application/json" id="djdata">__DATA__</script>
+<script type="application/json" id="djicons">__ICONS__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('djdata').textContent);
+const I=JSON.parse(document.getElementById('djicons').textContent);
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CC={k:'var(--gold)',u:'var(--frost)',s:'#5b5f86'};
+const CN={k:'#e9c46a',u:'#7fd0ff',s:'#5b5f86'};
+const QC={1:'#9d9d9d',2:'#1eff00',3:'#0070dd',4:'#a335ee',5:'#ff8000'};
+const QT={1:'#ddd',2:'#5ce65c',3:'#58a8ff',4:'#c992ff',5:'#ffb050'};
+const pick=document.getElementById('djPick'),panel=document.getElementById('djPanel');
+const pct=(c,sl)=>c==null?'':`${sl?' · ':''}${String(Math.round(c*10)/10).replace('.',',')} %`;
+const top3=d=>{const s=[];for(const b of d.b)if(b.cat==='k')for(const l of b.loot)if(l.ic&&!s.includes(l.ic)&&(!l.tag||l.tag[0]==='plan'))s.push(l.ic);return s.slice(0,4)};
+pick.innerHTML=D.map((d,i)=>{const k=d.b.filter(b=>b.cat==='k').length;return`<button class="dj-t" role="tab" type="button" id="djt-${d.k}" aria-selected="false" aria-controls="djPanel" data-i="${i}"><span class="dj-tn">${e(d.s)}</span><span class="dj-tc"><b>${k}</b> à tuer · ${d.b.length} boss</span><span class="dj-ti">${top3(d).map(c=>`<img src="${I[c]}" alt="">`).join('')}</span></button>`}).join('');
+const lootRow=l=>`<li data-tt="${e(l.i)}" style="--qc:${QC[l.q]||'#555'};--qt:${QT[l.q]||'#fff'}">${l.ic?`<img src="${I[l.ic]}" alt="">`:'<span></span>'}<span class="nm">${e(l.n)}</span><span class="mt">${e(l.sl)}${pct(l.ch,l.sl)}</span>${l.tag?`<span class="tg ${l.tag[0]}">${e(l.tag[0]==='plan'?'Ton parcours':l.tag[0]==='q'?'Quête':l.tag[0]==='key'?'Clé':'Déjà à toi')}</span>`:`<span class="gn">+${Math.round(l.dl)}<small>gain</small></span>`}</li>`;
+const why=b=>{if(b.note)return b.note;if(b.cat==='s')return b.real?'Rien pour un mage.':'Rare : rien pour un mage.';return ''};
+const meta=b=>`<div class="dj-meta"><span>${b.last?'Boss de fin · 3 Réals':b.real?'1 Réal':'Pas de Réal'}</span>${b.w?`<span>${e(b.w)}</span>`:''}${b.npc?`<a href="https://www.wowhead.com/forever/npc=${b.npc}" target="_blank" rel="noopener">Fiche Wowhead</a>`:''}</div>`;
+const card=b=>{const tags=b.loot.filter(l=>l.tag&&(l.tag[0]==='q'||l.tag[0]==='key'));return`<article class="dj-c" id="djc-${b.n}" data-n="${b.n}" style="--c:${CC[b.cat]}"><div class="dj-med"><img src="${I[b.fam]}" alt=""><span class="dj-no">${b.n}</span></div><div><h4>${e(b.fr)}${b.en&&b.en!==b.fr?`<small>${e(b.en)}</small>`:''}</h4><p class="dj-w">${e(b.acc)}</p></div>${b.loot.length?`<ul class="dj-loot">${b.loot.map(lootRow).join('')}</ul>`:''}${why(b)||tags.length?`<p class="dj-nt">${e(why(b))}${tags.map(l=>` ${e(l.tag[1])}.`).join('')}</p>`:''}${meta(b)}</article>`};
+const srow=b=>`<li class="dj-s" id="djc-${b.n}" data-n="${b.n}"><img src="${I[b.fam]}" alt=""><span><b>${b.n}. ${e(b.fr)}</b><span class="x">${e(why(b))}</span></span><span class="r">${b.last?'3 Réals':b.real?'1 Réal':'—'}</span></li>`;
+let cur=0,sel=null,ro=null;
+const lines=(t,m)=>{const w=t.split(' ');const out=[''];for(const x of w){const c=out[out.length-1];if((c+' '+x).trim().length>m&&c){if(out.length===2){out[1]=(out[1]+' '+x).trim();continue}out.push(x)}else out[out.length-1]=(c+' '+x).trim()}if(out[1]&&out[1].length>m)out[1]=out[1].slice(0,m-1)+'…';return out};
+const draw=(d,box)=>{const W=box.clientWidth;if(!W)return;const sm=W<520,R=sm?21:25,pad=sm?10:16,cols=Math.max(2,Math.floor((W-2*pad)/(sm?86:112))),cw=(W-2*pad)/cols,RH=sm?112:124;
+let y=10,pos={},rows=Math.ceil(d.b.length/cols),zl={};
+d.b.forEach((b,k)=>{const r=Math.floor(k/cols),j=k%cols,c=r%2?cols-1-j:j;pos[b.n]=[pad+cw*(c+.5),y+r*RH+R+26];const prev=d.b[k-1];if(b.w&&(!prev||prev.w!==b.w))zl[b.n]=b.w});
+const H=y+rows*RH+6;const pts=d.b.map(b=>pos[b.n]);
+let p=`M${pts[0][0]-cw*.45} ${pts[0][1]} L${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const[a,b]=pts[i-1],[c,f]=pts[i];if(Math.abs(f-b)<2)p+=` L${c} ${f}`;else{const ex=c>W/2?W-pad*.4:pad*.4;p+=` C${ex} ${b} ${ex} ${f} ${c} ${f}`}}
+let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Plan schématique de ${e(d.n)}"><defs>${d.b.map(b=>`<clipPath id="djcp${b.n}"><circle cx="${pos[b.n][0]}" cy="${pos[b.n][1]}" r="${b.cat==='s'?R*.8:R}"/></clipPath>`).join('')}</defs>`;
+s+=`<path d="${p}" fill="none" stroke="#3b4080" stroke-width="${sm?5:7}" stroke-linecap="round" stroke-linejoin="round"/><path d="${p}" fill="none" stroke="#b48cff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 8" stroke-linecap="round"/>`;
+s+=`<circle cx="${pts[0][0]-cw*.45}" cy="${pts[0][1]}" r="6" fill="#e9c46a"/>`;
+s+=d.b.map(b=>{const[x,yy]=pos[b.n],r=b.cat==='s'?R*.8:R,L=lines(b.fr,sm?12:15),dash=b.rare||b.opt?' stroke-dasharray="4 4"':'';const zt=zl[b.n]?(sm?zl[b.n].split(/[–(\/,]/)[0].trim():zl[b.n]):'';const zw=Math.min(cw-6,zt.length*6.6+16);return`${zt?`<g class="dj-zone"><rect x="${x-zw/2}" y="${yy-r-27}" width="${zw}" height="18" rx="9" fill="#22265a" stroke="#3b4080"/><text x="${x}" y="${yy-r-14}" font-size="11.5" text-anchor="middle" fill="#c9c7e6" stroke-width="0">${e(zt.length*6.6+16>cw-6?zt.slice(0,Math.floor((cw-22)/6.6))+'…':zt)}</text></g>`:''}<g class="dj-node c-${b.cat}${sel===b.n?' on':''}" data-n="${b.n}" tabindex="0" role="button" aria-label="${b.n}. ${e(b.fr)}">${b.cat==='k'?`<circle cx="${x}" cy="${yy}" r="${r+7}" fill="rgba(233,196,106,.18)"/>`:''}<circle cx="${x}" cy="${yy}" r="${r}" fill="#000"/><image href="${I[b.fam]}" x="${x-r}" y="${yy-r}" width="${2*r}" height="${2*r}" clip-path="url(#djcp${b.n})" preserveAspectRatio="xMidYMid slice"/><circle class="rg" cx="${x}" cy="${yy}" r="${r}" stroke="${CN[b.cat]}" stroke-width="${b.cat==='s'?2:3.5}"${dash}/><circle cx="${x+r*.78}" cy="${yy-r*.78}" r="10" fill="#0b0d1c" stroke="${b.last?'#e9c46a':CN[b.cat]}" stroke-width="2"/><text x="${x+r*.78}" y="${yy-r*.78+4.5}" font-size="12" font-weight="700" text-anchor="middle" fill="#eceaf8" stroke-width="0">${b.n}</text>${L.map((l,i)=>`<text x="${x}" y="${yy+r+16+i*15}" font-size="${sm?12.5:13.5}" text-anchor="middle" fill="${b.cat==='s'?'#8d8cb0':'#eceaf8'}"${b.cat==='k'?' font-weight="700"':''}>${e(l)}</text>`).join('')}</g>`}).join('');
+box.innerHTML=s+'</svg>'};
+const select=(n,scroll)=>{sel=n;document.querySelectorAll('#djPanel .dj-c,#djPanel .dj-s').forEach(c=>c.classList.toggle('on',+c.dataset.n===n));document.querySelectorAll('#djPanel .dj-node').forEach(g=>g.classList.toggle('on',+g.dataset.n===n));if(scroll){const c=document.getElementById('djc-'+n);if(c)c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'})}};
+const show=i=>{cur=i;sel=null;const d=D[i];try{localStorage.setItem('tj-dj',d.k)}catch(_){}
+pick.querySelectorAll('.dj-t').forEach((t,j)=>t.setAttribute('aria-selected',j===i));
+const g={k:d.b.filter(b=>b.cat==='k'),u:d.b.filter(b=>b.cat==='u'),s:d.b.filter(b=>b.cat==='s')};
+panel.setAttribute('aria-labelledby','djt-'+d.k);
+panel.innerHTML=`<div class="dj-head"><div><h3>${e(d.n)}<small>${e(d.en)} · niveau ${e(d.lv)}</small></h3><p>${e(d.tag)}</p></div><div class="dj-st"><div style="--c:var(--gold)"><b>${g.k.length}</b>à tuer</div><div style="--c:var(--frost)"><b>${g.u.length}</b>utiles</div><div style="--c:var(--ink)"><b>${d.reals}</b>Réals par jour</div></div></div>
+<div class="dj-body"><div class="dj-mapc"><div class="dj-map" id="djMap"></div><details class="dj-lay"><summary>Le plan en mots</summary><p>${e(d.lay)}</p></details></div><div>
+${g.k.length?`<div class="dj-g"><div class="dj-gh" style="--c:var(--gold)"><i></i>À tuer <span>${g.k.length}</span></div>${g.k.map(card).join('')}</div>`:`<div class="dj-g"><div class="dj-gh" style="--c:var(--gold)"><i></i>À tuer <span>aucun</span></div><p class="mut">Aucun boss ici ne t'apporte un objet de ton parcours ou une vraie amélioration. Viens-y seulement pour les Réals ou pour aider ton groupe.</p></div>`}
+${g.u.length?`<div class="dj-g"><div class="dj-gh" style="--c:var(--frost)"><i></i>Utiles ou passage obligé <span>${g.u.length}</span></div>${g.u.map(card).join('')}</div>`:''}
+${g.s.length?`<div class="dj-g"><div class="dj-gh" style="--c:#5b5f86"><i></i>Rien pour toi <span>${g.s.length}</span></div><ul class="dj-sl">${g.s.map(srow).join('')}</ul></div>`:''}
+</div></div>`;
+const box=document.getElementById('djMap');if(ro)ro.disconnect();ro=new ResizeObserver(()=>draw(d,box));ro.observe(box);draw(d,box);};
+pick.addEventListener('click',ev=>{const t=ev.target.closest('.dj-t');if(t)show(+t.dataset.i)});
+pick.addEventListener('keydown',ev=>{if(ev.key!=='ArrowRight'&&ev.key!=='ArrowLeft')return;ev.preventDefault();const n=(cur+(ev.key==='ArrowRight'?1:-1)+D.length)%D.length;show(n);const t=pick.children[n];t.focus();t.scrollIntoView({block:'nearest',inline:'nearest'})});
+panel.addEventListener('click',ev=>{const g=ev.target.closest('.dj-node');if(g){select(+g.dataset.n,true);return}const c=ev.target.closest('.dj-c,.dj-s');if(c&&!ev.target.closest('a,[data-tt]'))select(+c.dataset.n,false)});
+panel.addEventListener('keydown',ev=>{const g=ev.target.closest('.dj-node');if(g&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();select(+g.dataset.n,true)}});
+panel.addEventListener('mouseover',ev=>{const c=ev.target.closest('.dj-c,.dj-s');document.querySelectorAll('#djPanel .dj-node').forEach(g=>g.classList.toggle('on',(c&&+g.dataset.n===+c.dataset.n)||+g.dataset.n===sel))});
+let start=0;try{const k=localStorage.getItem('tj-dj');const j=D.findIndex(d=>d.k===k);if(j>=0)start=j}catch(_){}
+show(start);
+}
+</script>
+</section>

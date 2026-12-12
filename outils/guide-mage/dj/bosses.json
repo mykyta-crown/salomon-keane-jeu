@@ -1,0 +1,3559 @@
+{
+ "lbrs": {
+  "name_fr": "Pic de Rochenoire inférieur",
+  "name_en": "Lower Blackrock Spire",
+  "level": "55-60",
+  "layout": "Entrée par le Mont Rochenoire (portail du Pic). Salle d'entrée avec escalier : la porte d'UBRS (Sceau de l'Ascension) est en haut de ce premier escalier ; l'Infiltrateur du Bouclier balafré (quête du Sceau) est à côté. On descend ensuite dans la Cité de Hordemar (orcs Pierre-du-pic, rares Boucher/Seigneur de guerre/Seigneur magus Pierre-du-pic) ; Omokk est au bout, en haut de la rampe des ogres. Embranchement vers Tazz'Alor (trolls) : Vosh'gajin dans une salle latérale, Voone au sommet des échafaudages (Mor Grayhoof s'invoque dans cette zone, T0.5). Puis tunnels de la Toile grouillante (araignées) : Matriarche Couveuse, rare Croc cristallin. Rampe de Mok'Doom : tas de tributs d'Urok (Tête d'Omokk + Pique grossière -> Urok). Salles de destruction / Réserve : Intendant Zigris. Antre d'Halycon (worgs) : Halycon puis Gizrul. Fin : Seigneur Wyrmthalak sur la plate-forme qui surplombe la Salle de Flèchedragon. Pas de clé. Route mage courte : Omokk -> Voone -> (Matriarche, sur le chemin) -> Zigris -> Halycon -> Wyrmthalak.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire.jpg?88397f",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire1.jpg?7f8e14",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire2.jpg?ab6c1e",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire3.jpg?2d75b8",
+   "https://warcraft.wiki.gg/images/Lower_Blackrock_Spire_bosses.jpg?342f41"
+  ],
+  "bosses": [
+   {
+    "npc": 10299,
+    "fr": "Infiltrateur du Bouclier balafré",
+    "en": "Scarshield Infiltrator",
+    "wing": "Entrée",
+    "real": false,
+    "optional": true,
+    "access": "PNJ de quête (pas un boss) près de la porte d'UBRS, en haut du premier escalier : donne la suite du Sceau de l'Ascension.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": null
+   },
+   {
+    "npc": 9219,
+    "fr": "Boucher Pierre-du-pic",
+    "en": "Spirestone Butcher",
+    "wing": "Cité de Hordemar",
+    "real": false,
+    "optional": true,
+    "access": "Rare, apparition aléatoire dans la Cité de Hordemar.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Spirestone_Butcher.jpg?214b41"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9218,
+    "fr": "Seigneur de guerre Pierre-du-pic",
+    "en": "Spirestone Battle Lord",
+    "wing": "Cité de Hordemar",
+    "real": false,
+    "optional": true,
+    "access": "Rare, apparition aléatoire dans la Cité de Hordemar.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Spirestone_Battle_Lord.jpg?9f1909"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9217,
+    "fr": "Seigneur magus Pierre-du-pic",
+    "en": "Spirestone Lord Magus",
+    "wing": "Mok'Doom / Hordemar",
+    "real": false,
+    "optional": true,
+    "access": "Rare (absent du Dungeon Journal Forever mais présent dans les tables de butin).",
+    "loot": [
+     {
+      "item": 13282,
+      "name": "Ogreseer Tower Boots",
+      "name_fr": "[Ogreseer Tower Boots]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 59,
+      "chance": 30.27,
+      "stats": "+13 Int, +13 Esp, soins +26 / dégâts +9",
+      "score": 14.2,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Spirestone_Lord_Magus.jpg?52e005"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9196,
+    "fr": "Généralissime Omokk",
+    "en": "Highlord Omokk",
+    "wing": "Cité de Hordemar",
+    "real": true,
+    "optional": false,
+    "access": "Au bout de la Cité de Hordemar, en haut de la rampe des ogres. Donne la Gemme de Pierre-du-pic et la Tête d'Omokk (pour Urok).",
+    "loot": [
+     {
+      "item": 13170,
+      "name": "Skyshroud Leggings",
+      "name_fr": "[Skyshroud Leggings]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 60,
+      "chance": 14.53,
+      "stats": "+12 Int, +11 End, +30 PS",
+      "score": 34.8,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 12336,
+      "name": "Gemstone of Spirestone",
+      "name_fr": "Gemme de Pierre-du-pic",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 31.74,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Highlord_Omokk_HS.jpg?2e4eb2"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9236,
+    "fr": "Chasseresse des ombres Vosh'gajin",
+    "en": "Shadow Hunter Vosh'gajin",
+    "wing": "Tazz'Alor",
+    "real": true,
+    "optional": true,
+    "access": "Salle latérale de Tazz'Alor ; évitable si on va droit à Voone.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Shadow_Hunter_Vosh%27gajin.jpg?3bac1e"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9237,
+    "fr": "Maître de guerre Voone",
+    "en": "War Master Voone",
+    "wing": "Tazz'Alor",
+    "real": true,
+    "optional": false,
+    "access": "Sommet des échafaudages de Tazz'Alor. Donne la Gemme de Smolderthorn.",
+    "loot": [
+     {
+      "item": 22231,
+      "name": "Kayser's Boots of Precision",
+      "name_fr": "[Kayser's Boots of Precision]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 61,
+      "chance": 16.18,
+      "stats": "+18 Int, +11 End, +4 PS, +1.0% toucher",
+      "score": 23.2,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 12335,
+      "name": "Gemstone of Smolderthorn",
+      "name_fr": "Gemme de Smolderthorn",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 32.84,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Voone_Mercenaries_2.jpg?a71025"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 16080,
+    "fr": "Mor Grayhoof",
+    "en": "Mor Grayhoof",
+    "wing": "Tazz'Alor (zone de Voone)",
+    "real": true,
+    "optional": true,
+    "access": "Invoqué avec le Brasero d'appel (quête T0.5 « Trois rois de flamme » / Brazier of Beckoning). Optionnel. Emplacement exact non vérifié dans Forever.",
+    "loot": [
+     {
+      "item": 22306,
+      "name": "Ironweave Belt",
+      "name_fr": "[Ironweave Belt]",
+      "slot": "Taille (tissu)",
+      "ilvl": 61,
+      "chance": 18.38,
+      "stats": "+11 Int, +17 End, pénétration 3, set « Ironweave Battlesuit »",
+      "score": 4.4,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Mor_Grayhoof.jpg?c228d6"
+    ],
+    "reals": 1,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10596,
+    "fr": "Matriarche Couveuse",
+    "en": "Mother Smolderweb",
+    "wing": "Tunnels de la Toile grouillante",
+    "real": true,
+    "optional": false,
+    "access": "Dans les tunnels des araignées, sur le chemin.",
+    "loot": [
+     {
+      "item": 13213,
+      "name": "Smolderweb's Eye",
+      "name_fr": "[Smolderweb's Eye]",
+      "slot": "Bijou",
+      "ilvl": 60,
+      "chance": 25.02,
+      "stats": "+1.0% toucher",
+      "score": 12.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Mother_Smolderweb.jpg?48275a"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10376,
+    "fr": "Croc cristallin",
+    "en": "Crystal Fang",
+    "wing": "Tunnels de la Toile grouillante",
+    "real": false,
+    "optional": true,
+    "access": "Rare, araignée furtive dans les tunnels.",
+    "loot": [
+     {
+      "item": 13185,
+      "name": "Sunderseer Mantle",
+      "name_fr": "[Sunderseer Mantle]",
+      "slot": "Épaules (tissu)",
+      "ilvl": 61,
+      "chance": 31.7,
+      "stats": "+17 Int, +4 End, +11 Esp, +8 PS, pénétration 3",
+      "score": 14.8
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Crystal_Fang.jpg?84f528"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10584,
+    "fr": "Urok Hurleruine",
+    "en": "Urok Doomhowl",
+    "wing": "Mok'Doom",
+    "real": false,
+    "optional": true,
+    "access": "Invoqué : planter la Tête d'Omokk sur la Pique grossière (râtelier, mur est de la Cité de Hordemar haute) dans le tas de tributs. Classé « Élite rare » dans Forever : Réal incertain.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Urok_Doomhowl.jpg?98be6c"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9718,
+    "fr": "Ghok Bashguud",
+    "en": "Ghok Bashguud",
+    "wing": "Salles de destruction",
+    "real": false,
+    "optional": true,
+    "access": "Rare, près de la zone de Zigris.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Ghok_Bashguud.jpg?5c6a6b"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9596,
+    "fr": "Bannok Grimaxe",
+    "en": "Bannok Grimaxe",
+    "wing": "Cité de Hordemar",
+    "real": false,
+    "optional": true,
+    "access": "Rare.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Bannok_Grimaxe.jpg?1becd3"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10263,
+    "fr": "Gangregarde ardent",
+    "en": "Burning Felguard",
+    "wing": "Cité de Hordemar",
+    "real": false,
+    "optional": true,
+    "access": "Rare, invoqué parfois par les invocateurs Bloodaxe.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Burning_Felguard.jpg?19d65b"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9736,
+    "fr": "Intendant Zigris",
+    "en": "Quartermaster Zigris",
+    "wing": "Réserve (Salles de destruction)",
+    "real": true,
+    "optional": false,
+    "access": "Dans la réserve, après la rampe de Mok'Doom.",
+    "loot": [
+     {
+      "item": 13253,
+      "name": "Hands of Power",
+      "name_fr": "[Hands of Power]",
+      "slot": "Mains (tissu)",
+      "ilvl": 60,
+      "chance": 10.16,
+      "stats": "+9 Int, +8 Esp, +23 PS",
+      "score": 26.6,
+      "note": "déjà dans la liste cible"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Zigris.jpg?5854ee"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10220,
+    "fr": "Halycon",
+    "en": "Halycon",
+    "wing": "Antre d'Halycon",
+    "real": true,
+    "optional": false,
+    "access": "Antre des worgs ; Gizrul apparaît après sa mort.",
+    "loot": [
+     {
+      "item": 22313,
+      "name": "Ironweave Bracers",
+      "name_fr": "[Ironweave Bracers]",
+      "slot": "Poignets (tissu)",
+      "ilvl": 61,
+      "chance": 21.85,
+      "stats": "+8 Int, +14 End, +0.5% toucher, set « Ironweave Battlesuit »",
+      "score": 9.2,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Halycon.jpg?d24cad"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10268,
+    "fr": "Gizrul l'esclavagiste",
+    "en": "Gizrul the Slavener",
+    "wing": "Antre d'Halycon",
+    "real": true,
+    "optional": false,
+    "access": "Arrive en courant après la mort d'Halycon.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Gizrul_the_Slavener.jpg?26afda"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 9568,
+    "fr": "Seigneur Wyrmthalak",
+    "en": "Overlord Wyrmthalak",
+    "wing": "Salle de Flèchedragon (surplomb)",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux). Plate-forme au bout du donjon. Donne la Gemme de Bloodaxe et parfois les Ordres du général Drakkisath.",
+    "loot": [
+     {
+      "item": 13161,
+      "name": "Trindlehaven Staff",
+      "name_fr": "[Trindlehaven Staff]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 61,
+      "chance": 15.78,
+      "stats": "+25 Int, +12 End, +70 PS, 6 mp5",
+      "score": 80.0
+     },
+     {
+      "item": 12337,
+      "name": "Gemstone of Bloodaxe",
+      "name_fr": "Gemme de Bloodaxe",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 36.58,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     },
+     {
+      "item": 12780,
+      "name": "General Drakkisath's Command",
+      "name_fr": "Ordres du général Drakkisath",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 6.75,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Wyrmthalak.jpg?30faf5"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 16696,
+    "name": "Devout Belt",
+    "name_fr": "Ceinture de dévot",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+20 Int, +4 End, +9 Esp, soins +11 / dégâts +4, set « Vestments of the Devout », LqE",
+    "score": 12.0,
+    "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 15824,
+    "name": "Astoria Robes",
+    "name_fr": "[Astoria Robes]",
+    "slot": "Torse (tissu)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+20 Int, +10 Esp, +10 PS",
+    "score": 18.0,
+    "quest": "Put Her Down"
+   }
+  ]
+ },
+ "ubrs": {
+  "name_fr": "Pic de Rochenoire supérieur",
+  "name_en": "Upper Blackrock Spire",
+  "level": "55-60 (58-60 conseillé)",
+  "layout": "Accès par la porte en haut du premier escalier de LBRS : un membre du groupe doit avoir le Sceau de l'Ascension. Salle de Flèchedragon (runes : tuer les packs près de chaque rune pour ouvrir la porte) -> Salle de la Liaison : Pyrogarde Prophète ardent (attaquer les Incarcérateurs ; sa mort ouvre la suite) -> la Colonie (Rookery) : Solakar optionnel (événement du Père des flammes) -> Salle de Blackhand : Goraluk à la forge, Jed Runewatcher (rare) -> Stade de Rochenoire : événement Rend + Gyth (vagues) -> la Fournaise : La Bête (Valthalak s'invoque ici, T0.5) -> pont -> Trône de la Flèche : Général Drakkisath (2 gardes chromatiques). Classic : la mort de Rend ouvre l'accès à la Bête (à confirmer dans Forever). Route mage : Prophète ardent -> (Goraluk) -> Rend -> La Bête -> Drakkisath.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire-old3.jpg?7b937f",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire-old4.jpg?5d9544",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire-old5.jpg?9ed42d",
+   "https://warcraft.wiki.gg/images/WorldMap-BlackrockSpire6.jpg?145172",
+   "https://warcraft.wiki.gg/images/UBRS_Bosses.jpg?8e385a"
+  ],
+  "bosses": [
+   {
+    "npc": 9816,
+    "fr": "Pyrogarde Prophète ardent",
+    "en": "Pyroguard Emberseer",
+    "wing": "Salle de la Liaison",
+    "real": true,
+    "optional": false,
+    "access": "Après la Salle de Flèchedragon (runes). S'active quand on attaque les Incarcérateurs.",
+    "loot": [
+     {
+      "item": 12926,
+      "name": "Flaming Band",
+      "name_fr": "[Flaming Band]",
+      "slot": "Doigt",
+      "ilvl": 61,
+      "chance": 19.17,
+      "stats": "+24 Feu",
+      "score": 19.2
+     },
+     {
+      "item": 12929,
+      "name": "Emberfury Talisman",
+      "name_fr": "[Emberfury Talisman]",
+      "slot": "Cou",
+      "ilvl": 61,
+      "chance": 19.51,
+      "stats": "+8 End, +6 PS, +1.0% crit",
+      "score": 18.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Pyroguard.JPG?afaae7"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10264,
+    "fr": "Solakar Voluteflamme",
+    "en": "Solakar Flamewreath",
+    "wing": "La Colonie (Rookery)",
+    "real": true,
+    "optional": true,
+    "access": "Optionnel : prendre le Père des flammes dans la Colonie, tenir les vagues de dragonnets, puis Solakar.",
+    "loot": [
+     {
+      "item": 12589,
+      "name": "Dustfeather Sash",
+      "name_fr": "[Dustfeather Sash]",
+      "slot": "Taille (tissu)",
+      "ilvl": 61,
+      "chance": 17.72,
+      "stats": "+17 Int, +10 End, +9 PS, pénétration 3",
+      "score": 15.8
+     },
+     {
+      "item": 16695,
+      "name": "Devout Mantle",
+      "name_fr": "Mantelet de dévot",
+      "slot": "Épaules (tissu)",
+      "ilvl": 60,
+      "chance": 18.53,
+      "stats": "+21 Int, +4 End, +9 Esp, soins +11 / dégâts +4, set « Vestments of the Devout »",
+      "score": 12.4,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Solakar_Flamewreath.jpg?975c4b"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10899,
+    "fr": "Goraluk Anvilcrack",
+    "en": "Goraluk Anvilcrack",
+    "wing": "Salle de Blackhand (forge)",
+    "real": true,
+    "optional": true,
+    "access": "Forge dans la Salle de Blackhand ; souvent tué en passant.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Goraluk_Anvilcrack.jpg?487337"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10509,
+    "fr": "Jed Runewatcher",
+    "en": "Jed Runewatcher",
+    "wing": "Salle de Blackhand",
+    "real": false,
+    "optional": true,
+    "access": "Rare, n'apparaît pas à chaque fois.",
+    "loot": [
+     {
+      "item": 12604,
+      "name": "Starfire Tiara",
+      "name_fr": "[Starfire Tiara]",
+      "slot": "Tête (tissu)",
+      "ilvl": 60,
+      "chance": 30.89,
+      "stats": "+10 Int, +10 Esp, +37 Arcanes",
+      "score": 33.6
+     },
+     {
+      "item": 12930,
+      "name": "Briarwood Reed",
+      "name_fr": "[Briarwood Reed]",
+      "slot": "Bijou",
+      "ilvl": 60,
+      "chance": 34.13,
+      "stats": "+15 PS",
+      "score": 15.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Jed_Runewatcher.jpg?5871e2"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10429,
+    "fr": "Chef de guerre Rend Blackhand",
+    "en": "Warchief Rend Blackhand",
+    "wing": "Stade de Rochenoire",
+    "real": true,
+    "optional": false,
+    "access": "Événement du stade (vagues), puis Rend descend avec Gyth.",
+    "loot": [
+     {
+      "item": 18102,
+      "name": "Dragonrider Boots",
+      "name_fr": "[Dragonrider Boots]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 63,
+      "chance": 17.94,
+      "stats": "+16 Int, +5 End, +18 PS",
+      "score": 24.4
+     },
+     {
+      "item": 22247,
+      "name": "Faith Healer's Boots",
+      "name_fr": "[Faith Healer's Boots]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 63,
+      "chance": 16.42,
+      "stats": "+12 Int, +10 End, +12 Esp, soins +24 / dégâts +8",
+      "score": 12.8,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 18103,
+      "name": "Band of Rumination",
+      "name_fr": "[Band of Rumination]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 15.79,
+      "stats": "+1.0% crit, 5 mp5",
+      "score": 12.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Rend_Blackhand_hearthstone.jpg?1e9960"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10339,
+    "fr": "Gyth",
+    "en": "Gyth",
+    "wing": "Stade de Rochenoire",
+    "real": true,
+    "optional": false,
+    "access": "Monture de Rend, combattue au même moment.",
+    "loot": [
+     {
+      "item": 22225,
+      "name": "Dragonskin Cowl",
+      "name_fr": "[Dragonskin Cowl]",
+      "slot": "Tête (tissu)",
+      "ilvl": 60,
+      "chance": 19.33,
+      "stats": "+15 Int, +12 End, +18 PS",
+      "score": 24.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/GythHS.JPG?f2df1c"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10430,
+    "fr": "La Bête",
+    "en": "The Beast",
+    "wing": "La Fournaise",
+    "real": true,
+    "optional": false,
+    "access": "Salle de la Fournaise, après le stade.",
+    "loot": [
+     {
+      "item": 12965,
+      "name": "Spiritshroud Leggings",
+      "name_fr": "[Spiritshroud Leggings]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 63,
+      "chance": 18.85,
+      "stats": "+16 Int, +13 End, +16 Esp, +19 PS",
+      "score": 25.4
+     },
+     {
+      "item": 22311,
+      "name": "Ironweave Boots",
+      "name_fr": "[Ironweave Boots]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 61,
+      "chance": 19.43,
+      "stats": "+11 Int, +17 End, +1.0% toucher, set « Ironweave Battlesuit »",
+      "score": 16.4,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/The_Beast_HS.png?e3fb63"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 16042,
+    "fr": "Seigneur Valthalak",
+    "en": "Lord Valthalak",
+    "wing": "La Fournaise",
+    "real": false,
+    "optional": true,
+    "access": "Invoqué dans la Fournaise avec le Brasero d'appel (dernière étape T0.5). Non listé dans le Dungeon Journal Forever, mais son butin est bien en base (taux de 22-25 %).",
+    "loot": [
+     {
+      "item": 22335,
+      "name": "Lord Valthalak's Staff of Command",
+      "name_fr": "[Lord Valthalak's Staff of Command]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 63,
+      "chance": 24.55,
+      "stats": "+21 Int, +21 End, +72 PS, +1.0% toucher",
+      "score": 92.4
+     },
+     {
+      "item": 22339,
+      "name": "Rune Band of Wizardry",
+      "name_fr": "[Rune Band of Wizardry]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 24.12,
+      "stats": "+7 End, +13 PS, +1.0% toucher",
+      "score": 25.0,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 22302,
+      "name": "Ironweave Cowl",
+      "name_fr": "[Ironweave Cowl]",
+      "slot": "Tête (tissu)",
+      "ilvl": 63,
+      "chance": 22.42,
+      "stats": "+15 Int, +24 End, +11 PS, set « Ironweave Battlesuit »",
+      "score": 17.0,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Lord_Valthalak.jpg?96596d"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10363,
+    "fr": "Général Drakkisath",
+    "en": "General Drakkisath",
+    "wing": "Trône de la Flèche",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux), au-delà du pont après la Bête. Quête « La fin du général Drakkisath » -> Eye of the Beast.",
+    "loot": [
+     {
+      "item": 22267,
+      "name": "Spellweaver's Turban",
+      "name_fr": "[Spellweaver's Turban]",
+      "slot": "Tête (tissu)",
+      "ilvl": 63,
+      "chance": 22.72,
+      "stats": "+13 Esp, +33 PS, +1.0% toucher",
+      "score": 45.0,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 16688,
+      "name": "Magister's Robes",
+      "name_fr": "Robe de magistère",
+      "slot": "Torse (tissu)",
+      "ilvl": 63,
+      "chance": 10.39,
+      "stats": "+28 Int, +9 End, +8 Esp, +12 PS, set « Magister's Regalia »",
+      "score": 23.2,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 22253,
+      "name": "Tome of the Lost",
+      "name_fr": "[Tome of the Lost]",
+      "slot": "Main gauche (tenu)",
+      "ilvl": 63,
+      "chance": 23.05,
+      "stats": "+7 Int, +8 End, +18 PS",
+      "score": 20.8,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 16690,
+      "name": "Devout Robe",
+      "name_fr": "Robe de dévot",
+      "slot": "Torse (tissu)",
+      "ilvl": 63,
+      "chance": 10.27,
+      "stats": "+24 Int, +13 End, +15 Esp, soins +20 / dégâts +7, set « Vestments of the Devout »",
+      "score": 16.6,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Drakkisath_HS.jpg?f4f402"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 16696,
+    "name": "Devout Belt",
+    "name_fr": "Ceinture de dévot",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+20 Int, +4 End, +9 Esp, soins +11 / dégâts +4, set « Vestments of the Devout », LqE",
+    "score": 12.0,
+    "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+   }
+  ],
+  "quest_loot": []
+ },
+ "scholomance": {
+  "name_fr": "Scholomance",
+  "name_en": "Scholomance",
+  "level": "58-60",
+  "layout": "Île de Caer Darrow (Maleterres de l'Ouest). Porte d'entrée : Clé squelette (suite de quêtes, Camp du Noroît / la Barricade). Hall d'entrée -> escalier -> Salle d'invocation (balcon) : Régisseuse sanglante puis Kirtonos (brasero + Sang des innocents) -> retour, Salle des illusions : Jandice Barov -> descente au Grand ossuaire : Cliquettripes (en bas), Marduk et Vectus dans la Salle d'observation (balcon) -> Laboratoire : Ras Murmegivre (Kormok s'invoque ici, T0.5) -> les six salles autour de la Salle des secrets : Malicia, Krastinov, Polkelt, Le Voracien, Alexei Barov, Illucia Barov (ordre libre) -> leur mort fait apparaître Gandling dans le Bureau du directeur. Chevalier de la mort Ravassombre : Grand ossuaire, quête paladin/chaman (Divination Scryer). Route mage : Kirtonos (optionnel) -> Jandice -> Cliquettripes -> Ras -> 6 salles -> Gandling.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-Scholomance1-old.jpg?ccaff7",
+   "https://warcraft.wiki.gg/images/WorldMap-Scholomance2-old.jpg?281161",
+   "https://warcraft.wiki.gg/images/WorldMap-Scholomance3-old.jpg?22b5a8",
+   "https://warcraft.wiki.gg/images/WorldMap-Scholomance4-old.jpg?3b7bd5",
+   "https://warcraft.wiki.gg/images/Scholomance_bosses.jpg?81182f"
+  ],
+  "bosses": [
+   {
+    "npc": 14861,
+    "fr": "Régisseuse sanglante de Kirtonos",
+    "en": "Blood Steward of Kirtonos",
+    "wing": "Salle d'invocation",
+    "real": true,
+    "optional": true,
+    "access": "Sur le balcon de la Salle d'invocation, avant Kirtonos. Listée comme rencontre dans le Dungeon Journal Forever.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Blood_Steward_of_Kirtonos.jpg?32105a"
+    ],
+    "reals": 1,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10506,
+    "fr": "Kirtonos le Héraut",
+    "en": "Kirtonos the Herald",
+    "wing": "Salle d'invocation",
+    "real": true,
+    "optional": true,
+    "access": "Invoqué au brasero du balcon avec le Sang des innocents (quête).",
+    "loot": [
+     {
+      "item": 13956,
+      "name": "Clutch of Andros",
+      "name_fr": "[Clutch of Andros]",
+      "slot": "Taille (tissu)",
+      "ilvl": 61,
+      "chance": 18.62,
+      "stats": "+19 Int, +10 End, +1.0% toucher",
+      "score": 19.6
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Kirtonos_the_Herald.jpg?effedc"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10503,
+    "fr": "Jandice Barov",
+    "en": "Jandice Barov",
+    "wing": "Salle des illusions",
+    "real": true,
+    "optional": false,
+    "access": "Salle des illusions (images miroir).",
+    "loot": [
+     {
+      "item": 22394,
+      "name": "Staff of Metanoia",
+      "name_fr": "[Staff of Metanoia]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 62,
+      "chance": 12.36,
+      "stats": "+15 Int, +15 End, +22 Esp, soins +135 / dégâts +45",
+      "score": 51.0,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 16701,
+      "name": "Dreadmist Mantle",
+      "name_fr": "Mantelet de Brume-funeste",
+      "slot": "Épaules (tissu)",
+      "ilvl": 60,
+      "chance": 17.34,
+      "stats": "+15 Int, +14 End, +11 PS, set « Dreadmist Raiment »",
+      "score": 17.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Jandice_Barov_HS.jpg?e1c0dd"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11622,
+    "fr": "Cliquettripes",
+    "en": "Rattlegore",
+    "wing": "Grand ossuaire",
+    "real": true,
+    "optional": false,
+    "access": "Au fond du Grand ossuaire (salle des os).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Rattlegore_Hearthstone.jpg?135a17"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10433,
+    "fr": "Marduk Noirétang",
+    "en": "Marduk Blackpool",
+    "wing": "Salle d'observation",
+    "real": true,
+    "optional": false,
+    "access": "Balcon de la Salle d'observation, avec Vectus.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Marduk_Blackpool.jpg?73f52e"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10432,
+    "fr": "Vectus",
+    "en": "Vectus",
+    "wing": "Salle d'observation",
+    "real": true,
+    "optional": false,
+    "access": "Avec Marduk et les étudiants. Nouveau butin Forever (Band of the Damned).",
+    "loot": [
+     {
+      "item": 276073,
+      "name": "Band of the Damned",
+      "name_fr": "[Band of the Damned]",
+      "slot": "Doigt",
+      "ilvl": 61,
+      "chance": 4.42,
+      "stats": "+11 Int, +6 Esp, +15 PS",
+      "score": 19.4
+     },
+     {
+      "item": 14577,
+      "name": "Skullsmoke Pants",
+      "name_fr": "[Skullsmoke Pants]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 2.85,
+      "stats": "+15 Int, +20 End, +1.0% crit",
+      "score": 18.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Vectus.jpg?eb990e"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14516,
+    "fr": "Chevalier de la mort Ravassombre",
+    "en": "Death Knight Darkreaver",
+    "wing": "Grand ossuaire",
+    "real": false,
+    "optional": true,
+    "access": "Quête paladin/chaman (Divination Scryer) ; optionnel.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Darkreaver.jpg?a12ae0"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10508,
+    "fr": "Ras Murmegivre",
+    "en": "Ras Frostwhisper",
+    "wing": "Laboratoire",
+    "real": true,
+    "optional": false,
+    "access": "Laboratoire, à l'étage inférieur.",
+    "loot": [
+     {
+      "item": 13314,
+      "name": "Alanna's Embrace",
+      "name_fr": "[Alanna's Embrace]",
+      "slot": "Torse (tissu)",
+      "ilvl": 62,
+      "chance": 2.07,
+      "stats": "+20 Int, +20 End, +23 PS, pénétration 5",
+      "score": 31.0
+     },
+     {
+      "item": 16689,
+      "name": "Magister's Mantle",
+      "name_fr": "Mantelet de magistère",
+      "slot": "Épaules (tissu)",
+      "ilvl": 60,
+      "chance": 17.32,
+      "stats": "+22 Int, +6 End, +8 PS, set « Magister's Regalia »",
+      "score": 16.8
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Bonelord_Frostwhisper_HS.jpg?716bb3"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 16118,
+    "fr": "Kormok",
+    "en": "Kormok",
+    "wing": "Laboratoire",
+    "real": true,
+    "optional": true,
+    "access": "Invoqué dans la salle de Ras avec le Brasero d'appel (T0.5).",
+    "loot": [
+     {
+      "item": 22332,
+      "name": "Blade of Necromancy",
+      "name_fr": "[Blade of Necromancy]",
+      "slot": "Main droite (épée)",
+      "ilvl": 62,
+      "chance": 18.32,
+      "stats": "+72 PS",
+      "score": 72.0
+     },
+     {
+      "item": 22303,
+      "name": "Ironweave Pants",
+      "name_fr": "[Ironweave Pants]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 62,
+      "chance": 21.05,
+      "stats": "+15 Int, +24 End, +1.0% toucher, set « Ironweave Battlesuit »",
+      "score": 18.0,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     },
+     {
+      "item": 22326,
+      "name": "Amalgam's Band",
+      "name_fr": "[Amalgam's Band]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 21.47,
+      "stats": "+6 Int, +5 End, +1.0% crit, 3 mp5",
+      "score": 14.4,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Kormok.jpg?bad1e3"
+    ],
+    "reals": 1,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10505,
+    "fr": "Instructeur Malicia",
+    "en": "Instructor Malicia",
+    "wing": "Salles autour de la Salle des secrets",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles qui débloquent Gandling.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Soulciologist_Malicia_HS.jpg?dcb33a"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11261,
+    "fr": "Docteur Theolen Krastinov",
+    "en": "Doctor Theolen Krastinov",
+    "wing": "Sanctuaire du Boucher",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Doctor_Theolen_Krastinov_New.jpg?d414ee"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10901,
+    "fr": "Gardien du savoir Polkelt",
+    "en": "Lorekeeper Polkelt",
+    "wing": "Salle des secrets",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Lorekeeper_Polkelt.jpg?88659f"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10507,
+    "fr": "Le Voracien",
+    "en": "The Ravenian",
+    "wing": "Salle des secrets",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Ravenian_Andorhal.jpg?74f6d3"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10504,
+    "fr": "Seigneur Alexei Barov",
+    "en": "Lord Alexei Barov",
+    "wing": "Caveau de la famille Barov",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Stouthoof_Barov_HS.jpg?6df03b"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10502,
+    "fr": "Dame Illucia Barov",
+    "en": "Lady Illucia Barov",
+    "wing": "Caveau des ombres",
+    "real": true,
+    "optional": false,
+    "access": "Une des 6 salles.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Mindrender_Illucia.jpg?6474d7"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 1853,
+    "fr": "Sombre Maître Gandling",
+    "en": "Darkmaster Gandling",
+    "wing": "Bureau du directeur",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux) ; apparaît quand les 6 salles sont vidées.",
+    "loot": [
+     {
+      "item": 13937,
+      "name": "Headmaster's Charge",
+      "name_fr": "[Headmaster's Charge]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 62,
+      "chance": 1.89,
+      "stats": "+30 End, +20 Esp, +90 PS",
+      "score": 90.0
+     },
+     {
+      "item": 13964,
+      "name": "Witchblade",
+      "name_fr": "[Witchblade]",
+      "slot": "Main droite (dague)",
+      "ilvl": 62,
+      "chance": 12.04,
+      "stats": "+8 Int, +72 PS, pénétration 4",
+      "score": 75.2,
+      "note": "déjà possédé"
+     },
+     {
+      "item": 16698,
+      "name": "Dreadmist Mask",
+      "name_fr": "Masque de Brume-funeste",
+      "slot": "Tête (tissu)",
+      "ilvl": 62,
+      "chance": 10.0,
+      "stats": "+23 Int, +15 End, +12 Esp, +14 PS, set « Dreadmist Raiment »",
+      "score": 23.2,
+      "note": "déjà possédé"
+     },
+     {
+      "item": 22433,
+      "name": "Don Mauricio's Band of Domination",
+      "name_fr": "[Don Mauricio's Band of Domination]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 12.67,
+      "stats": "+10 End, +11 PS, +1.0% crit",
+      "score": 23.0
+     },
+     {
+      "item": 16686,
+      "name": "Magister's Crown",
+      "name_fr": "Collerette de magistère",
+      "slot": "Tête (tissu)",
+      "ilvl": 62,
+      "chance": 9.64,
+      "stats": "+30 Int, +10 End, +11 PS, set « Magister's Regalia »",
+      "score": 23.0
+     },
+     {
+      "item": 16693,
+      "name": "Devout Crown",
+      "name_fr": "Collerette de dévot",
+      "slot": "Tête (tissu)",
+      "ilvl": 62,
+      "chance": 9.22,
+      "stats": "+24 Int, +13 End, +15 Esp, soins +20 / dégâts +7, set « Vestments of the Devout »",
+      "score": 16.6,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 13938,
+      "name": "Bonecreeper Stylus",
+      "name_fr": "[Bonecreeper Stylus]",
+      "slot": "À distance (baguette)",
+      "ilvl": 62,
+      "chance": 12.57,
+      "stats": "+5 Int, +11 PS",
+      "score": 13.0,
+      "note": "déjà dans la liste cible"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Disciplinarian_Gandling_HS.jpg?e2ed4e"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18681,
+    "name": "Burial Shawl",
+    "name_fr": "[Burial Shawl]",
+    "slot": "Épaules (tissu)",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+16 Int, +4 End, +20 PS",
+    "score": 26.4
+   },
+   {
+    "item": 14626,
+    "name": "Necropile Robe",
+    "name_fr": "[Necropile Robe]",
+    "slot": "Torse (tissu)",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+12 Int, +22 End, +12 Esp, +15 PS, set « Necropile Raiment »",
+    "score": 19.8
+   },
+   {
+    "item": 14631,
+    "name": "Necropile Boots",
+    "name_fr": "[Necropile Boots]",
+    "slot": "Pieds (tissu)",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+10 Int, +15 End, +9 Esp, +13 PS, set « Necropile Raiment »",
+    "score": 17.0
+   },
+   {
+    "item": 16705,
+    "name": "Dreadmist Wraps",
+    "name_fr": "Protège-mains de Brume-funeste",
+    "slot": "Mains (tissu)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+9 Int, +13 End, +14 Esp, +1.0% toucher, set « Dreadmist Raiment », LqE",
+    "score": 15.6
+   },
+   {
+    "item": 14632,
+    "name": "Necropile Leggings",
+    "name_fr": "[Necropile Leggings]",
+    "slot": "Jambes (tissu)",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+18 Int, +21 End, +12 Esp, +8 PS, set « Necropile Raiment »",
+    "score": 15.2
+   },
+   {
+    "item": 14633,
+    "name": "Necropile Mantle",
+    "name_fr": "[Necropile Mantle]",
+    "slot": "Épaules (tissu)",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+11 Int, +17 End, +9 Esp, +9 PS, set « Necropile Raiment »",
+    "score": 13.4
+   },
+   {
+    "item": 16684,
+    "name": "Magister's Gloves",
+    "name_fr": "Gants de magistère",
+    "slot": "Mains (tissu)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+14 Int, +8 End, +14 Esp, +7 PS, set « Magister's Regalia », LqE",
+    "score": 12.6
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 15854,
+    "name": "Dancing Sliver",
+    "name_fr": "[Dancing Sliver]",
+    "slot": "Deux mains (bâton)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+12 Int, +29 Esp, +68 PS",
+    "score": 72.8,
+    "quest": "Dawn's Gambit"
+   }
+  ]
+ },
+ "strat_live": {
+  "name_fr": "Stratholme – côté vivant (Porte principale)",
+  "name_en": "Stratholme – Main Gate (Live)",
+  "level": "58-60",
+  "layout": "Porte principale (portail nord de Stratholme, Maleterres de l'Est). Place du Roi : Ezra Grimm (ancien Fras Siabi) dans sa boutique de tabac, première à gauche ; Krân (rare) ; le Coursier de Stratholme (clés des boîtes aux lettres). Rue du Marché : Hearthsinger Forresten (rare), Le Condamné. En ouvrant 3 boîtes aux lettres avec les clés du Coursier, Postier Malown apparaît. Devant la cour du Bastion écarlate : Timmy le Cruel. Maître canonnier Willey : dans la cour avec les fusiliers cramoisis (classic, position exacte à confirmer). Bastion écarlate : Malor le Zélé (Salle des lumières), Forgeur de marteaux cramoisi (invoqué en pillant le plan de forge), Archiviste Galford (archives, brûler les archives), puis la salle du Grand croisé Dathrohan -> Balnazzar (dernier boss côté vivant) ; Jarien et Sothos s'invoquent dans cette salle (T0.5). Route mage : Ezra -> Willey -> Galford -> Balnazzar (+ Malown si clés).",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-Stratholme.jpg?9c15ce",
+   "https://warcraft.wiki.gg/images/Stratholme_bosses.jpg?923abd"
+  ],
+  "bosses": [
+   {
+    "npc": 10393,
+    "fr": "Krân",
+    "en": "Skul",
+    "wing": "Place du Roi",
+    "real": false,
+    "optional": true,
+    "access": "Rare, près de l'entrée.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Skul.jpg?5d322a"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11058,
+    "fr": "Ezra Grimm",
+    "en": "Ezra Grimm",
+    "wing": "Place du Roi (boutique)",
+    "real": true,
+    "optional": false,
+    "access": "Boutique de tabac, première rue à gauche. Remplace Fras Siabi ; butin Forever neuf.",
+    "loot": [
+     {
+      "item": 276394,
+      "name": "Luxurious Smoking Jacket",
+      "name_fr": "[Luxurious Smoking Jacket]",
+      "slot": "Torse (tissu)",
+      "ilvl": 59,
+      "chance": 28.32,
+      "stats": "+18 Int, +17 PS",
+      "score": 24.2
+     },
+     {
+      "item": 276395,
+      "name": "Grimm's Packing Gloves",
+      "name_fr": "[Grimm's Packing Gloves]",
+      "slot": "Mains (tissu)",
+      "ilvl": 59,
+      "chance": 27.57,
+      "stats": "+20 End, +1.0% toucher",
+      "score": 12.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Ezra_Grimm.jpg?21f5b3"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10558,
+    "fr": "Hearthsinger Forresten",
+    "en": "Hearthsinger Forresten",
+    "wing": "Rue du Marché",
+    "real": false,
+    "optional": true,
+    "access": "Rare.",
+    "loot": [
+     {
+      "item": 16682,
+      "name": "Magister's Boots",
+      "name_fr": "Bottes de magistère",
+      "slot": "Pieds (tissu)",
+      "ilvl": 59,
+      "chance": 17.81,
+      "stats": "+14 Int, +7 End, +14 Esp, +9 PS, set « Magister's Regalia »",
+      "score": 14.6
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Hearthsinger_Forresten.jpg?980ee4"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10516,
+    "fr": "Le Condamné",
+    "en": "The Unforgiven",
+    "wing": "Rue du Marché",
+    "real": true,
+    "optional": false,
+    "access": "Rue du Marché.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/The_Unforgiven.jpg?de91e1"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11143,
+    "fr": "Postier Malown",
+    "en": "Postmaster Malown",
+    "wing": "Place du Roi / rue du Marché",
+    "real": true,
+    "optional": true,
+    "access": "Invoqué en ouvrant la 3e boîte aux lettres (clés du Coursier de Stratholme).",
+    "loot": [
+     {
+      "item": 13388,
+      "name": "The Postmaster's Tunic",
+      "name_fr": "[The Postmaster's Tunic]",
+      "slot": "Torse (tissu)",
+      "ilvl": 61,
+      "chance": 19.85,
+      "stats": "+20 Int, +13 End, +10 Esp, +18 PS, set « The Postmaster »",
+      "score": 26.0
+     },
+     {
+      "item": 13390,
+      "name": "The Postmaster's Band",
+      "name_fr": "[The Postmaster's Band]",
+      "slot": "Tête (tissu)",
+      "ilvl": 61,
+      "chance": 5.15,
+      "stats": "+25 Int, +10 End, +10 Esp, +15 PS, set « The Postmaster »",
+      "score": 25.0
+     },
+     {
+      "item": 13389,
+      "name": "The Postmaster's Trousers",
+      "name_fr": "[The Postmaster's Trousers]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 15.86,
+      "stats": "+20 Int, +12 End, +15 Esp, +13 PS, set « The Postmaster »",
+      "score": 21.0
+     },
+     {
+      "item": 13391,
+      "name": "The Postmaster's Treads",
+      "name_fr": "[The Postmaster's Treads]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 61,
+      "chance": 14.6,
+      "stats": "+15 Int, +14 End, +6 Esp, +9 PS, set « The Postmaster »",
+      "score": 15.0
+     },
+     {
+      "item": 13392,
+      "name": "The Postmaster's Seal",
+      "name_fr": "[The Postmaster's Seal]",
+      "slot": "Doigt",
+      "ilvl": 61,
+      "chance": 18.59,
+      "stats": "+3 Int, +6 End, +12 Esp, +13 PS, set « The Postmaster »",
+      "score": 14.2
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Postmaster_Malown.jpg?184141"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10808,
+    "fr": "Timmy le Cruel",
+    "en": "Timmy the Cruel",
+    "wing": "Devant la cour du Bastion",
+    "real": true,
+    "optional": false,
+    "access": "Apparaît devant la cour du Bastion écarlate quand on l'a nettoyée. Classé « Élite rare » : Réal incertain.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Timmy.jpg?e01fb7"
+    ],
+    "reals": 1,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11032,
+    "fr": "Malor le Zélé",
+    "en": "Malor the Zealous",
+    "wing": "Bastion écarlate (Salle des lumières)",
+    "real": true,
+    "optional": false,
+    "access": "Dans le Bastion. Butin Forever neuf (pas pour mage).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Malor.jpg?4a03a8"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11120,
+    "fr": "Forgeur de marteaux cramoisi",
+    "en": "Crimson Hammersmith",
+    "wing": "Bastion écarlate",
+    "real": false,
+    "optional": true,
+    "access": "Invoqué en pillant le plan de forge ; butin Forever neuf (masses).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Crimson_Hammersmith.jpg?91cf00"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10997,
+    "fr": "Maître canonnier Willey",
+    "en": "Cannon Master Willey",
+    "wing": "Cour du Bastion",
+    "real": true,
+    "optional": false,
+    "access": "Avec ses fusiliers ; position classic à confirmer.",
+    "loot": [
+     {
+      "item": 22406,
+      "name": "Redemption",
+      "name_fr": "[Redemption]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 61,
+      "chance": 17.33,
+      "stats": "+12 Esp, soins +131 / dégâts +43, 12 mp5",
+      "score": 43.0,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 22403,
+      "name": "Nacreous Shell Necklace",
+      "name_fr": "[Nacreous Shell Necklace]",
+      "slot": "Cou",
+      "ilvl": 61,
+      "chance": 17.58,
+      "stats": "+8 Int, +7 End, +9 PS, +1.0% toucher",
+      "score": 24.2,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 13382,
+      "name": "Cannonball Runner",
+      "name_fr": "[Cannonball Runner]",
+      "slot": "Bijou",
+      "ilvl": 61,
+      "chance": 19.4,
+      "stats": "+0.5% toucher",
+      "score": 6.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Cannon_Master_Willey.jpg?b8b3d6"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10811,
+    "fr": "Archiviste Galford",
+    "en": "Archivist Galford",
+    "wing": "Bastion écarlate (archives)",
+    "real": true,
+    "optional": false,
+    "access": "Salle des archives du Bastion.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Archivist_Galford.jpg?e49d24"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10812,
+    "fr": "Grand croisé Dathrohan",
+    "en": "Grand Crusader Dathrohan",
+    "wing": "Bastion écarlate (salle du Grand croisé)",
+    "real": true,
+    "optional": false,
+    "access": "Se transforme en Balnazzar. Dernier boss côté vivant (3 Réaux).",
+    "loot": [
+     {
+      "item": 13360,
+      "name": "Gift of the Elven Magi",
+      "name_fr": "[Gift of the Elven Magi]",
+      "slot": "Main droite (dague)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+10 Int, +6 End, +7 Esp, soins +135 / dégâts +45",
+      "score": 49.0,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 18720,
+      "name": "Shroud of the Nathrezim",
+      "name_fr": "[Shroud of the Nathrezim]",
+      "slot": "Épaules (tissu)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+16 Int, +8 Esp, +7 PS, +1.0% crit",
+      "score": 25.4
+     },
+     {
+      "item": 13369,
+      "name": "Fire Striders",
+      "name_fr": "[Fire Striders]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+5 Esp, +29 Feu",
+      "score": 23.2
+     },
+     {
+      "item": 12103,
+      "name": "Star of Mystaria",
+      "name_fr": "[Star of Mystaria]",
+      "slot": "Cou",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+7 Int, +7 End, +7 Esp, +1.3% toucher",
+      "score": 18.4,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     },
+     {
+      "item": 22334,
+      "name": "Band of Mending",
+      "name_fr": "[Band of Mending]",
+      "slot": "Doigt",
+      "ilvl": 62,
+      "chance": 1.99,
+      "stats": "+7 Int, +7 End, +6 Esp, soins +31 / dégâts +10",
+      "score": 12.8,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Saidan_Dathrohan_comic.jpg?2ca188"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 16101,
+    "fr": "Jarien",
+    "en": "Jarien",
+    "wing": "Salle du Grand croisé",
+    "real": false,
+    "optional": true,
+    "access": "Invoqué avec Sothos (Brasero d'appel, T0.5). Coffre « Sothos and Jarien's Heirlooms ».",
+    "loot": [
+     {
+      "item": 22329,
+      "name": "Scepter of Interminable Focus",
+      "name_fr": "[Scepter of Interminable Focus]",
+      "slot": "Main gauche (tenu)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+8 Int, +8 Esp, +0.5% toucher, +1.0% crit",
+      "score": 21.2
+     },
+     {
+      "item": 22301,
+      "name": "Ironweave Robe",
+      "name_fr": "[Ironweave Robe]",
+      "slot": "Torse (tissu)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+15 Int, +24 End, pénétration 3, set « Ironweave Battlesuit »",
+      "score": 6.0,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Jarien.jpg?148e42"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18745,
+    "name": "Sacred Cloth Leggings",
+    "name_fr": "[Sacred Cloth Leggings]",
+    "slot": "Jambes (tissu)",
+    "ilvl": 57,
+    "chance": null,
+    "stats": "+19 Int, +12 End, +12 Esp, +14 PS, LqE",
+    "score": 21.6
+   },
+   {
+    "item": 16685,
+    "name": "Magister's Belt",
+    "name_fr": "Ceinture de magistère",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+21 Int, +6 End, +7 PS, pénétration 1, set « Magister's Regalia », LqE",
+    "score": 15.4
+   },
+   {
+    "item": 16702,
+    "name": "Dreadmist Belt",
+    "name_fr": "Ceinture de Brume-funeste",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+14 Int, +10 End, +9 Esp, +9 PS, pénétration 1, set « Dreadmist Raiment », LqE",
+    "score": 14.6
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 13217,
+    "name": "Band of the Penitent",
+    "name_fr": "[Band of the Penitent]",
+    "slot": "Doigt",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+1.0% crit",
+    "score": 12.0,
+    "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher",
+    "quest": "Houses of the Holy"
+   },
+   {
+    "item": 17045,
+    "name": "Blood of the Martyr",
+    "name_fr": "[Blood of the Martyr]",
+    "slot": "Doigt",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+10 Int, +10 End, +12 PS",
+    "score": 16.0,
+    "quest": "Aurius' Reckoning"
+   }
+  ]
+ },
+ "strat_undead": {
+  "name_fr": "Stratholme – côté mort-vivant (Entrée de service)",
+  "name_en": "Stratholme – Service Entrance (Undead)",
+  "level": "58-60",
+  "layout": "Entrée de service (portail est). Selon JudgeHype, la Clé de la ville (Magistrat Barthilas) sert à l'entrée de service côté mort-vivant. Le Gantelet : Barthilas au début, Échine-de-pierre (rare). Trois ziggourats (ordre libre) : Nerub'enkan, Baronne Anastari, Maleki le Blafard ; tuer les acolytes et le boss de chaque ziggourat ouvre la Place de l'abattoir. Place de l'abattoir : Ramstein Grandgosier, puis vagues d'abominations et Gardes noirs. Abattoir : Baron Rivendare (dernier boss). Fabricant d'épées de la Garde noire : invoqué en pillant le plan de forge (optionnel). Route mage : Barthilas -> Anastari -> Nerub'enkan -> Maleki -> Ramstein -> Rivendare.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-Stratholme1.jpg?46c8c8",
+   "https://warcraft.wiki.gg/images/Stratholme_bosses.jpg?923abd"
+  ],
+  "bosses": [
+   {
+    "npc": 10435,
+    "fr": "Magistrat Barthilas",
+    "en": "Magistrate Barthilas",
+    "wing": "Le Gantelet",
+    "real": true,
+    "optional": false,
+    "access": "Au début du côté mort-vivant. Donne la Clé de la ville.",
+    "loot": [
+     {
+      "item": 18727,
+      "name": "Crimson Felt Hat",
+      "name_fr": "[Crimson Felt Hat]",
+      "slot": "Tête (tissu)",
+      "ilvl": 59,
+      "chance": 14.72,
+      "stats": "+10 Int, +8 End, +10 Esp, +30 PS",
+      "score": 34.0,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 12382,
+      "name": "Key to the City",
+      "name_fr": "Clé de la ville",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 90.84,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Barthilas_small.jpg?a5ebdc"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10809,
+    "fr": "Echine-de-pierre",
+    "en": "Stonespine",
+    "wing": "Le Gantelet",
+    "real": false,
+    "optional": true,
+    "access": "Rare.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Stonespine.jpg?600ea1"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10437,
+    "fr": "Nerub'enkan",
+    "en": "Nerub'enkan",
+    "wing": "Ziggourat",
+    "real": true,
+    "optional": false,
+    "access": "Une des trois ziggourats.",
+    "loot": [
+     {
+      "item": 18740,
+      "name": "Thuzadin Sash",
+      "name_fr": "[Thuzadin Sash]",
+      "slot": "Taille (tissu)",
+      "ilvl": 61,
+      "chance": 17.31,
+      "stats": "+12 Int, +11 End, +11 Esp, +12 PS",
+      "score": 16.8
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Nerub%27enkan.jpg?cb9a5c"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10436,
+    "fr": "Baronne Anastari",
+    "en": "Baroness Anastari",
+    "wing": "Ziggourat",
+    "real": true,
+    "optional": false,
+    "access": "Une des trois ziggourats.",
+    "loot": [
+     {
+      "item": 13535,
+      "name": "Coldtouch Phantom Wraps",
+      "name_fr": "[Coldtouch Phantom Wraps]",
+      "slot": "Torse (tissu)",
+      "ilvl": 60,
+      "chance": 10.22,
+      "stats": "+20 Givre, +1.0% toucher",
+      "score": 19.0,
+      "note": "Givre uniquement"
+     },
+     {
+      "item": 18730,
+      "name": "Shadowy Laced Handwraps",
+      "name_fr": "[Shadowy Laced Handwraps]",
+      "slot": "Mains (tissu)",
+      "ilvl": 60,
+      "chance": 17.48,
+      "stats": "+15 Int, +11 PS, 3 mp5",
+      "score": 17.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Baroness_Anastari.jpg?b89043"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10438,
+    "fr": "Maleki le Blafard",
+    "en": "Maleki the Pallid",
+    "wing": "Ziggourat",
+    "real": true,
+    "optional": false,
+    "access": "Une des trois ziggourats.",
+    "loot": [
+     {
+      "item": 13524,
+      "name": "Skull of Burning Shadows",
+      "name_fr": "[Skull of Burning Shadows]",
+      "slot": "Main gauche (tenu)",
+      "ilvl": 62,
+      "chance": 17.63,
+      "stats": "+1.0% toucher",
+      "score": 12.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Maleki_the_Pallid.jpg?299539"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10439,
+    "fr": "Ramstein Grandgosier",
+    "en": "Ramstein the Gorger",
+    "wing": "Place de l'abattoir",
+    "real": true,
+    "optional": false,
+    "access": "La porte s'ouvre après les trois ziggourats.",
+    "loot": [
+     {
+      "item": 13374,
+      "name": "Soulstealer Mantle",
+      "name_fr": "[Soulstealer Mantle]",
+      "slot": "Épaules (tissu)",
+      "ilvl": 60,
+      "chance": 10.54,
+      "stats": "+22 Int, +1.0% toucher",
+      "score": 20.8
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Ramstein_the_Gorger.jpg?2cc866"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11121,
+    "fr": "Fabricant d'épées de la Garde noire",
+    "en": "Black Guard Swordsmith",
+    "wing": "Place de l'abattoir",
+    "real": false,
+    "optional": true,
+    "access": "Invoqué en pillant le plan de forge ; butin Forever neuf (pas pour mage).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Black_Guard_Swordsmith.jpg?7d4a3f"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 10440,
+    "fr": "Baron Rivendare",
+    "en": "Baron Rivendare",
+    "wing": "Abattoir",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux), après les abominations et les Gardes noirs.",
+    "loot": [
+     {
+      "item": 16687,
+      "name": "Magister's Leggings",
+      "name_fr": "Jambières de magistère",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 9.41,
+      "stats": "+15 Int, +12 End, +21 Esp, +7 PS, +0.9% toucher, set « Magister's Regalia »",
+      "score": 23.8,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 22412,
+      "name": "Thuzadin Mantle",
+      "name_fr": "[Thuzadin Mantle]",
+      "slot": "Épaules (tissu)",
+      "ilvl": 63,
+      "chance": 18.2,
+      "stats": "+18 Int, +11 End, +15 PS",
+      "score": 22.2
+     },
+     {
+      "item": 16699,
+      "name": "Dreadmist Leggings",
+      "name_fr": "Jambières de Brume-funeste",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 9.79,
+      "stats": "+14 Int, +15 End, +21 Esp, +12 PS, set « Dreadmist Raiment »",
+      "score": 17.6
+     },
+     {
+      "item": 13346,
+      "name": "Robes of the Exalted",
+      "name_fr": "[Robes of the Exalted]",
+      "slot": "Torse (tissu)",
+      "ilvl": 63,
+      "chance": 13.8,
+      "stats": "+8 Int, +25 Esp, soins +40 / dégâts +13",
+      "score": 16.2,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     },
+     {
+      "item": 13345,
+      "name": "Seal of Rivendare",
+      "name_fr": "[Seal of Rivendare]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 14.82,
+      "stats": "+17 Int, +8 PS",
+      "score": 14.8
+     },
+     {
+      "item": 16694,
+      "name": "Devout Skirt",
+      "name_fr": "Pantalon de dévot",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 9.44,
+      "stats": "+15 Int, +12 End, +23 Esp, soins +24 / dégâts +8, set « Vestments of the Devout »",
+      "score": 14.0,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Baron_Rivendare_TCG.jpg?49fb98"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18745,
+    "name": "Sacred Cloth Leggings",
+    "name_fr": "[Sacred Cloth Leggings]",
+    "slot": "Jambes (tissu)",
+    "ilvl": 57,
+    "chance": null,
+    "stats": "+19 Int, +12 End, +12 Esp, +14 PS, LqE",
+    "score": 21.6
+   },
+   {
+    "item": 16685,
+    "name": "Magister's Belt",
+    "name_fr": "Ceinture de magistère",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+21 Int, +6 End, +7 PS, pénétration 1, set « Magister's Regalia », LqE",
+    "score": 15.4
+   },
+   {
+    "item": 16702,
+    "name": "Dreadmist Belt",
+    "name_fr": "Ceinture de Brume-funeste",
+    "slot": "Taille (tissu)",
+    "ilvl": 58,
+    "chance": null,
+    "stats": "+14 Int, +10 End, +9 Esp, +9 PS, pénétration 1, set « Dreadmist Raiment », LqE",
+    "score": 14.6
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 13217,
+    "name": "Band of the Penitent",
+    "name_fr": "[Band of the Penitent]",
+    "slot": "Doigt",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+1.0% crit",
+    "score": 12.0,
+    "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher",
+    "quest": "Houses of the Holy"
+   },
+   {
+    "item": 17045,
+    "name": "Blood of the Martyr",
+    "name_fr": "[Blood of the Martyr]",
+    "slot": "Doigt",
+    "ilvl": 61,
+    "chance": null,
+    "stats": "+10 Int, +10 End, +12 PS",
+    "score": 16.0,
+    "quest": "Aurius' Reckoning"
+   }
+  ]
+ },
+ "dm_east": {
+  "name_fr": "Hache-Tripes Est",
+  "name_en": "Dire Maul East (Warpwood Quarter)",
+  "level": "56-60",
+  "layout": "Hache-Tripes (Féralas). Entrée principale de l'aile Est (quartier de Crochebois) ; la porte arrière (pavillon de Lariss) s'ouvre avec la Clé en croissant. Pusillin au début : lui parler, le suivre à ses arrêts, le tuer -> Clé en croissant (ouvre les ailes Nord et Ouest). Ensuite : Lethtendris (avec Pimgib) dans une salle à l'étage, Hydrogénos dans le bassin, Zevrim Thornhoof dans la fosse rituelle, Vieil Ecorcefer (ouvre la porte vers Alzzin), Alzzin le Modeleur au Sanctuaire d'Eldretharr (dernier boss). Isalien s'invoque à l'emplacement d'Alzzin (T0.5). Route mage : Pusillin (clé + Obsidian Bauble) -> Hydrogénos -> Alzzin.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul5.jpg?a48027",
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul6.jpg?cb1da8",
+   "https://warcraft.wiki.gg/images/Dire_Maul_bosses.jpg?fd269a"
+  ],
+  "bosses": [
+   {
+    "npc": 14354,
+    "fr": "Pusillin",
+    "en": "Pusillin",
+    "wing": "Entrée / poursuite",
+    "real": true,
+    "optional": false,
+    "access": "Poursuite dans l'aile ; donne la Clé en croissant (74 %).",
+    "loot": [
+     {
+      "item": 18316,
+      "name": "Obsidian Bauble",
+      "name_fr": "[Obsidian Bauble]",
+      "slot": "Main gauche (tenu)",
+      "ilvl": 58,
+      "chance": 20.99,
+      "stats": "+9 Int, +15 PS, +0.5% crit",
+      "score": 24.6,
+      "note": "déjà possédé"
+     },
+     {
+      "item": 18249,
+      "name": "Crescent Key",
+      "name_fr": "Clé en croissant",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 74.14,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Pusillin.jpg?c11067"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14327,
+    "fr": "Lethtendris",
+    "en": "Lethtendris",
+    "wing": "Salle à l'étage",
+    "real": true,
+    "optional": false,
+    "access": "Avec son familier Pimgib.",
+    "loot": [
+     {
+      "item": 18311,
+      "name": "Quel'dorai Channeling Rod",
+      "name_fr": "[Quel'dorai Channeling Rod]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 58,
+      "chance": 24.65,
+      "stats": "+18 Int, +8 End, +8 Esp, soins +124 / dégâts +41, 8 mp5",
+      "score": 48.2,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Statue_NPC_Lethtendris_Pose.png?49afbb"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14349,
+    "fr": "Pimgib",
+    "en": "Pimgib",
+    "wing": "Salle à l'étage",
+    "real": false,
+    "optional": true,
+    "access": "Familier de Lethtendris (butin démoniste).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Pimgib.jpg?45b0ce"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 13280,
+    "fr": "Hydrogénos",
+    "en": "Hydrospawn",
+    "wing": "Bassin",
+    "real": true,
+    "optional": false,
+    "access": "Élémentaire d'eau du bassin.",
+    "loot": [
+     {
+      "item": 18317,
+      "name": "Tempest Talisman",
+      "name_fr": "[Tempest Talisman]",
+      "slot": "Cou",
+      "ilvl": 58,
+      "chance": 17.2,
+      "stats": "+6 Int, +6 Esp, soins +7 / dégâts +2, +1.0% crit",
+      "score": 16.4,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Hydrospawn.jpg?df9a93"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11490,
+    "fr": "Zevrim Thornhoof",
+    "en": "Zevrim Thornhoof",
+    "wing": "Fosse rituelle",
+    "real": true,
+    "optional": false,
+    "access": "Dans la fosse des satyres.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Zevrim_Thornhoof.jpg?d88323"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11491,
+    "fr": "Vieil Ecorcefer",
+    "en": "Old Ironbark",
+    "wing": "Porte d'Alzzin",
+    "real": false,
+    "optional": false,
+    "access": "Ouvre la porte vers Alzzin (pas dans le Dungeon Journal).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Old_Ironbark.jpg?9fcc88"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11492,
+    "fr": "Alzzin le Modeleur",
+    "en": "Alzzin the Wildshaper",
+    "wing": "Sanctuaire d'Eldretharr",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux).",
+    "loot": [
+     {
+      "item": 18314,
+      "name": "Ring of Demonic Guile",
+      "name_fr": "[Ring of Demonic Guile]",
+      "slot": "Doigt",
+      "ilvl": 59,
+      "chance": 17.87,
+      "stats": "+10 Int, +1.0% toucher, 4 mp5",
+      "score": 16.0
+     },
+     {
+      "item": 18327,
+      "name": "Whipvine Cord",
+      "name_fr": "[Whipvine Cord]",
+      "slot": "Taille (tissu)",
+      "ilvl": 59,
+      "chance": 16.97,
+      "stats": "+9 Int, soins +29 / dégâts +10, 6 mp5",
+      "score": 13.6,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Alzzin_the_Wildshaper.jpg?61abf4"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 16097,
+    "fr": "Isalien",
+    "en": "Isalien",
+    "wing": "Sanctuaire d'Eldretharr",
+    "real": true,
+    "optional": true,
+    "access": "Invoquée avec le Brasero d'appel (T0.5) après Alzzin.",
+    "loot": [
+     {
+      "item": 22304,
+      "name": "Ironweave Gloves",
+      "name_fr": "[Ironweave Gloves]",
+      "slot": "Mains (tissu)",
+      "ilvl": 61,
+      "chance": 19.0,
+      "stats": "+11 Int, +17 End, pénétration 3, set « Ironweave Battlesuit »",
+      "score": 4.4,
+      "note": "Ironweave (Forever) : peu ou pas de PS sur la pièce ; le bonus 5 pièces donne +23 PS"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Isalien.jpg?8d352c"
+    ],
+    "reals": 1,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18496,
+    "name": "Heliotrope Cloak",
+    "name_fr": "[Heliotrope Cloak]",
+    "slot": "Dos",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +1.0% crit",
+    "score": 16.0
+   },
+   {
+    "item": 18497,
+    "name": "Sublime Wristguards",
+    "name_fr": "[Sublime Wristguards]",
+    "slot": "Poignets (tissu)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +6 End, +6 Esp, +12 PS",
+    "score": 16.0
+   },
+   {
+    "item": 18338,
+    "name": "Wand of Arcane Potency",
+    "name_fr": "[Wand of Arcane Potency]",
+    "slot": "À distance (baguette)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+16 Arcanes, LqE",
+    "score": 12.8
+   },
+   {
+    "item": 18333,
+    "name": "Libram of Focus",
+    "name_fr": "Libram de focalisation",
+    "slot": "?",
+    "ilvl": 50,
+    "chance": null,
+    "stats": "",
+    "score": 0.0,
+    "note": "Libram BoE : butin aléatoire des monstres de Hache-Tripes (classic) ; à rendre à l'Athenaeum (Hache-Tripes Ouest) pour l'Arcanum de focalisation (+8 PS tête/jambes). Source Forever non confirmée."
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 270127,
+    "name": "Incanter's Pantaloons",
+    "name_fr": "[Incanter's Pantaloons]",
+    "slot": "Jambes (tissu)",
+    "ilvl": 57,
+    "chance": null,
+    "stats": "+13 Int, +14 PS, 5 mp5",
+    "score": 19.2,
+    "quest": "Pusillin and the Elder Azj'Tordin"
+   },
+   {
+    "item": 18491,
+    "name": "Lorespinner",
+    "name_fr": "[Lorespinner]",
+    "slot": "Main droite (dague)",
+    "ilvl": 57,
+    "chance": null,
+    "stats": "+6 Int, +5 End, +5 Esp, soins +124 / dégâts +41, 3 mp5",
+    "score": 43.4,
+    "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage",
+    "quest": "Lethtendris's Web"
+   }
+  ]
+ },
+ "dm_west": {
+  "name_fr": "Hache-Tripes Ouest",
+  "name_en": "Dire Maul West (Capital Gardens)",
+  "level": "56-60",
+  "layout": "Aile Ouest (Jardins de la capitale). Clé en croissant pour les portes intérieures. Tendris Crochebois garde l'entrée des Jardins. Cinq pylônes à désactiver (tuer leurs gardiens) pour faire tomber le champ de force d'Immol'thar. Cour des Bien-nés : Illyanna Ravenoak, Magistère Kalendris, Tsu'zee (rare). Prison d'Immol'thar au centre, puis Prince Tortheldrin dans l'Athenaeum (dernier boss). La bibliothèque (Athenaeum) est où l'on rend les librams (Libram de focalisation -> Arcanum de focalisation). Seigneur Hel'nurath : quête démoniste (Destrier de l'effroi). Route mage : Tendris -> Kalendris -> pylônes -> Immol'thar -> Tortheldrin.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul2.jpg?2cda6f",
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul3.jpg?2b5287",
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul4.jpg?d4c8f7"
+  ],
+  "bosses": [
+   {
+    "npc": 11489,
+    "fr": "Tendris Crochebois",
+    "en": "Tendris Warpwood",
+    "wing": "Jardins de la capitale",
+    "real": true,
+    "optional": false,
+    "access": "À l'entrée de l'aile.",
+    "loot": [
+     {
+      "item": 18353,
+      "name": "Stoneflower Staff",
+      "name_fr": "[Stoneflower Staff]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 61,
+      "chance": 22.99,
+      "stats": "+24 Int, +70 PS, +1.0% crit",
+      "score": 91.6
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Tendris_Warpwood.jpg?d25787"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11487,
+    "fr": "Magistère Kalendris",
+    "en": "Magister Kalendris",
+    "wing": "Cour des Bien-nés",
+    "real": true,
+    "optional": false,
+    "access": "Dans la Cour.",
+    "loot": [
+     {
+      "item": 18350,
+      "name": "Amplifying Cloak",
+      "name_fr": "[Amplifying Cloak]",
+      "slot": "Dos",
+      "ilvl": 61,
+      "chance": 18.46,
+      "stats": "+14 Esp, +15 PS",
+      "score": 15.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Magister_Kalendris.jpg?29a922"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11488,
+    "fr": "Illyanna Ravenoak",
+    "en": "Illyanna Ravenoak",
+    "wing": "Cour des Bien-nés",
+    "real": true,
+    "optional": false,
+    "access": "Avec son familier Ferra.",
+    "loot": [
+     {
+      "item": 18386,
+      "name": "Padre's Trousers",
+      "name_fr": "[Padre's Trousers]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 19.78,
+      "stats": "+20 Int, soins +37 / dégâts +12, 7 mp5",
+      "score": 20.0,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Illyanna_Ravenoak.jpg?658750"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11467,
+    "fr": "Tsu'zee",
+    "en": "Tsu'zee",
+    "wing": "Cour des Bien-nés",
+    "real": false,
+    "optional": true,
+    "access": "Rare, furtive.",
+    "loot": [
+     {
+      "item": 18346,
+      "name": "Threadbare Trousers",
+      "name_fr": "[Threadbare Trousers]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 60,
+      "chance": 38.43,
+      "stats": "+18 End, +23 PS",
+      "score": 23.0
+     },
+     {
+      "item": 18387,
+      "name": "Brightspark Gloves",
+      "name_fr": "[Brightspark Gloves]",
+      "slot": "Mains (tissu)",
+      "ilvl": 60,
+      "chance": 22.69,
+      "stats": "+16 Int, +9 End, +1.0% crit",
+      "score": 18.4
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Tsu%27zee.jpg?79f2ae"
+    ],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11496,
+    "fr": "Immol'thar",
+    "en": "Immol'thar",
+    "wing": "Prison centrale",
+    "real": true,
+    "optional": false,
+    "access": "Après la désactivation des 5 pylônes.",
+    "loot": [
+     {
+      "item": 18385,
+      "name": "Robe of Everlasting Night",
+      "name_fr": "[Robe of Everlasting Night]",
+      "slot": "Torse (tissu)",
+      "ilvl": 62,
+      "chance": 17.59,
+      "stats": "+13 Int, +11 End, +5 Esp, +27 PS",
+      "score": 32.2
+     },
+     {
+      "item": 18389,
+      "name": "Cloak of the Cosmos",
+      "name_fr": "[Cloak of the Cosmos]",
+      "slot": "Dos",
+      "ilvl": 62,
+      "chance": 19.42,
+      "stats": "+14 Int, +7 End, soins +20 / dégâts +7",
+      "score": 12.6,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Immol%27thar.png?776d7e"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11486,
+    "fr": "Prince Tortheldrin",
+    "en": "Prince Tortheldrin",
+    "wing": "Athenaeum",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux).",
+    "loot": [
+     {
+      "item": 18396,
+      "name": "Mind Carver",
+      "name_fr": "[Mind Carver]",
+      "slot": "Main droite (épée)",
+      "ilvl": 62,
+      "chance": 19.82,
+      "stats": "+72 PS",
+      "score": 72.0
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Tortheldrin.jpg?54a93f"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14506,
+    "fr": "Seigneur Hel'nurath",
+    "en": "Lord Hel'nurath",
+    "wing": "Aile Ouest",
+    "real": false,
+    "optional": true,
+    "access": "Quête démoniste ; invocation.",
+    "loot": [
+     {
+      "item": 18757,
+      "name": "Diabolic Mantle",
+      "name_fr": "[Diabolic Mantle]",
+      "slot": "Épaules (tissu)",
+      "ilvl": 62,
+      "chance": 26.0,
+      "stats": "+16 End, +17 Feu, 5 mp5",
+      "score": 13.6
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Lord_Hel%27nurath_Broken_Shore.jpg?9bec32"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18496,
+    "name": "Heliotrope Cloak",
+    "name_fr": "[Heliotrope Cloak]",
+    "slot": "Dos",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +1.0% crit",
+    "score": 16.0
+   },
+   {
+    "item": 18497,
+    "name": "Sublime Wristguards",
+    "name_fr": "[Sublime Wristguards]",
+    "slot": "Poignets (tissu)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +6 End, +6 Esp, +12 PS",
+    "score": 16.0
+   },
+   {
+    "item": 18338,
+    "name": "Wand of Arcane Potency",
+    "name_fr": "[Wand of Arcane Potency]",
+    "slot": "À distance (baguette)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+16 Arcanes, LqE",
+    "score": 12.8
+   },
+   {
+    "item": 18333,
+    "name": "Libram of Focus",
+    "name_fr": "Libram de focalisation",
+    "slot": "?",
+    "ilvl": 50,
+    "chance": null,
+    "stats": "",
+    "score": 0.0,
+    "note": "Libram BoE : butin aléatoire des monstres de Hache-Tripes (classic) ; à rendre à l'Athenaeum (Hache-Tripes Ouest) pour l'Arcanum de focalisation (+8 PS tête/jambes). Source Forever non confirmée."
+   }
+  ],
+  "quest_loot": []
+ },
+ "dm_north": {
+  "name_fr": "Hache-Tripes Nord",
+  "name_en": "Dire Maul North (Gordok Commons)",
+  "level": "56-60",
+  "layout": "Aile Nord (Communs des Gordok), porte ouverte par la Clé en croissant. Ordre : Garde Mol'dar -> Kreeg le Marteleur (ivrogne ; vendeur si on le laisse en vie) -> Garde Fengus -> Garde Slip'kik -> Capitaine Kromcrush -> Roi Gordok + Cho'Rush l'Observateur. « Tribut » : ne tuer QUE le roi et Cho'Rush (ne pas tuer les gardes ni Kreeg, utiliser les pièges/« Gordok Ogre Suit ») -> Mizzle l'Ingénieux ouvre le coffre de tribut (meilleur butin : Rod of the Ogre Magi, Oddly Magical Belt, Heliotrope Cloak, Sublime Wristguards…). Chaque garde tué réduit le tribut. Route mage : faire le tribut.",
+  "maps": [
+   "https://warcraft.wiki.gg/images/WorldMap-DireMaul1.jpg?77cf26"
+  ],
+  "bosses": [
+   {
+    "npc": 14326,
+    "fr": "Garde Mol'dar",
+    "en": "Guard Mol'dar",
+    "wing": "Communs des Gordok",
+    "real": true,
+    "optional": true,
+    "access": "Premier garde ; à éviter pour le tribut.",
+    "loot": [
+     {
+      "item": 18268,
+      "name": "Gordok Inner Door Key",
+      "name_fr": "Clé de la porte intérieure des Gordok",
+      "slot": "?",
+      "ilvl": 1,
+      "chance": 11.71,
+      "stats": "",
+      "score": 0.0,
+      "note": "objet de quête / clé"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Guard_Mol%27dar.jpg?d3010e"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14322,
+    "fr": "Kreeg le Marteleur",
+    "en": "Stomper Kreeg",
+    "wing": "Communs des Gordok",
+    "real": true,
+    "optional": true,
+    "access": "Ivrogne ; à épargner pour le tribut.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Stomper_Kreeg.jpg?c683b2"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14321,
+    "fr": "Garde Fengus",
+    "en": "Guard Fengus",
+    "wing": "Communs des Gordok",
+    "real": true,
+    "optional": true,
+    "access": "À éviter pour le tribut.",
+    "loot": [
+     {
+      "item": 18450,
+      "name": "Robe of Combustion",
+      "name_fr": "[Robe of Combustion]",
+      "slot": "Torse (tissu)",
+      "ilvl": 60,
+      "chance": null,
+      "stats": "+17 Int, +26 Feu",
+      "score": 27.6
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Guard_Fengus.jpg?38dcf1"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14323,
+    "fr": "Garde Slip'kik",
+    "en": "Guard Slip'kik",
+    "wing": "Communs des Gordok",
+    "real": true,
+    "optional": true,
+    "access": "Se contourne avec le piège de glace (tribut).",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Guard_Slip%27kik.jpg?79984d"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14325,
+    "fr": "Capitaine Kromcrush",
+    "en": "Captain Kromcrush",
+    "wing": "Communs des Gordok",
+    "real": true,
+    "optional": true,
+    "access": "Se contourne avec le costume d'ogre (tribut).",
+    "loot": [
+     {
+      "item": 18507,
+      "name": "Boots of the Full Moon",
+      "name_fr": "[Boots of the Full Moon]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 62,
+      "chance": 22.19,
+      "stats": "+12 Int, +12 End, +11 Esp, soins +26 / dégâts +9",
+      "score": 13.8,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Captain_Kromcrush.jpg?fd53ab"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14324,
+    "fr": "Cho'Rush l'Observateur",
+    "en": "Cho'Rush the Observer",
+    "wing": "Salle du trône",
+    "real": true,
+    "optional": false,
+    "access": "Avec le Roi Gordok.",
+    "loot": [],
+    "img": [
+     "https://warcraft.wiki.gg/images/Cho%27Rush_the_Observer.jpg?49410c"
+    ],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 11501,
+    "fr": "Roi Gordok",
+    "en": "King Gordok",
+    "wing": "Salle du trône",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux).",
+    "loot": [
+     {
+      "item": 18526,
+      "name": "Crown of the Ogre King",
+      "name_fr": "[Crown of the Ogre King]",
+      "slot": "Tête (tissu)",
+      "ilvl": 63,
+      "chance": 22.07,
+      "stats": "+16 Int, +12 End, +11 Esp, +1.0% crit, pénétration 4",
+      "score": 18.4
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/King_Gordok.jpg?32138a"
+    ],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   },
+   {
+    "npc": 14353,
+    "fr": "Mizzle l'Ingénieux",
+    "en": "Mizzle the Crafty",
+    "wing": "Salle du trône",
+    "real": false,
+    "optional": false,
+    "access": "PNJ, apparaît après Gordok et donne le coffre de tribut (butin listé ici).",
+    "loot": [
+     {
+      "item": 18534,
+      "name": "Rod of the Ogre Magi",
+      "name_fr": "[Rod of the Ogre Magi]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 63,
+      "chance": null,
+      "stats": "+20 Int, +14 End, +11 Esp, +72 PS, +1.0% crit",
+      "score": 92.0
+     },
+     {
+      "item": 18475,
+      "name": "Oddly Magical Belt",
+      "name_fr": "[Oddly Magical Belt]",
+      "slot": "Taille (tissu)",
+      "ilvl": 60,
+      "chance": null,
+      "stats": "+13 End, +16 PS",
+      "score": 16.0
+     },
+     {
+      "item": 18532,
+      "name": "Mindsurge Robe",
+      "name_fr": "[Mindsurge Robe]",
+      "slot": "Torse (tissu)",
+      "ilvl": 62,
+      "chance": null,
+      "stats": "+13 Int, +12 End, soins +20 / dégâts +7, 10 mp5",
+      "score": 12.2,
+      "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage"
+     }
+    ],
+    "img": [
+     "https://warcraft.wiki.gg/images/Mizzle_the_Crafty.jpg?751303"
+    ],
+    "reals": 0,
+    "real_certain": false,
+    "img_source": "warcraft.wiki.gg (image principale de la page du PNJ ; certaines sont des illustrations Hearthstone ou d'extensions ultérieures)"
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 18496,
+    "name": "Heliotrope Cloak",
+    "name_fr": "[Heliotrope Cloak]",
+    "slot": "Dos",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +1.0% crit",
+    "score": 16.0
+   },
+   {
+    "item": 18497,
+    "name": "Sublime Wristguards",
+    "name_fr": "[Sublime Wristguards]",
+    "slot": "Poignets (tissu)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+10 Int, +6 End, +6 Esp, +12 PS",
+    "score": 16.0
+   },
+   {
+    "item": 18338,
+    "name": "Wand of Arcane Potency",
+    "name_fr": "[Wand of Arcane Potency]",
+    "slot": "À distance (baguette)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+16 Arcanes, LqE",
+    "score": 12.8
+   },
+   {
+    "item": 18333,
+    "name": "Libram of Focus",
+    "name_fr": "Libram de focalisation",
+    "slot": "?",
+    "ilvl": 50,
+    "chance": null,
+    "stats": "",
+    "score": 0.0,
+    "note": "Libram BoE : butin aléatoire des monstres de Hache-Tripes (classic) ; à rendre à l'Athenaeum (Hache-Tripes Ouest) pour l'Arcanum de focalisation (+8 PS tête/jambes). Source Forever non confirmée."
+   }
+  ],
+  "quest_loot": []
+ },
+ "blackmaw": {
+  "name_fr": "Repaire des Noiregueules",
+  "name_en": "Blackmaw Hold",
+  "level": "55-60 (boss de fin niveau 57)",
+  "layout": "Entrée : tunnel furbolg d'Azshara (38.7, 33.4) ; le portail est sur la carte d'Hiverberceau (66.6, 84.4). Deux parties. 1) Bosquet noiregueule (extérieur, montures autorisées) : à l'est, chemin en spirale vers le Pic souillé -> Diablaan l'Enfermeur (puis rare Broie-du-noir possible). Retour, à l'est : grotte Grotte purulente -> Flétrigueule (rare Matriarche tissetunnel possible, furtive). Au sud-est : Fourré de Muflos -> Muflos l'Indompté (tuer d'abord les 4 Ritualistes legashi, -25 % de résistance chacun) ; rare Vagabond frôlelune au coin sud-est. Pont suspendu à l'est -> 2) Repaire (couloirs étroits, plusieurs niveaux). On peut sauter tout de suite du rebord (Chute lente !) pour atterrir près du Béhémoth et sauter presque tout le Repaire. Sinon : à gauche, pont en tronc, passage vers le sud -> clairière de l'Esprit délié (parler à l'Ancienne Claqueronces) -> vers l'est et le bas, mur à droite -> salle de l'Ancien chaman crin-de-sang -> sortie nord, Flagellant mangeur de chair (quête Feeding Time!) -> rampe (rare Gortek l'apprenti possible) -> à droite : Béhémoth noiregueule et Griffebert -> trou scintillant au sud -> bassin -> Varrox Mornesabot (dernier boss ; entrée du raid Barrow Deeps derrière lui). Un courant d'air ramène au Béhémoth. Route mage : Diablaan (Robes) -> [Broie-du-noir si présent] -> Flétrigueule -> pont -> Chute lente du rebord -> Béhémoth (Trousers) -> Varrox ; Esprit délié (Cowl) en remontant.",
+  "maps": [
+   "https://www.warcrafttavern.com/wp-content/uploads/2026/10/wow-forever-blackmaw-hold-tunnel-entrance-1024x576.webp"
+  ],
+  "bosses": [
+   {
+    "npc": 247206,
+    "fr": "Diablaan l'Enfermeur",
+    "en": "Impaan the Imprisoner",
+    "wing": "Bosquet – Pic souillé",
+    "real": true,
+    "optional": false,
+    "access": "Chemin en spirale à l'est juste après l'entrée. Invoque des diablotins.",
+    "loot": [
+     {
+      "item": 280057,
+      "name": "Robes of Dark Summons",
+      "name_fr": "[Robes of Dark Summons]",
+      "slot": "Torse (tissu)",
+      "ilvl": 59,
+      "chance": 31.96,
+      "stats": "+14 End, +21 PS, +1.8% toucher",
+      "score": 42.6,
+      "note": "déjà dans la liste cible"
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247412,
+    "fr": "Broie-du-noir",
+    "en": "Mopes",
+    "wing": "Bosquet – Pic souillé",
+    "real": false,
+    "optional": true,
+    "access": "Rare (diablotin) qui peut apparaître après Diablaan. Staff of Sorrow 60 %.",
+    "loot": [
+     {
+      "item": 280082,
+      "name": "Staff of Sorrow",
+      "name_fr": "[Staff of Sorrow]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 57,
+      "chance": 60.32,
+      "stats": "+15 Int, +21 Esp, +66 PS, +1.5% toucher",
+      "score": 90.0,
+      "note": "déjà dans la liste cible"
+     },
+     {
+      "item": 280081,
+      "name": "Sad-Sack Sandals",
+      "name_fr": "[Sad-Sack Sandals]",
+      "slot": "Pieds (tissu)",
+      "ilvl": 57,
+      "chance": 38.1,
+      "stats": "+13 End, +0.5% crit",
+      "score": 6.0,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247195,
+    "fr": "Flétrigueule",
+    "en": "Withermaw",
+    "wing": "Bosquet – Grotte purulente",
+    "real": true,
+    "optional": false,
+    "access": "Gros ours qui patrouille dans la grotte au nord du Bosquet.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": null,
+    "fr": "Matriarche tissetunnel",
+    "en": "Tunnelweb Matriarch",
+    "wing": "Bosquet – Grotte purulente",
+    "real": false,
+    "optional": true,
+    "access": "Rare furtive dans la grotte. ID PNJ non trouvé.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247198,
+    "fr": "Muflos l'Indompté",
+    "en": "Bonesnout the Unbroken",
+    "wing": "Bosquet – Fourré de Muflos",
+    "real": true,
+    "optional": false,
+    "access": "Tuer d'abord les 4 Ritualistes legashi (bouclier 100 %).",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": null,
+    "fr": "Vagabond frôlelune",
+    "en": "Moontouched Wanderer",
+    "wing": "Bosquet – Fourré de Muflos (coin SE)",
+    "real": false,
+    "optional": true,
+    "access": "Rare (chouettard). ID PNJ non trouvé.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": null,
+    "fr": "Sabella Sans-Regard",
+    "en": "Sabella No-Eyes",
+    "wing": "Inconnue",
+    "real": false,
+    "optional": true,
+    "access": "Rare citée seulement par l'infobulle de son butin (Truesight Rifle). ID et position non trouvés.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247231,
+    "fr": "Esprit délié",
+    "en": "Unbound Spirit",
+    "wing": "Repaire – clairière au sud",
+    "real": true,
+    "optional": false,
+    "access": "Parler à l'Ancienne Claqueronces, détruire 3 Totems profanes.",
+    "loot": [
+     {
+      "item": 280072,
+      "name": "Cowl of Dark Ambition",
+      "name_fr": "[Cowl of Dark Ambition]",
+      "slot": "Tête (tissu)",
+      "ilvl": 61,
+      "chance": 30.96,
+      "stats": "+16 Int, +18 End, +21 PS",
+      "score": 27.4,
+      "note": "déjà dans la liste cible"
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247209,
+    "fr": "Ancien chaman crin-de-sang",
+    "en": "Elder Shaman Bloodmane",
+    "wing": "Repaire – grande salle du bas",
+    "real": true,
+    "optional": false,
+    "access": "Tuer les Dévots autour avant de l'engager.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": null,
+    "fr": "Gortek l'apprenti",
+    "en": "Gortek the Apprentice",
+    "wing": "Repaire – rampe avant le Béhémoth",
+    "real": false,
+    "optional": true,
+    "access": "Rare (chaman wolvar). ID PNJ non trouvé.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247207,
+    "fr": "Béhémoth noiregueule",
+    "en": "Blackmaw Behemoth",
+    "wing": "Repaire – avant le trou vers Varrox",
+    "real": true,
+    "optional": false,
+    "access": "Combat double avec Griffebert (247996) : tuer Griffebert d'abord.",
+    "loot": [
+     {
+      "item": 280066,
+      "name": "Trousers of the Ebon Giant",
+      "name_fr": "[Trousers of the Ebon Giant]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 61,
+      "chance": 32.08,
+      "stats": "+20 End, +16 Esp, +21 PS",
+      "score": 21.0
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 247234,
+    "fr": "Varrox Mornesabot",
+    "en": "Varrox Bleakhoof",
+    "wing": "Repaire – bassin du fond",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux) ; derrière lui, entrée de Barrow Deeps.",
+    "loot": [],
+    "img": [],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": null
+   }
+  ],
+  "trash_loot": [
+   {
+    "item": 287034,
+    "name": "Grove Subjugator's Blade",
+    "name_fr": "[Grove Subjugator's Blade]",
+    "slot": "Une main (dague)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+6 End, +68 PS, +1.0% crit, LqE",
+    "score": 80.0
+   },
+   {
+    "item": 287035,
+    "name": "Demon Worshipper's Necklace",
+    "name_fr": "[Demon Worshipper's Necklace]",
+    "slot": "Cou",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+13 Int, +11 PS, LqE",
+    "score": 16.2
+   },
+   {
+    "item": 287036,
+    "name": "Satyr's Touch",
+    "name_fr": "[Satyr's Touch]",
+    "slot": "À distance (baguette)",
+    "ilvl": 59,
+    "chance": null,
+    "stats": "+9 End, +0.5% toucher, LqE",
+    "score": 6.0,
+    "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+   }
+  ],
+  "quest_loot": [
+   {
+    "item": 260214,
+    "name": "Staff of Wild Beasts",
+    "name_fr": "[Staff of Wild Beasts]",
+    "slot": "Deux mains (bâton)",
+    "ilvl": 60,
+    "chance": null,
+    "stats": "+19 Esp, +52 PS, +1.0% crit",
+    "score": 64.0,
+    "quest": "Claws That Rend, Tusks That Gore"
+   }
+  ]
+ },
+ "shapers_terrace": {
+  "name_fr": "Terrasse du Façonneur",
+  "name_en": "Shaper's Terrace",
+  "level": "58-60",
+  "layout": "Entrée : colline au-dessus du Refuge des Marshal, cratère d'Un'Goro (48.1, 6.1 selon Warcraft Tavern ; 56, 12 selon le wiki). Donjon ouvert en forme de cratère, montures autorisées, ordre libre. Il faut 15 cristaux de puissance de chaque couleur (rouge, bleu, vert, jaune) pour activer les 4 Panneaux d'archives, qui invoquent Braise, Serre-neigeuse, Vitrix et Fulguro ; ensuite le Panneau titan du Pilier d'assimilation (centre) invoque Nanaya (fin). Tour conseillé (sens horaire) : saut dans l'étang -> à gauche vers l'ouest -> montagne des élémentaires de feu : Panneau rouge -> Braise. Route pavée : Titanosaure. Au nord, cascades : grotte derrière la cascade gauche -> Panneau bleu -> Serre-neigeuse. Route vers l'est, chemin de terre : Tor'Rel et Izha'Rel ; porte dans la montagne -> Panneau vert -> Vitrix (très dur au début, on peut activer le panneau sans le tuer). Plus à l'est : passage vers le Pilier d'assimilation (ne pas l'activer tout de suite). Bord est : Matriarche navrecorne. Sud : Sabot-Tonnerre. Fosses de goudron (Cristal achromatique) -> au sud : Crête-venin, et juste derrière le Panneau jaune -> Fulguro. Retour au Pilier : 2 Gardiens de pierre, Panneau titan -> Nanaya. Pour un mage : Nanaya (bâton, jambes) et Titanosaure (ceinture) sont les cibles.",
+  "maps": [
+   "https://www.warcrafttavern.com/wp-content/uploads/2026/10/wow-forever-shapers-terrace-overhead-1024x576.webp",
+   "https://www.warcrafttavern.com/wp-content/uploads/2026/10/wow-forever-shapers-terrace-entrance-1024x576.webp",
+   "https://warcraft.wiki.gg/images/WorldMap-UnGoroCrater_c60.jpg?7aa095"
+  ],
+  "bosses": [
+   {
+    "npc": 261974,
+    "fr": "Braise",
+    "en": "Cinder",
+    "wing": "Ouest – montagne (Panneau rouge)",
+    "real": true,
+    "optional": false,
+    "access": "Invoqué avec 15 Cristaux de puissance rouges au Panneau d'archives rouge.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": null,
+    "fr": "Titanosaure",
+    "en": "Titanosaur",
+    "wing": "Route pavée centrale",
+    "real": true,
+    "optional": true,
+    "access": "Diablosaure patrouilleur ; nettoyer les packs autour (Peur). ID PNJ non trouvé.",
+    "loot": [
+     {
+      "item": 280011,
+      "name": "Deeproar Cord",
+      "name_fr": "[Deeproar Cord]",
+      "slot": "Taille (tissu)",
+      "ilvl": 63,
+      "chance": 51.02,
+      "stats": "+12 Int, +14 Esp, +1.0% crit",
+      "score": 16.8
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 262297,
+    "fr": "Serre-neigeuse",
+    "en": "Snowtalon",
+    "wing": "Nord – grotte derrière la cascade (Panneau bleu)",
+    "real": true,
+    "optional": false,
+    "access": "Invoqué avec 15 cristaux bleus. Nova de givre + Cône de froid.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261811,
+    "fr": "Tor'Rel",
+    "en": "Tor'Rel",
+    "wing": "Nord-est – chemin de terre",
+    "real": true,
+    "optional": true,
+    "access": "Paire avec Izha'Rel (ID non trouvé). Tuer Tor'Rel d'abord.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 272561,
+    "fr": "Vitrix",
+    "en": "Vitrix",
+    "wing": "Nord – grotte derrière la porte (Panneau vert)",
+    "real": true,
+    "optional": false,
+    "access": "Invoqué avec 15 cristaux verts. Très dangereux au lancement : activer le panneau suffit pour progresser. Butin = celui de Braise, Serre-neigeuse et Fulguro.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 262127,
+    "fr": "Matriarche navrecorne",
+    "en": "Direhorn Matriarch",
+    "wing": "Bord est",
+    "real": true,
+    "optional": true,
+    "access": "Ne pas se placer derrière (coup de queue).",
+    "loot": [
+     {
+      "item": 280045,
+      "name": "Regal Direhorn Drape",
+      "name_fr": "[Regal Direhorn Drape]",
+      "slot": "Dos",
+      "ilvl": 63,
+      "chance": 32.31,
+      "stats": "+11 End, +12 PS",
+      "score": 12.0
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261812,
+    "fr": "Sabot-Tonnerre",
+    "en": "Thunderhoof",
+    "wing": "Bord sud",
+    "real": true,
+    "optional": true,
+    "access": "Lézard-tonnerre ; interrompre les sorts de foudre.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261813,
+    "fr": "Crête-venin",
+    "en": "Venomridge",
+    "wing": "Sud – fosses de goudron",
+    "real": true,
+    "optional": true,
+    "access": "Poison de groupe (totem de purification utile).",
+    "loot": [
+     {
+      "item": 280015,
+      "name": "Venomvessel Ring",
+      "name_fr": "[Venomvessel Ring]",
+      "slot": "Doigt",
+      "ilvl": 63,
+      "chance": 33.88,
+      "stats": "+11 End, +9 Esp, +1.1% toucher",
+      "score": 13.2,
+      "note": "seulement toucher/crit « génériques » (Forever a unifié ces stats, cf. Neltharion's Tear) : utile pour le plafond de toucher"
+     }
+    ],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 262081,
+    "fr": "Fulguro",
+    "en": "Bolt",
+    "wing": "Sud – derrière Crête-venin (Panneau jaune)",
+    "real": true,
+    "optional": false,
+    "access": "Invoqué avec 15 cristaux jaunes. Chaîne d'éclairs : s'écarter.",
+    "loot": [],
+    "img": [],
+    "reals": 1,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261809,
+    "fr": "Nanaya",
+    "en": "Nanaya",
+    "wing": "Centre – Pilier d'assimilation",
+    "real": true,
+    "optional": false,
+    "access": "Dernier boss (3 Réaux) : Panneau titan après les 4 panneaux d'archives.",
+    "loot": [
+     {
+      "item": 280023,
+      "name": "Nanaya's Control Spire",
+      "name_fr": "[Nanaya's Control Spire]",
+      "slot": "Deux mains (bâton)",
+      "ilvl": 63,
+      "chance": 31.02,
+      "stats": "+19 Int, +72 PS, 7 mp5, pénétration 6",
+      "score": 79.6
+     },
+     {
+      "item": 280025,
+      "name": "Leggings of Curation",
+      "name_fr": "[Leggings of Curation]",
+      "slot": "Jambes (tissu)",
+      "ilvl": 63,
+      "chance": 31.45,
+      "stats": "+19 End, +22 PS, 7 mp5",
+      "score": 22.0
+     }
+    ],
+    "img": [],
+    "reals": 3,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261784,
+    "fr": "Stégodon à pointes",
+    "en": "Spiked Stegodon",
+    "wing": "Trash élite",
+    "real": false,
+    "optional": true,
+    "access": "Trash ; Time-Forgotten Bindings (maille).",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   },
+   {
+    "npc": 261993,
+    "fr": "Roi Op",
+    "en": "King Op",
+    "wing": "Inconnue",
+    "real": false,
+    "optional": true,
+    "access": "Élite rare (gorille) en base Forever, zone de la Terrasse ; aucune source sur sa position ni son butin.",
+    "loot": [],
+    "img": [],
+    "reals": 0,
+    "real_certain": true,
+    "img_source": null
+   }
+  ],
+  "trash_loot": [],
+  "quest_loot": [
+   {
+    "item": 279931,
+    "name": "Lost Researcher's Hood",
+    "name_fr": "[Lost Researcher's Hood]",
+    "slot": "Tête (tissu)",
+    "ilvl": 62,
+    "chance": null,
+    "stats": "+19 Int, +16 End, soins +29 / dégâts +10",
+    "score": 17.6,
+    "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage",
+    "quest": "Digestible Research"
+   },
+   {
+    "item": 279932,
+    "name": "Slime-Resistant Shroud",
+    "name_fr": "[Slime-Resistant Shroud]",
+    "slot": "Tête (tissu)",
+    "ilvl": 62,
+    "chance": null,
+    "stats": "+19 Int, +16 End, soins +29 / dégâts +10",
+    "score": 17.6,
+    "note": "objet de soigneur : seule la partie « dégâts » compte pour un mage",
+    "quest": "Essence of Seeping Slimes"
+   }
+  ]
+ }
+}

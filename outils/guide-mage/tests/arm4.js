@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1400,height:1000}});
+await p.goto('https://worldofwarcraft.blizzard.com/fr-fr/forever/eu/armory/character/tim-jedusor',{waitUntil:'domcontentloaded',timeout:60000});
+await p.waitForSelector('.CharacterProfile-item',{timeout:30000});await p.waitForTimeout(3000);
+const before=await p.evaluate(()=>document.body.innerText.length);
+const it=(await p.$$('.CharacterProfile-item'))[13];await it.hover();await p.waitForTimeout(2000);
+await p.screenshot({path:'/tmp/claude-0/s/233639358346/scratchpad/arm2/hov.png'});
+const after=await p.evaluate(()=>document.body.innerText);console.log(before,after.length);
+await it.click();await p.waitForTimeout(2000);await p.screenshot({path:'/tmp/claude-0/s/233639358346/scratchpad/arm2/clk.png'});
+const a2=await p.evaluate(()=>document.body.innerText);console.log(a2.length);fs.writeFileSync('/tmp/claude-0/s/233639358346/scratchpad/arm2/clk.txt',a2);
+await b.close()})();
